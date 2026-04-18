@@ -1,0 +1,2432 @@
+experiment,feature,importance
+Hybrid + Call Output,num__avg_sentiment_score,0.05021157270397618
+Hybrid + Call Output,num__min_sentiment_score,0.048788428971104816
+Hybrid + Call Output,num__interaction_count,0.04592418414033514
+Hybrid + Call Output,num__max_call_sequence,0.045797996613534
+Hybrid + Call Output,num__high_signal_rate,0.043719446306749093
+Hybrid + Call Output,num__negative_sentiment_rate,0.04331437230585122
+Hybrid + Call Output,num__critical_signal_rate,0.04037184406486289
+Hybrid + Call Output,num__unresolved_rate,0.03558380845951369
+Hybrid + Call Output,num__unique_secondary_intents,0.03524583564843191
+Hybrid + Call Output,num__escalation_rate,0.03400862588284372
+Hybrid + Call Output,num__resolution_Escalated_rate,0.03200336649357762
+Hybrid + Call Output,num__signal_Critical_rate,0.030837270169411755
+Hybrid + Call Output,num__signal_High_rate,0.029930042956305553
+Hybrid + Call Output,num__signal_High,0.028637440063636724
+Hybrid + Call Output,num__signal_Critical,0.027074693500404944
+Hybrid + Call Output,num__resolution_Escalated,0.02661387840998834
+Hybrid + Call Output,num__resolved_rate,0.026202571140719007
+Hybrid + Call Output,num__std_sentiment_score,0.02450379693841823
+Hybrid + Call Output,num__max_sentiment_score,0.022552880237921385
+Hybrid + Call Output,num__signal_Low_rate,0.01973599523475899
+Hybrid + Call Output,num__resolution_Resolved_rate,0.018068346839514502
+Hybrid + Call Output,num__resolution_Unresolved_rate,0.014117238999864475
+Hybrid + Call Output,num__signal_Low,0.013498206699166439
+Hybrid + Call Output,num__resolution_Unresolved,0.012474347352017294
+Hybrid + Call Output,cat__dominant_signal_Low,0.01104669878422579
+Hybrid + Call Output,cat__dominant_resolution_Resolved,0.010579531767833716
+Hybrid + Call Output,cat__Contract_Month-to-month,0.009936808772140537
+Hybrid + Call Output,num__Tenure Months,0.00973826262556154
+Hybrid + Call Output,num__intent_Complaint,0.009263555306050823
+Hybrid + Call Output,cat__dominant_signal_Critical,0.009125337670420822
+Hybrid + Call Output,num__intent_Complaint_rate,0.008851100121496676
+Hybrid + Call Output,num__resolution_Resolved,0.008033109314859243
+Hybrid + Call Output,num__intent_Competitor Comparison / Better Offer,0.007940436047686796
+Hybrid + Call Output,num__signal_Medium_rate,0.007712579035816458
+Hybrid + Call Output,cat__dominant_resolution_Escalated,0.0074911512464616616
+Hybrid + Call Output,cat__Contract_Two year,0.0062326779521647245
+Hybrid + Call Output,cat__dominant_primary_intent_Competitor Comparison / Better Offer,0.006200354572766718
+Hybrid + Call Output,cat__Online Security_No,0.006151611719859244
+Hybrid + Call Output,num__resolution_Partially Resolved_rate,0.006147513418133165
+Hybrid + Call Output,num__Total Charges,0.005446187269918853
+Hybrid + Call Output,cat__dominant_primary_intent_Complaint,0.00522493401247135
+Hybrid + Call Output,num__intent_Competitor Comparison / Better Offer_rate,0.005160613068758722
+Hybrid + Call Output,cat__Tech Support_No,0.00503976339044
+Hybrid + Call Output,cat__Internet Service_Fiber optic,0.004501173755895435
+Hybrid + Call Output,num__Monthly Charges,0.0037792984301739906
+Hybrid + Call Output,cat__dominant_secondary_intent_General Inquiry,0.0033435497644619724
+Hybrid + Call Output,cat__dominant_signal_High,0.0033270356829187444
+Hybrid + Call Output,cat__Payment Method_Electronic check,0.0032601252875250025
+Hybrid + Call Output,cat__Dependents_No,0.003092891798845657
+Hybrid + Call Output,num__intent_Payment_rate,0.0028343576822814605
+Hybrid + Call Output,num__days_since_last_interaction,0.0027267169195704004
+Hybrid + Call Output,cat__Dependents_Yes,0.0026736589762771
+Hybrid + Call Output,num__Zip Code,0.00260635947789933
+Hybrid + Call Output,num__intent_Payment,0.00252201651516191
+Hybrid + Call Output,cat__Device Protection_No internet service,0.0025036596918463195
+Hybrid + Call Output,num__CLTV,0.002382423374187677
+Hybrid + Call Output,num__resolution_Partially Resolved,0.0022361918934333844
+Hybrid + Call Output,cat__Tech Support_No internet service,0.001976125673138988
+Hybrid + Call Output,cat__dominant_signal_Medium,0.0019465735491004186
+Hybrid + Call Output,cat__Online Backup_No,0.0019446597319553068
+Hybrid + Call Output,cat__Streaming Movies_No internet service,0.0019034914777748108
+Hybrid + Call Output,cat__Internet Service_No,0.0018204932617200285
+Hybrid + Call Output,cat__Device Protection_No,0.0017665056480856826
+Hybrid + Call Output,num__intent_General Inquiry_rate,0.0017348226866004688
+Hybrid + Call Output,cat__Online Backup_No internet service,0.0016799117395438752
+Hybrid + Call Output,cat__Online Security_No internet service,0.001658611407690774
+Hybrid + Call Output,cat__Online Security_Yes,0.0016581132554773386
+Hybrid + Call Output,cat__Streaming TV_No internet service,0.0016330378904686295
+Hybrid + Call Output,cat__dominant_resolution_Partially Resolved,0.0015873058842986432
+Hybrid + Call Output,cat__Paperless Billing_Yes,0.0015575944366240538
+Hybrid + Call Output,cat__Contract_One year,0.0015393637125594507
+Hybrid + Call Output,num__signal_Medium,0.001523662754677807
+Hybrid + Call Output,cat__dominant_secondary_intent_Complaint,0.0013795501211807718
+Hybrid + Call Output,num__unique_primary_intents,0.0012693891685329334
+Hybrid + Call Output,cat__dominant_secondary_intent_Renewal,0.0012258455572704294
+Hybrid + Call Output,num__intent_General Inquiry,0.001197936988959002
+Hybrid + Call Output,cat__dominant_secondary_intent_Competitor Comparison / Better Offer,0.001137966160204598
+Hybrid + Call Output,num__intent_Plan Change,0.0011332627397539644
+Hybrid + Call Output,num__intent_Plan Change_rate,0.0010880626541017275
+Hybrid + Call Output,num__intent_Service Cancellation Request,0.0010677677200814184
+Hybrid + Call Output,cat__dominant_resolution_Unresolved,0.0010505951818371713
+Hybrid + Call Output,num__intent_Renewal_rate,0.0010337404077162885
+Hybrid + Call Output,cat__Tech Support_Yes,0.0010254330289145208
+Hybrid + Call Output,cat__Internet Service_DSL,0.0010176912913352168
+Hybrid + Call Output,cat__dominant_primary_intent_Renewal,0.0010169792311339827
+Hybrid + Call Output,num__intent_Service Cancellation Request_rate,0.0009596539746908531
+Hybrid + Call Output,cat__Paperless Billing_No,0.0008872635951638123
+Hybrid + Call Output,cat__dominant_primary_intent_Payment,0.0008723192123563479
+Hybrid + Call Output,cat__dominant_secondary_intent_Payment,0.0008460878944250065
+Hybrid + Call Output,num__intent_Technical Support_rate,0.0008046427667389349
+Hybrid + Call Output,cat__Partner_No,0.000760735177808514
+Hybrid + Call Output,cat__Streaming TV_No,0.000753360804842453
+Hybrid + Call Output,cat__Streaming Movies_Yes,0.0007053005898371457
+Hybrid + Call Output,cat__Streaming Movies_No,0.000702445729197172
+Hybrid + Call Output,cat__Partner_Yes,0.000694814044719365
+Hybrid + Call Output,cat__dominant_secondary_intent_Service Cancellation Request,0.0006939198756867633
+Hybrid + Call Output,num__intent_Technical Support,0.000645625190413457
+Hybrid + Call Output,cat__Online Backup_Yes,0.0006428757582343667
+Hybrid + Call Output,cat__Payment Method_Bank transfer (automatic),0.0006385440533619669
+Hybrid + Call Output,cat__Streaming TV_Yes,0.0006199798412519367
+Hybrid + Call Output,cat__dominant_primary_intent_General Inquiry,0.0006066509323766962
+Hybrid + Call Output,cat__Payment Method_Credit card (automatic),0.0005976838402837989
+Hybrid + Call Output,num__intent_Renewal,0.0005888003808558037
+Hybrid + Call Output,num__intent_Billing Issue,0.0005802897597269469
+Hybrid + Call Output,cat__Multiple Lines_Yes,0.0005387640613141131
+Hybrid + Call Output,cat__Device Protection_Yes,0.0005105799176010635
+Hybrid + Call Output,cat__Senior Citizen_Yes,0.0004799383135294373
+Hybrid + Call Output,cat__Multiple Lines_No,0.00046754289168516043
+Hybrid + Call Output,cat__Gender_Female,0.0004675096864606149
+Hybrid + Call Output,cat__Senior Citizen_No,0.000462489382323725
+Hybrid + Call Output,cat__Gender_Male,0.00045107927683547036
+Hybrid + Call Output,num__intent_Network Problem,0.00039757885483384075
+Hybrid + Call Output,cat__dominant_secondary_intent_Billing Issue,0.0003828500409920662
+Hybrid + Call Output,num__intent_Network Problem_rate,0.0003771795075824624
+Hybrid + Call Output,cat__Payment Method_Mailed check,0.0003753034353366055
+Hybrid + Call Output,cat__dominant_secondary_intent_Plan Change,0.0003728026681832978
+Hybrid + Call Output,cat__dominant_primary_intent_Plan Change,0.00036764506122476787
+Hybrid + Call Output,num__intent_Billing Issue_rate,0.0003647330375036283
+Hybrid + Call Output,cat__dominant_primary_intent_Service Cancellation Request,0.00032196335420811724
+Hybrid + Call Output,cat__Multiple Lines_No phone service,0.00021489082389928156
+Hybrid + Call Output,cat__dominant_primary_intent_Technical Support,0.00021221325687614635
+Hybrid + Call Output,cat__dominant_secondary_intent_Network Problem,0.00020914676783386204
+Hybrid + Call Output,cat__Phone Service_No,0.0002026056726556226
+Hybrid + Call Output,cat__dominant_primary_intent_Network Problem,0.00019815931837161244
+Hybrid + Call Output,cat__Phone Service_Yes,0.00019290416969147583
+Hybrid + Call Output,cat__dominant_primary_intent_Billing Issue,0.0001840107831365507
+Hybrid + Call Output,cat__dominant_secondary_intent_Technical Support,0.00016406048803423965
+Hybrid + Call Output,cat__City_Los Angeles,0.00012061792631088328
+Hybrid + Call Output,cat__City_San Diego,7.294359430067083e-05
+Hybrid + Call Output,cat__City_Santa Rosa,3.5191207014357874e-05
+Hybrid + Call Output,cat__City_Sacramento,3.395008007823993e-05
+Hybrid + Call Output,cat__City_Fresno,3.36728965199767e-05
+Hybrid + Call Output,cat__City_Chula Vista,2.6494848870364572e-05
+Hybrid + Call Output,cat__City_Inglewood,2.598282918582985e-05
+Hybrid + Call Output,cat__City_Salinas,2.437516071727642e-05
+Hybrid + Call Output,cat__City_Hayward,2.360697085711858e-05
+Hybrid + Call Output,cat__City_Hume,2.124250048932008e-05
+Hybrid + Call Output,cat__City_San Jose,2.0417686350639058e-05
+Hybrid + Call Output,cat__City_San Francisco,1.983601038639182e-05
+Hybrid + Call Output,cat__City_Long Beach,1.924796426654005e-05
+Hybrid + Call Output,cat__City_March Air Reserve Base,1.8133876617721877e-05
+Hybrid + Call Output,cat__City_Camarillo,1.8026829422235103e-05
+Hybrid + Call Output,cat__City_Riverside,1.770946477785114e-05
+Hybrid + Call Output,cat__City_Davis,1.750853198397742e-05
+Hybrid + Call Output,cat__City_Blue Lake,1.6162850259097283e-05
+Hybrid + Call Output,cat__City_Daly City,1.6111822155617873e-05
+Hybrid + Call Output,cat__City_Fremont,1.5969187016226225e-05
+Hybrid + Call Output,cat__City_Hickman,1.5897752043505158e-05
+Hybrid + Call Output,cat__City_Camino,1.5520242071345906e-05
+Hybrid + Call Output,cat__City_Paskenta,1.454634766227391e-05
+Hybrid + Call Output,cat__City_Birds Landing,1.3977619989784088e-05
+Hybrid + Call Output,cat__City_Orange,1.3883788872567619e-05
+Hybrid + Call Output,cat__City_Challenge,1.3802846177263149e-05
+Hybrid + Call Output,cat__City_Oceano,1.3640274439441128e-05
+Hybrid + Call Output,cat__City_Whittier,1.3144900659136843e-05
+Hybrid + Call Output,cat__City_Tuolumne,1.2454785245195645e-05
+Hybrid + Call Output,cat__City_Brea,1.2223448698290016e-05
+Hybrid + Call Output,cat__City_Arcadia,1.213387808522703e-05
+Hybrid + Call Output,cat__City_Redwood City,1.2023111450131777e-05
+Hybrid + Call Output,cat__City_Caruthers,1.1772110382010835e-05
+Hybrid + Call Output,cat__City_Rancho Cucamonga,1.1698477084747015e-05
+Hybrid + Call Output,cat__City_Sun City,1.1636536818609992e-05
+Hybrid + Call Output,cat__City_South Pasadena,1.1490396347591378e-05
+Hybrid + Call Output,cat__City_Glendale,1.1192073103113409e-05
+Hybrid + Call Output,cat__City_Dunnigan,1.1094871363092589e-05
+Hybrid + Call Output,cat__City_San Mateo,1.082871415157676e-05
+Hybrid + Call Output,cat__City_Knights Landing,1.0773947414302174e-05
+Hybrid + Call Output,cat__City_Santa Barbara,1.067410485931942e-05
+Hybrid + Call Output,cat__City_Livermore,1.066672869101463e-05
+Hybrid + Call Output,cat__City_Sierraville,1.0336496823740953e-05
+Hybrid + Call Output,cat__City_El Cajon,1.0161929166069631e-05
+Hybrid + Call Output,cat__City_Wrightwood,9.96875874635577e-06
+Hybrid + Call Output,cat__City_Seeley,9.839981805747435e-06
+Hybrid + Call Output,cat__City_Westwood,9.766264670262834e-06
+Hybrid + Call Output,cat__City_Alpine,9.736850499935237e-06
+Hybrid + Call Output,cat__City_Reseda,9.505007152185051e-06
+Hybrid + Call Output,cat__City_Stockton,9.485762725002407e-06
+Hybrid + Call Output,cat__City_Keene,9.334577034561945e-06
+Hybrid + Call Output,cat__City_Corona,9.319837904597743e-06
+Hybrid + Call Output,cat__City_Citrus Heights,8.614146738464735e-06
+Hybrid + Call Output,cat__City_Pleasant Hill,8.290186734609719e-06
+Hybrid + Call Output,cat__City_Redlands,8.086033789920166e-06
+Hybrid + Call Output,cat__City_Oceanside,8.039772616412817e-06
+Hybrid + Call Output,cat__City_Berkeley,7.681441336350356e-06
+Hybrid + Call Output,cat__City_Mission Hills,7.635171710048675e-06
+Hybrid + Call Output,cat__City_Klamath,7.6260204790936155e-06
+Hybrid + Call Output,cat__City_Amboy,7.489914594817798e-06
+Hybrid + Call Output,cat__City_Escondido,7.45929840927003e-06
+Hybrid + Call Output,cat__City_Happy Camp,7.416675319988071e-06
+Hybrid + Call Output,cat__City_Torrance,7.382907178888404e-06
+Hybrid + Call Output,cat__City_Anza,7.220350040718744e-06
+Hybrid + Call Output,cat__City_Seal Beach,7.168018722985183e-06
+Hybrid + Call Output,cat__City_Salida,7.099833835454882e-06
+Hybrid + Call Output,cat__City_Yermo,7.0442394978834594e-06
+Hybrid + Call Output,cat__City_Beverly Hills,7.036406773906239e-06
+Hybrid + Call Output,cat__City_Hacienda Heights,6.819351282887717e-06
+Hybrid + Call Output,cat__City_Palm Springs,6.730815083777529e-06
+Hybrid + Call Output,cat__City_Exeter,6.621032735181473e-06
+Hybrid + Call Output,cat__City_Shoshone,6.619735760551906e-06
+Hybrid + Call Output,cat__City_Hat Creek,6.527823106378669e-06
+Hybrid + Call Output,cat__City_Bonita,6.451819551405882e-06
+Hybrid + Call Output,cat__City_Ventura,6.427834471532228e-06
+Hybrid + Call Output,cat__City_Ontario,6.309511739072062e-06
+Hybrid + Call Output,cat__City_Upper Lake,6.303013993860976e-06
+Hybrid + Call Output,cat__City_Mount Laguna,6.234971517656265e-06
+Hybrid + Call Output,cat__City_Petrolia,6.137028797092318e-06
+Hybrid + Call Output,cat__City_Thermal,6.054776267572064e-06
+Hybrid + Call Output,cat__City_Smith River,5.874085931989744e-06
+Hybrid + Call Output,cat__City_Ducor,5.562810130447042e-06
+Hybrid + Call Output,cat__City_Adelanto,5.5591940429645844e-06
+Hybrid + Call Output,cat__City_Pacifica,5.51476802083759e-06
+Hybrid + Call Output,cat__City_Encino,5.449882600612925e-06
+Hybrid + Call Output,cat__City_Pleasanton,5.402746071864971e-06
+Hybrid + Call Output,cat__City_North Hills,5.396492818709292e-06
+Hybrid + Call Output,cat__City_Campo,5.3120425794454145e-06
+Hybrid + Call Output,cat__City_Tipton,5.246286344132838e-06
+Hybrid + Call Output,cat__City_Lawndale,5.232885023457491e-06
+Hybrid + Call Output,cat__City_Orosi,5.214987124130712e-06
+Hybrid + Call Output,cat__City_Gardena,5.2022835738984146e-06
+Hybrid + Call Output,cat__City_Carlsbad,5.157841137458213e-06
+Hybrid + Call Output,cat__City_Fullerton,5.144629503323255e-06
+Hybrid + Call Output,cat__City_Olivehurst,5.116534313065754e-06
+Hybrid + Call Output,cat__City_California City,5.097975298050709e-06
+Hybrid + Call Output,cat__City_San Pedro,5.04334798274559e-06
+Hybrid + Call Output,cat__City_Modesto,4.986173731831147e-06
+Hybrid + Call Output,cat__City_Lathrop,4.98480397385491e-06
+Hybrid + Call Output,cat__City_Carson,4.844344271083692e-06
+Hybrid + Call Output,cat__City_Guerneville,4.82359007947492e-06
+Hybrid + Call Output,cat__City_Bonsall,4.708923663022555e-06
+Hybrid + Call Output,cat__City_Prather,4.635899611117692e-06
+Hybrid + Call Output,cat__City_Alhambra,4.6310399535678684e-06
+Hybrid + Call Output,cat__City_Oakland,4.5658988795214365e-06
+Hybrid + Call Output,cat__City_Coronado,4.5461491400235614e-06
+Hybrid + Call Output,cat__City_Huntington Beach,4.473864891220412e-06
+Hybrid + Call Output,cat__City_Willits,4.425482725638161e-06
+Hybrid + Call Output,cat__City_Richmond,4.397791752591272e-06
+Hybrid + Call Output,cat__City_Somis,4.352776024149447e-06
+Hybrid + Call Output,cat__City_Chino Hills,4.328964616017001e-06
+Hybrid + Call Output,cat__City_Comptche,4.271443763296171e-06
+Hybrid + Call Output,cat__City_Cedarville,4.170023926681927e-06
+Hybrid + Call Output,cat__City_Indian Wells,4.142127245870825e-06
+Hybrid + Call Output,cat__City_La Mesa,4.14146828445883e-06
+Hybrid + Call Output,cat__City_Quincy,4.0956285964465534e-06
+Hybrid + Call Output,cat__City_Lomita,3.99409185032552e-06
+Hybrid + Call Output,cat__City_Pasadena,3.993891436259875e-06
+Hybrid + Call Output,cat__City_Santa Ana,3.948658528977674e-06
+Hybrid + Call Output,cat__City_Greenbrae,3.92556974153951e-06
+Hybrid + Call Output,cat__City_Glenhaven,3.914905398799933e-06
+Hybrid + Call Output,cat__City_Studio City,3.822136050353105e-06
+Hybrid + Call Output,cat__City_Vallejo,3.6646628909470477e-06
+Hybrid + Call Output,cat__City_Mecca,3.6405622744733903e-06
+Hybrid + Call Output,cat__City_Bolinas,3.4265353240036037e-06
+Hybrid + Call Output,cat__City_Le Grand,3.3989617569365586e-06
+Hybrid + Call Output,cat__City_Klamath River,3.3256394173760468e-06
+Hybrid + Call Output,cat__City_Burlingame,3.3119914366152776e-06
+Hybrid + Call Output,cat__City_Cabazon,3.2326015619405926e-06
+Hybrid + Call Output,cat__City_Los Gatos,3.187342440480986e-06
+Hybrid + Call Output,cat__City_Jacumba,3.1092861822394453e-06
+Hybrid + Call Output,cat__City_Ojai,3.088161396926033e-06
+Hybrid + Call Output,cat__City_Ludlow,3.085137419733339e-06
+Hybrid + Call Output,cat__City_Compton,3.038756547164614e-06
+Hybrid + Call Output,cat__City_Rosemead,3.0263158901886927e-06
+Hybrid + Call Output,cat__City_Fulton,3.0225805420170525e-06
+Hybrid + Call Output,cat__City_Chualar,2.9835383646208355e-06
+Hybrid + Call Output,cat__City_Glenn,2.96725729743048e-06
+Hybrid + Call Output,cat__City_Elk Grove,2.9489269993375655e-06
+Hybrid + Call Output,cat__City_Hood,2.890347958183104e-06
+Hybrid + Call Output,cat__City_Anaheim,2.8750066657109575e-06
+Hybrid + Call Output,cat__City_Piru,2.843475305149396e-06
+Hybrid + Call Output,cat__City_Twentynine Palms,2.829043592404066e-06
+Hybrid + Call Output,cat__City_Pinole,2.8247614459723644e-06
+Hybrid + Call Output,cat__City_Auberry,2.7699565622744217e-06
+Hybrid + Call Output,cat__City_San Luis Obispo,2.7570765745956295e-06
+Hybrid + Call Output,cat__City_Agoura Hills,2.7396452428463007e-06
+Hybrid + Call Output,cat__City_Corcoran,2.736379905491882e-06
+Hybrid + Call Output,cat__City_Thousand Oaks,2.7320508372462155e-06
+Hybrid + Call Output,cat__City_Crockett,2.731931392564094e-06
+Hybrid + Call Output,cat__City_Altadena,2.7299007276503406e-06
+Hybrid + Call Output,cat__City_Hopland,2.7294106928262115e-06
+Hybrid + Call Output,cat__City_Potrero,2.6606338431007012e-06
+Hybrid + Call Output,cat__City_San Bernardino,2.6469477848724453e-06
+Hybrid + Call Output,cat__City_Dublin,2.6459805861870336e-06
+Hybrid + Call Output,cat__City_Westmorland,2.6286973206406944e-06
+Hybrid + Call Output,cat__City_Fort Bragg,2.56043223339587e-06
+Hybrid + Call Output,cat__City_Upland,2.453549615314503e-06
+Hybrid + Call Output,cat__City_Bakersfield,2.428367881698722e-06
+Hybrid + Call Output,cat__City_Planada,2.3765656376568614e-06
+Hybrid + Call Output,cat__City_Occidental,2.3014836070980778e-06
+Hybrid + Call Output,cat__City_Newport Beach,2.3006963410647976e-06
+Hybrid + Call Output,cat__City_Dana Point,2.270689149525756e-06
+Hybrid + Call Output,cat__City_Monrovia,2.2658606339196203e-06
+Hybrid + Call Output,cat__City_Burbank,2.251995795017646e-06
+Hybrid + Call Output,cat__City_Pomona,2.147782687360608e-06
+Hybrid + Call Output,cat__City_Paso Robles,2.135421530828264e-06
+Hybrid + Call Output,cat__City_Moraga,2.1258239862609565e-06
+Hybrid + Call Output,cat__City_Irvine,2.094431779643548e-06
+Hybrid + Call Output,cat__City_Albany,2.0843775098540192e-06
+Hybrid + Call Output,cat__City_Yorba Linda,2.0775848971526573e-06
+Hybrid + Call Output,cat__City_El Monte,2.0423726931492536e-06
+Hybrid + Call Output,cat__City_Annapolis,2.0201800198645176e-06
+Hybrid + Call Output,cat__City_Concord,2.0016047472193773e-06
+Hybrid + Call Output,cat__City_Azusa,1.91469231042497e-06
+Hybrid + Call Output,cat__City_Rowland Heights,1.9044234034213091e-06
+Hybrid + Call Output,cat__City_Palo Verde,1.8918713211101313e-06
+Hybrid + Call Output,cat__City_Camp Nelson,1.88278702611659e-06
+Hybrid + Call Output,cat__City_Laguna Beach,1.8587050323611655e-06
+Hybrid + Call Output,cat__City_Elk Creek,1.852285199325998e-06
+Hybrid + Call Output,cat__City_Nubieber,1.850781851560395e-06
+Hybrid + Call Output,cat__City_Fallbrook,1.7770105464622915e-06
+Hybrid + Call Output,cat__City_San Rafael,1.7369757598577779e-06
+Hybrid + Call Output,cat__City_Herlong,1.7196064604697987e-06
+Hybrid + Call Output,cat__City_Port Hueneme,1.7001495003633534e-06
+Hybrid + Call Output,cat__City_Carpinteria,1.6532597726703466e-06
+Hybrid + Call Output,cat__City_Fontana,1.6281298899785607e-06
+Hybrid + Call Output,cat__City_Moreno Valley,1.5509763774273252e-06
+Hybrid + Call Output,cat__City_Loleta,1.544767087552947e-06
+Hybrid + Call Output,cat__City_Applegate,1.4947354702715475e-06
+Hybrid + Call Output,cat__City_Lompoc,1.4860650072960864e-06
+Hybrid + Call Output,cat__City_Clovis,1.391979795737068e-06
+Hybrid + Call Output,cat__City_Winton,1.3257081089382858e-06
+Hybrid + Call Output,cat__City_Lake City,1.2564689615853863e-06
+Hybrid + Call Output,cat__City_North Palm Springs,1.2240505440663939e-06
+Hybrid + Call Output,cat__City_Ahwahnee,1.182222544683413e-06
+Hybrid + Call Output,cat__City_Terra Bella,1.1729030832720383e-06
+Hybrid + Call Output,cat__City_Big Bend,1.1520309056223665e-06
+Hybrid + Call Output,cat__City_Copperopolis,1.1158039934187144e-06
+Hybrid + Call Output,cat__City_Stevinson,1.1154682459343591e-06
+Hybrid + Call Output,cat__City_Campo Seco,1.1075654378963054e-06
+Hybrid + Call Output,cat__City_Vina,1.1037310026290523e-06
+Hybrid + Call Output,cat__City_Union City,1.0811885864000198e-06
+Hybrid + Call Output,cat__City_Tecopa,1.078316864995032e-06
+Hybrid + Call Output,cat__City_Lancaster,1.059698661484452e-06
+Hybrid + Call Output,cat__City_Canby,1.047537888141439e-06
+Hybrid + Call Output,cat__City_La Puente,1.0130802929730744e-06
+Hybrid + Call Output,cat__City_Palm Desert,9.185756466671031e-07
+Hybrid + Call Output,cat__City_Moorpark,9.062233234925921e-07
+Hybrid + Call Output,cat__City_Roseville,8.983988797094545e-07
+Hybrid + Call Output,cat__City_Mather,8.838311652999264e-07
+Hybrid + Call Output,cat__City_West Point,8.456754055092404e-07
+Hybrid + Call Output,cat__City_Woodland,8.323145762313883e-07
+Hybrid + Call Output,cat__City_Sonoma,8.290094004582619e-07
+Hybrid + Call Output,cat__City_Crescent Mills,8.260862503725205e-07
+Hybrid + Call Output,cat__City_Castro Valley,8.062758662788008e-07
+Hybrid + Call Output,cat__City_Elverta,7.531792759256838e-07
+Hybrid + Call Output,cat__City_Freedom,7.179284926585237e-07
+Hybrid + Call Output,cat__City_Ramona,6.885751060674154e-07
+Hybrid + Call Output,cat__City_Travis Afb,6.869279761640409e-07
+Hybrid + Call Output,cat__City_Mentone,6.816360473931258e-07
+Hybrid + Call Output,cat__City_Jamul,6.524189841925589e-07
+Hybrid + Call Output,cat__City_Los Alamos,6.49368500806369e-07
+Hybrid + Call Output,cat__City_Julian,6.075038636639434e-07
+Hybrid + Call Output,cat__City_Van Nuys,5.754325971597297e-07
+Hybrid + Call Output,cat__City_South Dos Palos,5.312380070483627e-07
+Hybrid + Call Output,cat__City_Morongo Valley,5.030172052514703e-07
+Hybrid + Call Output,cat__City_West Covina,4.849837917038348e-07
+Hybrid + Call Output,cat__City_Riverbank,4.4003204805216677e-07
+Hybrid + Call Output,cat__City_Avery,4.2605819979902854e-07
+Hybrid + Call Output,cat__City_Yosemite National Park,4.1409046224242115e-07
+Hybrid + Call Output,cat__City_Felton,4.0061130960414405e-07
+Hybrid + Call Output,cat__City_Wofford Heights,3.9484780517601276e-07
+Hybrid + Call Output,cat__City_San Leandro,3.817965064029848e-07
+Hybrid + Call Output,cat__City_Ivanhoe,3.8110434223214147e-07
+Hybrid + Call Output,cat__City_Salton City,3.5816734189340956e-07
+Hybrid + Call Output,cat__City_Tahoma,3.495545653244597e-07
+Hybrid + Call Output,cat__City_Oro Grande,3.3676719622240985e-07
+Hybrid + Call Output,cat__City_La Jolla,3.170122728733259e-07
+Hybrid + Call Output,cat__City_Phelan,3.095219693851523e-07
+Hybrid + Call Output,cat__City_Sunland,2.972703885952609e-07
+Hybrid + Call Output,cat__City_Stanton,2.7698564897594843e-07
+Hybrid + Call Output,cat__City_Guatay,2.2821915736764327e-07
+Hybrid + Call Output,cat__City_Olancha,2.1974726650665747e-07
+Hybrid + Call Output,cat__City_Westley,2.174205959963372e-07
+Hybrid + Call Output,cat__City_Newark,2.1169200515804674e-07
+Hybrid + Call Output,cat__City_Squaw Valley,2.0189888047084758e-07
+Hybrid + Call Output,cat__City_Alturas,1.9994929096262497e-07
+Hybrid + Call Output,cat__City_Orange Cove,1.9476172148412886e-07
+Hybrid + Call Output,cat__City_Mineral,1.855927311204601e-07
+Hybrid + Call Output,cat__City_Boron,1.7705759929689172e-07
+Hybrid + Call Output,cat__City_La Palma,1.7413277226457874e-07
+Hybrid + Call Output,cat__City_Desert Hot Springs,1.508308629794492e-07
+Hybrid + Call Output,cat__City_Covina,1.452808075224383e-07
+Hybrid + Call Output,cat__City_Pauma Valley,9.714840785064885e-08
+Hybrid + Call Output,cat__City_Valencia,8.938280983628502e-08
+Hybrid + Call Output,cat__City_Pope Valley,7.507435512779836e-08
+Hybrid + Call Output,cat__City_Miramonte,7.008770648462882e-08
+Hybrid + Call Output,cat__City_Flournoy,6.599978762599187e-08
+Hybrid + Call Output,cat__City_Edwards,6.174489482558603e-08
+Hybrid + Call Output,cat__City_Shasta Lake,6.019343983784455e-08
+Hybrid + Call Output,cat__City_Sanger,4.207661128522778e-08
+Hybrid + Call Output,cat__City_Johannesburg,4.09275585562077e-08
+Hybrid + Call Output,cat__City_Homewood,4.009674634795008e-08
+Hybrid + Call Output,cat__City_Santa Monica,3.5321336134039295e-08
+Hybrid + Call Output,cat__City_Fort Jones,3.467777463180279e-08
+Hybrid + Call Output,cat__City_Capitola,3.352889351113943e-08
+Hybrid + Call Output,cat__City_Twain,3.328124034915274e-08
+Hybrid + Call Output,cat__City_Running Springs,2.2384735701728945e-08
+Hybrid + Call Output,cat__City_Hamilton City,2.1854190735818983e-08
+Hybrid + Call Output,cat__City_Caspar,1.764030394820804e-08
+Hybrid + Call Output,cat__City_Banning,1.5665350328465706e-08
+Hybrid + Call Output,cat__City_Buena Park,1.5486870332319106e-08
+Hybrid + Call Output,cat__City_Cotati,1.4648868208579284e-08
+Hybrid + Call Output,cat__City_North Hollywood,1.464404320772034e-08
+Hybrid + Call Output,cat__City_Angels Camp,1.4294403891374005e-08
+Hybrid + Call Output,cat__City_Sherman Oaks,1.2207533460953389e-08
+Hybrid + Call Output,cat__City_Pismo Beach,1.0584959721383981e-08
+Hybrid + Call Output,cat__City_Lewiston,8.372571791528272e-09
+Hybrid + Call Output,cat__City_Watsonville,8.300746580828327e-09
+Hybrid + Call Output,cat__City_Garden Grove,8.237320241314696e-09
+Hybrid + Call Output,cat__City_Visalia,8.234167125441721e-09
+Hybrid + Call Output,cat__City_Montgomery Creek,8.190796886339524e-09
+Hybrid + Call Output,cat__City_Oxnard,8.101917861893108e-09
+Hybrid + Call Output,cat__City_Temecula,7.359165459185014e-09
+Hybrid + Call Output,cat__City_Idyllwild,6.9940978072765434e-09
+Hybrid + Call Output,cat__City_Glendora,6.457359508498919e-09
+Hybrid + Call Output,cat__City_Biola,6.3196903256668075e-09
+Hybrid + Call Output,cat__City_Yuba City,5.890727839595011e-09
+Hybrid + Call Output,cat__City_Lakewood,5.1008180246890785e-09
+Hybrid + Call Output,cat__City_Mojave,4.387452471526718e-09
+Hybrid + Call Output,cat__City_Monterey Park,2.937192697432346e-09
+Hybrid + Call Output,cat__City_Five Points,2.3225152772135706e-09
+Hybrid + Call Output,cat__City_Darwin,2.150385023486933e-09
+Hybrid + Call Output,cat__City_Hemet,1.9754634930154958e-09
+Hybrid + Call Output,cat__City_Perris,1.7250956579865124e-09
+Hybrid + Call Output,cat__City_San Simeon,1.7198783480776934e-09
+Hybrid + Call Output,cat__City_Desert Center,1.5991433530574677e-09
+Hybrid + Call Output,cat__City_Palo Alto,1.2758014895344145e-09
+Hybrid + Call Output,cat__City_Marina Del Rey,1.2126848266107546e-09
+Hybrid + Call Output,cat__City_Alpaugh,1.1177738208493954e-09
+Hybrid + Call Output,cat__City_San Marcos,1.0335623822755554e-09
+Hybrid + Call Output,cat__City_Wishon,1.0171108285815412e-09
+Hybrid + Call Output,cat__City_Santa Clara,9.95226338946148e-10
+Hybrid + Call Output,cat__City_Redding,8.648167481834749e-10
+Hybrid + Call Output,cat__City_Nipomo,7.384012331687492e-10
+Hybrid + Call Output,cat__City_Northridge,7.133995771753869e-10
+Hybrid + Call Output,cat__City_Miranda,6.15392459710131e-10
+Hybrid + Call Output,cat__City_Guinda,5.359122584554327e-10
+Hybrid + Call Output,cat__City_Aptos,4.95168497814573e-10
+Hybrid + Call Output,cat__City_Taft,2.2381688902663376e-10
+Hybrid + Call Output,cat__City_Burney,1.8106323494573202e-10
+Hybrid + Call Output,cat__City_Culver City,1.7197740447474758e-10
+Hybrid + Call Output,cat__City_Walnut Creek,1.257804580375602e-10
+Hybrid + Call Output,cat__City_Hollister,1.211563522098752e-10
+Hybrid + Call Output,cat__City_Pacoima,6.989357396909322e-11
+Hybrid + Call Output,cat__City_Santa Maria,5.576322259177264e-11
+Hybrid + Call Output,cat__City_Magalia,4.200285755534047e-11
+Hybrid + Call Output,cat__City_San Gabriel,3.795764643801695e-11
+Hybrid + Call Output,cat__City_Laguna Hills,2.4947278542395395e-11
+Hybrid + Call Output,cat__City_Mariposa,1.8290659855950747e-11
+Hybrid + Call Output,cat__City_Kernville,1.1087514610328263e-11
+Hybrid + Call Output,cat__City_Calipatria,7.660796217717029e-16
+Hybrid + Call Output,cat__City_Richvale,2.0354085946316149e-16
+Hybrid + Call Output,cat__City_Lakehead,5.273000558381838e-18
+Hybrid + Call Output,cat__City_Durham,4.8824911213975765e-18
+Hybrid + Call Output,cat__City_West Sacramento,2.8949061546372113e-18
+Hybrid + Call Output,cat__City_Calimesa,2.694161244843155e-18
+Hybrid + Call Output,cat__City_Midpines,1.758404742769642e-18
+Hybrid + Call Output,cat__City_Lower Lake,1.4244043203956121e-18
+Hybrid + Call Output,cat__City_Shingle Springs,1.0560348078089462e-18
+Hybrid + Call Output,cat__City_Fortuna,9.991602447091946e-19
+Hybrid + Call Output,cat__City_Earp,9.209768416843302e-19
+Hybrid + Call Output,cat__City_Newcastle,9.018639724419551e-19
+Hybrid + Call Output,cat__City_South Gate,7.152012628508088e-19
+Hybrid + Call Output,cat__City_Geyserville,6.663228989004667e-19
+Hybrid + Call Output,cat__City_Goleta,6.260073130748961e-19
+Hybrid + Call Output,cat__City_Olympic Valley,6.22953669493267e-19
+Hybrid + Call Output,cat__City_Forest Falls,5.665949373578348e-19
+Hybrid + Call Output,cat__City_Santa Ynez,5.108011435061149e-19
+Hybrid + Call Output,cat__City_North San Juan,4.875277487315826e-19
+Hybrid + Call Output,cat__City_Lee Vining,4.344388076904722e-19
+Hybrid + Call Output,cat__City_Platina,4.1950745482386816e-19
+Hybrid + Call Output,cat__City_Tecate,3.7473690579346582e-19
+Hybrid + Call Output,cat__City_National City,3.6201702162709305e-19
+Hybrid + Call Output,cat__City_Big Bar,3.5588263900533158e-19
+Hybrid + Call Output,cat__City_Newbury Park,3.057913302806464e-19
+Hybrid + Call Output,cat__City_Montara,2.9004190194116754e-19
+Hybrid + Call Output,cat__City_Ocotillo,2.50748608216807e-19
+Hybrid + Call Output,cat__City_Oroville,2.501711385402258e-19
+Hybrid + Call Output,cat__City_Stirling City,2.474577914849419e-19
+Hybrid + Call Output,cat__City_Malibu,2.419856260593184e-19
+Hybrid + Call Output,cat__City_Lucerne Valley,2.1073533437407546e-19
+Hybrid + Call Output,cat__City_North Highlands,2.0053252690702872e-19
+Hybrid + Call Output,cat__City_French Gulch,1.8286547218579044e-19
+Hybrid + Call Output,cat__City_Old Station,1.575615697257991e-19
+Hybrid + Call Output,cat__City_Encinitas,1.5536016038042956e-19
+Hybrid + Call Output,cat__City_Newhall,1.4340080525512038e-19
+Hybrid + Call Output,cat__City_Forestville,1.2591417515953014e-19
+Hybrid + Call Output,cat__City_Del Mar,1.195817989849129e-19
+Hybrid + Call Output,cat__City_Maricopa,9.200508554077791e-20
+Hybrid + Call Output,cat__City_Belvedere Tiburon,6.753631892353213e-20
+Hybrid + Call Output,cat__City_Palmdale,2.533146640060936e-20
+Hybrid + Call Output,cat__City_Petaluma,1.3956571343732824e-20
+Hybrid + Call Output,cat__City_Canyon Dam,1.3473210944589405e-20
+Hybrid + Call Output,cat__City_Reedley,0.0
+Hybrid + Call Output,cat__City_Rio Linda,0.0
+Hybrid + Call Output,cat__City_Riverdale,0.0
+Hybrid + Call Output,cat__City_Oregon House,0.0
+Hybrid + Call Output,cat__City_River Pines,0.0
+Hybrid + Call Output,cat__City_Orick,0.0
+Hybrid + Call Output,cat__City_Ripon,0.0
+Hybrid + Call Output,cat__City_Rio Vista,0.0
+Hybrid + Call Output,cat__City_Rio Oso,0.0
+Hybrid + Call Output,cat__City_Rio Nido,0.0
+Hybrid + Call Output,cat__City_Orinda,0.0
+Hybrid + Call Output,cat__City_Rio Dell,0.0
+Hybrid + Call Output,cat__City_Redwood Valley,0.0
+Hybrid + Call Output,cat__City_Orland,0.0
+Hybrid + Call Output,cat__City_Ridgecrest,0.0
+Hybrid + Call Output,cat__City_Orleans,0.0
+Hybrid + Call Output,cat__City_Richgrove,0.0
+Hybrid + Call Output,cat__City_Rialto,0.0
+Hybrid + Call Output,cat__City_Pacific Grove,0.0
+Hybrid + Call Output,cat__City_Pacific Palisades,0.0
+Hybrid + Call Output,cat__City_Rescue,0.0
+Hybrid + Call Output,cat__City_Redway,0.0
+Hybrid + Call Output,cat__City_Placerville,0.0
+Hybrid + Call Output,cat__City_Paicines,0.0
+Hybrid + Call Output,cat__City_Pescadero,0.0
+Hybrid + Call Output,cat__City_Potter Valley,0.0
+Hybrid + Call Output,cat__City_Posey,0.0
+Hybrid + Call Output,cat__City_Portola Valley,0.0
+Hybrid + Call Output,cat__City_Portola,0.0
+Hybrid + Call Output,cat__City_Porterville,0.0
+Hybrid + Call Output,cat__City_Phillipsville,0.0
+Hybrid + Call Output,cat__City_Philo,0.0
+Hybrid + Call Output,cat__City_Pico Rivera,0.0
+Hybrid + Call Output,cat__City_Porter Ranch,0.0
+Hybrid + Call Output,cat__City_Piercy,0.0
+Hybrid + Call Output,cat__City_Port Costa,0.0
+Hybrid + Call Output,cat__City_Pilot Hill,0.0
+Hybrid + Call Output,cat__City_Pine Grove,0.0
+Hybrid + Call Output,cat__City_Pollock Pines,0.0
+Hybrid + Call Output,cat__City_Pine Valley,0.0
+Hybrid + Call Output,cat__City_Pinecrest,0.0
+Hybrid + Call Output,cat__City_Point Reyes Station,0.0
+Hybrid + Call Output,cat__City_Point Arena,0.0
+Hybrid + Call Output,cat__City_Pinon Hills,0.0
+Hybrid + Call Output,cat__City_Pioneer,0.0
+Hybrid + Call Output,cat__City_Plymouth,0.0
+Hybrid + Call Output,cat__City_Pioneertown,0.0
+Hybrid + Call Output,cat__City_Pleasant Grove,0.0
+Hybrid + Call Output,cat__City_Playa Del Rey,0.0
+Hybrid + Call Output,cat__City_Pittsburg,0.0
+Hybrid + Call Output,cat__City_Pixley,0.0
+Hybrid + Call Output,cat__City_Placentia,0.0
+Hybrid + Call Output,cat__City_Poway,0.0
+Hybrid + Call Output,cat__City_Princeton,0.0
+Hybrid + Call Output,cat__City_Pala,0.0
+Hybrid + Call Output,cat__City_Penryn,0.0
+Hybrid + Call Output,cat__City_Redondo Beach,0.0
+Hybrid + Call Output,cat__City_Palermo,0.0
+Hybrid + Call Output,cat__City_Palo Cedro,0.0
+Hybrid + Call Output,cat__City_Palomar Mountain,0.0
+Hybrid + Call Output,cat__City_Redcrest,0.0
+Hybrid + Call Output,cat__City_Palos Verdes Peninsula,0.0
+Hybrid + Call Output,cat__City_Panorama City,0.0
+Hybrid + Call Output,cat__City_Red Bluff,0.0
+Hybrid + Call Output,cat__City_Raymond,0.0
+Hybrid + Call Output,cat__City_Paradise,0.0
+Hybrid + Call Output,cat__City_Ravendale,0.0
+Hybrid + Call Output,cat__City_Paramount,0.0
+Hybrid + Call Output,cat__City_Randsburg,0.0
+Hybrid + Call Output,cat__City_Parker Dam,0.0
+Hybrid + Call Output,cat__City_Rancho Santa Margarita,0.0
+Hybrid + Call Output,cat__City_Rancho Santa Fe,0.0
+Hybrid + Call Output,cat__City_Patterson,0.0
+Hybrid + Call Output,cat__City_Rancho Palos Verdes,0.0
+Hybrid + Call Output,cat__City_Rancho Mirage,0.0
+Hybrid + Call Output,cat__City_Paynes Creek,0.0
+Hybrid + Call Output,cat__City_Rancho Cordova,0.0
+Hybrid + Call Output,cat__City_Ranchita,0.0
+Hybrid + Call Output,cat__City_Pearblossom,0.0
+Hybrid + Call Output,cat__City_Pebble Beach,0.0
+Hybrid + Call Output,cat__City_Penn Valley,0.0
+Hybrid + Call Output,cat__City_Penngrove,0.0
+Hybrid + Call Output,cat__City_Raisin City,0.0
+Hybrid + Call Output,cat__City_Parlier,0.0
+Hybrid + Call Output,cat__City_Adin,0.0
+Hybrid + Call Output,cat__City_Rocklin,0.0
+Hybrid + Call Output,cat__City_Truckee,0.0
+Hybrid + Call Output,cat__City_Tulare,0.0
+Hybrid + Call Output,cat__City_Tulelake,0.0
+Hybrid + Call Output,cat__City_Tupman,0.0
+Hybrid + Call Output,cat__City_Turlock,0.0
+Hybrid + Call Output,cat__City_Tustin,0.0
+Hybrid + Call Output,cat__City_Twain Harte,0.0
+Hybrid + Call Output,cat__City_Twin Bridges,0.0
+Hybrid + Call Output,cat__City_Ukiah,0.0
+Hybrid + Call Output,cat__City_Vacaville,0.0
+Hybrid + Call Output,cat__City_Vallecito,0.0
+Hybrid + Call Output,cat__City_Valley Center,0.0
+Hybrid + Call Output,cat__City_Valley Ford,0.0
+Hybrid + Call Output,cat__City_Valley Springs,0.0
+Hybrid + Call Output,cat__City_Valley Village,0.0
+Hybrid + Call Output,cat__City_Valyermo,0.0
+Hybrid + Call Output,cat__City_Venice,0.0
+Hybrid + Call Output,cat__City_Vernalis,0.0
+Hybrid + Call Output,cat__City_Victorville,0.0
+Hybrid + Call Output,cat__City_Vidal,0.0
+Hybrid + Call Output,cat__City_Villa Park,0.0
+Hybrid + Call Output,cat__City_Vista,0.0
+Hybrid + Call Output,cat__City_Tujunga,0.0
+Hybrid + Call Output,cat__City_Trona,0.0
+Hybrid + Call Output,cat__City_Rodeo,0.0
+Hybrid + Call Output,cat__City_Trinity Center,0.0
+Hybrid + Call Output,cat__City_Tahoe Vista,0.0
+Hybrid + Call Output,cat__City_Tarzana,0.0
+Hybrid + Call Output,cat__City_Taylorsville,0.0
+Hybrid + Call Output,cat__City_Tehachapi,0.0
+Hybrid + Call Output,cat__City_Tehama,0.0
+Hybrid + Call Output,cat__City_Temple City,0.0
+Hybrid + Call Output,cat__City_Templeton,0.0
+Hybrid + Call Output,cat__City_Termo,0.0
+Hybrid + Call Output,cat__City_The Sea Ranch,0.0
+Hybrid + Call Output,cat__City_Thornton,0.0
+Hybrid + Call Output,cat__City_Thousand Palms,0.0
+Hybrid + Call Output,cat__City_Three Rivers,0.0
+Hybrid + Call Output,cat__City_Tollhouse,0.0
+Hybrid + Call Output,cat__City_Tomales,0.0
+Hybrid + Call Output,cat__City_Topanga,0.0
+Hybrid + Call Output,cat__City_Topaz,0.0
+Hybrid + Call Output,cat__City_Trabuco Canyon,0.0
+Hybrid + Call Output,cat__City_Tracy,0.0
+Hybrid + Call Output,cat__City_Tranquillity,0.0
+Hybrid + Call Output,cat__City_Traver,0.0
+Hybrid + Call Output,cat__City_Trinidad,0.0
+Hybrid + Call Output,cat__City_Volcano,0.0
+Hybrid + Call Output,cat__City_Wallace,0.0
+Hybrid + Call Output,cat__City_Walnut,0.0
+Hybrid + Call Output,cat__City_Walnut Grove,0.0
+Hybrid + Call Output,cat__City_Wilseyville,0.0
+Hybrid + Call Output,cat__City_Wilton,0.0
+Hybrid + Call Output,cat__City_Winchester,0.0
+Hybrid + Call Output,cat__City_Windsor,0.0
+Hybrid + Call Output,cat__City_Winnetka,0.0
+Hybrid + Call Output,cat__City_Winterhaven,0.0
+Hybrid + Call Output,cat__City_Winters,0.0
+Hybrid + Call Output,cat__City_Witter Springs,0.0
+Hybrid + Call Output,cat__City_Woodacre,0.0
+Hybrid + Call Output,cat__City_Woodbridge,0.0
+Hybrid + Call Output,cat__City_Woodlake,0.0
+Hybrid + Call Output,cat__City_Woodland Hills,0.0
+Hybrid + Call Output,cat__City_Woody,0.0
+Hybrid + Call Output,cat__City_Yorkville,0.0
+Hybrid + Call Output,cat__City_Yountville,0.0
+Hybrid + Call Output,cat__City_Yreka,0.0
+Hybrid + Call Output,cat__City_Yucaipa,0.0
+Hybrid + Call Output,cat__City_Yucca Valley,0.0
+Hybrid + Call Output,cat__City_Zenia,0.0
+Hybrid + Call Output,cat__City_Acton,0.0
+Hybrid + Call Output,cat__City_Acampo,0.0
+Hybrid + Call Output,cat__City_Wilmington,0.0
+Hybrid + Call Output,cat__City_Willows,0.0
+Hybrid + Call Output,cat__City_Willow Creek,0.0
+Hybrid + Call Output,cat__City_Weott,0.0
+Hybrid + Call Output,cat__City_Warner Springs,0.0
+Hybrid + Call Output,cat__City_Wasco,0.0
+Hybrid + Call Output,cat__City_Washington,0.0
+Hybrid + Call Output,cat__City_Waterford,0.0
+Hybrid + Call Output,cat__City_Weaverville,0.0
+Hybrid + Call Output,cat__City_Weed,0.0
+Hybrid + Call Output,cat__City_Weimar,0.0
+Hybrid + Call Output,cat__City_Weldon,0.0
+Hybrid + Call Output,cat__City_Wendel,0.0
+Hybrid + Call Output,cat__City_West Hills,0.0
+Hybrid + Call Output,cat__City_Williams,0.0
+Hybrid + Call Output,cat__City_West Hollywood,0.0
+Hybrid + Call Output,cat__City_Westlake Village,0.0
+Hybrid + Call Output,cat__City_Westminster,0.0
+Hybrid + Call Output,cat__City_Westport,0.0
+Hybrid + Call Output,cat__City_Wheatland,0.0
+Hybrid + Call Output,cat__City_White Water,0.0
+Hybrid + Call Output,cat__City_Whitethorn,0.0
+Hybrid + Call Output,cat__City_Whitmore,0.0
+Hybrid + Call Output,cat__City_Wildomar,0.0
+Hybrid + Call Output,cat__City_Tahoe City,0.0
+Hybrid + Call Output,cat__City_Sylmar,0.0
+Hybrid + Call Output,cat__City_Sutter Creek,0.0
+Hybrid + Call Output,cat__City_Sequoia National Park,0.0
+Hybrid + Call Output,cat__City_San Martin,0.0
+Hybrid + Call Output,cat__City_San Miguel,0.0
+Hybrid + Call Output,cat__City_San Pablo,0.0
+Hybrid + Call Output,cat__City_San Quentin,0.0
+Hybrid + Call Output,cat__City_San Ramon,0.0
+Hybrid + Call Output,cat__City_San Ysidro,0.0
+Hybrid + Call Output,cat__City_Santa Clarita,0.0
+Hybrid + Call Output,cat__City_Santa Cruz,0.0
+Hybrid + Call Output,cat__City_Santa Fe Springs,0.0
+Hybrid + Call Output,cat__City_Santa Margarita,0.0
+Hybrid + Call Output,cat__City_Santa Paula,0.0
+Hybrid + Call Output,cat__City_Santa Ysabel,0.0
+Hybrid + Call Output,cat__City_Santee,0.0
+Hybrid + Call Output,cat__City_Saratoga,0.0
+Hybrid + Call Output,cat__City_Sausalito,0.0
+Hybrid + Call Output,cat__City_Scotia,0.0
+Hybrid + Call Output,cat__City_Scott Bar,0.0
+Hybrid + Call Output,cat__City_Scotts Valley,0.0
+Hybrid + Call Output,cat__City_Seaside,0.0
+Hybrid + Call Output,cat__City_Sebastopol,0.0
+Hybrid + Call Output,cat__City_Seiad Valley,0.0
+Hybrid + Call Output,cat__City_San Marino,0.0
+Hybrid + Call Output,cat__City_San Lucas,0.0
+Hybrid + Call Output,cat__City_San Lorenzo,0.0
+Hybrid + Call Output,cat__City_San Ardo,0.0
+Hybrid + Call Output,cat__City_Rohnert Park,0.0
+Hybrid + Call Output,cat__City_Rosamond,0.0
+Hybrid + Call Output,cat__City_Rough And Ready,0.0
+Hybrid + Call Output,cat__City_Round Mountain,0.0
+Hybrid + Call Output,cat__City_Saint Helena,0.0
+Hybrid + Call Output,cat__City_Salyer,0.0
+Hybrid + Call Output,cat__City_Samoa,0.0
+Hybrid + Call Output,cat__City_San Andreas,0.0
+Hybrid + Call Output,cat__City_San Anselmo,0.0
+Hybrid + Call Output,cat__City_San Bruno,0.0
+Hybrid + Call Output,cat__City_San Juan Capistrano,0.0
+Hybrid + Call Output,cat__City_San Carlos,0.0
+Hybrid + Call Output,cat__City_San Clemente,0.0
+Hybrid + Call Output,cat__City_San Dimas,0.0
+Hybrid + Call Output,cat__City_San Fernando,0.0
+Hybrid + Call Output,cat__City_San Geronimo,0.0
+Hybrid + Call Output,cat__City_San Gregorio,0.0
+Hybrid + Call Output,cat__City_San Jacinto,0.0
+Hybrid + Call Output,cat__City_San Joaquin,0.0
+Hybrid + Call Output,cat__City_San Juan Bautista,0.0
+Hybrid + Call Output,cat__City_Selma,0.0
+Hybrid + Call Output,cat__City_Shafter,0.0
+Hybrid + Call Output,cat__City_Sutter,0.0
+Hybrid + Call Output,cat__City_Shandon,0.0
+Hybrid + Call Output,cat__City_Spreckels,0.0
+Hybrid + Call Output,cat__City_Spring Valley,0.0
+Hybrid + Call Output,cat__City_Springville,0.0
+Hybrid + Call Output,cat__City_Standish,0.0
+Hybrid + Call Output,cat__City_Stanford,0.0
+Hybrid + Call Output,cat__City_Stevenson Ranch,0.0
+Hybrid + Call Output,cat__City_Stinson Beach,0.0
+Hybrid + Call Output,cat__City_Stonyford,0.0
+Hybrid + Call Output,cat__City_Stratford,0.0
+Hybrid + Call Output,cat__City_Strathmore,0.0
+Hybrid + Call Output,cat__City_Strawberry Valley,0.0
+Hybrid + Call Output,cat__City_Sugarloaf,0.0
+Hybrid + Call Output,cat__City_Suisun City,0.0
+Hybrid + Call Output,cat__City_Sultana,0.0
+Hybrid + Call Output,cat__City_Summerland,0.0
+Hybrid + Call Output,cat__City_Sun Valley,0.0
+Hybrid + Call Output,cat__City_Sunnyvale,0.0
+Hybrid + Call Output,cat__City_Sunol,0.0
+Hybrid + Call Output,cat__City_Sunset Beach,0.0
+Hybrid + Call Output,cat__City_Surfside,0.0
+Hybrid + Call Output,cat__City_Susanville,0.0
+Hybrid + Call Output,cat__City_South San Francisco,0.0
+Hybrid + Call Output,cat__City_South Lake Tahoe,0.0
+Hybrid + Call Output,cat__City_Orangevale,0.0
+Hybrid + Call Output,cat__City_Sloughhouse,0.0
+Hybrid + Call Output,cat__City_Shasta,0.0
+Hybrid + Call Output,cat__City_Shaver Lake,0.0
+Hybrid + Call Output,cat__City_Sheep Ranch,0.0
+Hybrid + Call Output,cat__City_Sheridan,0.0
+Hybrid + Call Output,cat__City_Shingletown,0.0
+Hybrid + Call Output,cat__City_Sierra City,0.0
+Hybrid + Call Output,cat__City_Sierra Madre,0.0
+Hybrid + Call Output,cat__City_Silverado,0.0
+Hybrid + Call Output,cat__City_Simi Valley,0.0
+Hybrid + Call Output,cat__City_Smartville,0.0
+Hybrid + Call Output,cat__City_Soulsbyville,0.0
+Hybrid + Call Output,cat__City_Snelling,0.0
+Hybrid + Call Output,cat__City_Soda Springs,0.0
+Hybrid + Call Output,cat__City_Solana Beach,0.0
+Hybrid + Call Output,cat__City_Soledad,0.0
+Hybrid + Call Output,cat__City_Solvang,0.0
+Hybrid + Call Output,cat__City_Somerset,0.0
+Hybrid + Call Output,cat__City_Somes Bar,0.0
+Hybrid + Call Output,cat__City_Sonora,0.0
+Hybrid + Call Output,cat__City_Soquel,0.0
+Hybrid + Call Output,cat__City_South El Monte,0.0
+Hybrid + Call Output,cat__City_Mc Kittrick,0.0
+Hybrid + Call Output,cat__City_Onyx,0.0
+Hybrid + Call Output,cat__City_French Camp,0.0
+Hybrid + Call Output,cat__City_Coulterville,0.0
+Hybrid + Call Output,cat__City_Courtland,0.0
+Hybrid + Call Output,cat__City_Covelo,0.0
+Hybrid + Call Output,cat__City_Crescent City,0.0
+Hybrid + Call Output,cat__City_Cressey,0.0
+Hybrid + Call Output,cat__City_Crestline,0.0
+Hybrid + Call Output,cat__City_Creston,0.0
+Hybrid + Call Output,cat__City_Crows Landing,0.0
+Hybrid + Call Output,cat__City_Cupertino,0.0
+Hybrid + Call Output,cat__City_Cutler,0.0
+Hybrid + Call Output,cat__City_Cypress,0.0
+Hybrid + Call Output,cat__City_Daggett,0.0
+Hybrid + Call Output,cat__City_Danville,0.0
+Hybrid + Call Output,cat__City_Davenport,0.0
+Hybrid + Call Output,cat__City_Davis Creek,0.0
+Hybrid + Call Output,cat__City_Death Valley,0.0
+Hybrid + Call Output,cat__City_Deer Park,0.0
+Hybrid + Call Output,cat__City_Del Rey,0.0
+Hybrid + Call Output,cat__City_Delano,0.0
+Hybrid + Call Output,cat__City_Delhi,0.0
+Hybrid + Call Output,cat__City_Denair,0.0
+Hybrid + Call Output,cat__City_Descanso,0.0
+Hybrid + Call Output,cat__City_Diamond Bar,0.0
+Hybrid + Call Output,cat__City_Diamond Springs,0.0
+Hybrid + Call Output,cat__City_Dillon Beach,0.0
+Hybrid + Call Output,cat__City_Dinuba,0.0
+Hybrid + Call Output,cat__City_Dixon,0.0
+Hybrid + Call Output,cat__City_Cottonwood,0.0
+Hybrid + Call Output,cat__City_Costa Mesa,0.0
+Hybrid + Call Output,cat__City_Corte Madera,0.0
+Hybrid + Call Output,cat__City_Clio,0.0
+Hybrid + Call Output,cat__City_Chatsworth,0.0
+Hybrid + Call Output,cat__City_Chester,0.0
+Hybrid + Call Output,cat__City_Chico,0.0
+Hybrid + Call Output,cat__City_Chilcoot,0.0
+Hybrid + Call Output,cat__City_Chino,0.0
+Hybrid + Call Output,cat__City_Chowchilla,0.0
+Hybrid + Call Output,cat__City_Claremont,0.0
+Hybrid + Call Output,cat__City_Clarksburg,0.0
+Hybrid + Call Output,cat__City_Clayton,0.0
+Hybrid + Call Output,cat__City_Clearlake,0.0
+Hybrid + Call Output,cat__City_Clearlake Oaks,0.0
+Hybrid + Call Output,cat__City_Clements,0.0
+Hybrid + Call Output,cat__City_Clipper Mills,0.0
+Hybrid + Call Output,cat__City_Corona Del Mar,0.0
+Hybrid + Call Output,cat__City_Cloverdale,0.0
+Hybrid + Call Output,cat__City_Coachella,0.0
+Hybrid + Call Output,cat__City_Coalinga,0.0
+Hybrid + Call Output,cat__City_Coarsegold,0.0
+Hybrid + Call Output,cat__City_Cobb,0.0
+Hybrid + Call Output,cat__City_Coleville,0.0
+Hybrid + Call Output,cat__City_Colfax,0.0
+Hybrid + Call Output,cat__City_Colton,0.0
+Hybrid + Call Output,cat__City_Columbia,0.0
+Hybrid + Call Output,cat__City_Colusa,0.0
+Hybrid + Call Output,cat__City_Cool,0.0
+Hybrid + Call Output,cat__City_Corning,0.0
+Hybrid + Call Output,cat__City_Dobbins,0.0
+Hybrid + Call Output,cat__City_Dorris,0.0
+Hybrid + Call Output,cat__City_Dos Palos,0.0
+Hybrid + Call Output,cat__City_Fillmore,0.0
+Hybrid + Call Output,cat__City_Eureka,0.0
+Hybrid + Call Output,cat__City_Fair Oaks,0.0
+Hybrid + Call Output,cat__City_Fairfax,0.0
+Hybrid + Call Output,cat__City_Fairfield,0.0
+Hybrid + Call Output,cat__City_Fall River Mills,0.0
+Hybrid + Call Output,cat__City_Farmersville,0.0
+Hybrid + Call Output,cat__City_Farmington,0.0
+Hybrid + Call Output,cat__City_Fawnskin,0.0
+Hybrid + Call Output,cat__City_Fellows,0.0
+Hybrid + Call Output,cat__City_Ferndale,0.0
+Hybrid + Call Output,cat__City_Fiddletown,0.0
+Hybrid + Call Output,cat__City_Fields Landing,0.0
+Hybrid + Call Output,cat__City_Firebaugh,0.0
+Hybrid + Call Output,cat__City_Essex,0.0
+Hybrid + Call Output,cat__City_Fish Camp,0.0
+Hybrid + Call Output,cat__City_Folsom,0.0
+Hybrid + Call Output,cat__City_Foothill Ranch,0.0
+Hybrid + Call Output,cat__City_Forbestown,0.0
+Hybrid + Call Output,cat__City_Forest Knolls,0.0
+Hybrid + Call Output,cat__City_Forest Ranch,0.0
+Hybrid + Call Output,cat__City_Foresthill,0.0
+Hybrid + Call Output,cat__City_Forks Of Salmon,0.0
+Hybrid + Call Output,cat__City_Fort Bidwell,0.0
+Hybrid + Call Output,cat__City_Fort Irwin,0.0
+Hybrid + Call Output,cat__City_Fountain Valley,0.0
+Hybrid + Call Output,cat__City_Fowler,0.0
+Hybrid + Call Output,cat__City_Etna,0.0
+Hybrid + Call Output,cat__City_Esparto,0.0
+Hybrid + Call Output,cat__City_Dos Rios,0.0
+Hybrid + Call Output,cat__City_Echo Lake,0.0
+Hybrid + Call Output,cat__City_Douglas City,0.0
+Hybrid + Call Output,cat__City_Downey,0.0
+Hybrid + Call Output,cat__City_Downieville,0.0
+Hybrid + Call Output,cat__City_Doyle,0.0
+Hybrid + Call Output,cat__City_Duarte,0.0
+Hybrid + Call Output,cat__City_Dulzura,0.0
+Hybrid + Call Output,cat__City_Duncans Mills,0.0
+Hybrid + Call Output,cat__City_Dunlap,0.0
+Hybrid + Call Output,cat__City_Dunsmuir,0.0
+Hybrid + Call Output,cat__City_Dutch Flat,0.0
+Hybrid + Call Output,cat__City_Eagleville,0.0
+Hybrid + Call Output,cat__City_Earlimart,0.0
+Hybrid + Call Output,cat__City_El Centro,0.0
+Hybrid + Call Output,cat__City_Escalon,0.0
+Hybrid + Call Output,cat__City_El Cerrito,0.0
+Hybrid + Call Output,cat__City_El Dorado,0.0
+Hybrid + Call Output,cat__City_El Dorado Hills,0.0
+Hybrid + Call Output,cat__City_El Nido,0.0
+Hybrid + Call Output,cat__City_El Portal,0.0
+Hybrid + Call Output,cat__City_El Segundo,0.0
+Hybrid + Call Output,cat__City_El Sobrante,0.0
+Hybrid + Call Output,cat__City_Eldridge,0.0
+Hybrid + Call Output,cat__City_Elk,0.0
+Hybrid + Call Output,cat__City_Elmira,0.0
+Hybrid + Call Output,cat__City_Emeryville,0.0
+Hybrid + Call Output,cat__City_Emigrant Gap,0.0
+Hybrid + Call Output,cat__City_Cerritos,0.0
+Hybrid + Call Output,cat__City_Ceres,0.0
+Hybrid + Call Output,cat__City_Cedar Glen,0.0
+Hybrid + Call Output,cat__City_Bella Vista,0.0
+Hybrid + Call Output,cat__City_Avila Beach,0.0
+Hybrid + Call Output,cat__City_Badger,0.0
+Hybrid + Call Output,cat__City_Baker,0.0
+Hybrid + Call Output,cat__City_Baldwin Park,0.0
+Hybrid + Call Output,cat__City_Ballico,0.0
+Hybrid + Call Output,cat__City_Bangor,0.0
+Hybrid + Call Output,cat__City_Barstow,0.0
+Hybrid + Call Output,cat__City_Bass Lake,0.0
+Hybrid + Call Output,cat__City_Bayside,0.0
+Hybrid + Call Output,cat__City_Beale Afb,0.0
+Hybrid + Call Output,cat__City_Beaumont,0.0
+Hybrid + Call Output,cat__City_Bell,0.0
+Hybrid + Call Output,cat__City_Bellflower,0.0
+Hybrid + Call Output,cat__City_Avalon,0.0
+Hybrid + Call Output,cat__City_Belmont,0.0
+Hybrid + Call Output,cat__City_Ben Lomond,0.0
+Hybrid + Call Output,cat__City_Benicia,0.0
+Hybrid + Call Output,cat__City_Benton,0.0
+Hybrid + Call Output,cat__City_Berry Creek,0.0
+Hybrid + Call Output,cat__City_Bethel Island,0.0
+Hybrid + Call Output,cat__City_Bieber,0.0
+Hybrid + Call Output,cat__City_Big Bear City,0.0
+Hybrid + Call Output,cat__City_Big Bear Lake,0.0
+Hybrid + Call Output,cat__City_Big Creek,0.0
+Hybrid + Call Output,cat__City_Big Oak Flat,0.0
+Hybrid + Call Output,cat__City_Big Pine,0.0
+Hybrid + Call Output,cat__City_Avenal,0.0
+Hybrid + Call Output,cat__City_Auburn,0.0
+Hybrid + Call Output,cat__City_Biggs,0.0
+Hybrid + Call Output,cat__City_Angwin,0.0
+Hybrid + Call Output,cat__City_Aguanga,0.0
+Hybrid + Call Output,cat__City_Alameda,0.0
+Hybrid + Call Output,cat__City_Alamo,0.0
+Hybrid + Call Output,cat__City_Albion,0.0
+Hybrid + Call Output,cat__City_Alderpoint,0.0
+Hybrid + Call Output,cat__City_Aliso Viejo,0.0
+Hybrid + Call Output,cat__City_Alleghany,0.0
+Hybrid + Call Output,cat__City_Alta,0.0
+Hybrid + Call Output,cat__City_Alviso,0.0
+Hybrid + Call Output,cat__City_Amador City,0.0
+Hybrid + Call Output,cat__City_Anderson,0.0
+Hybrid + Call Output,cat__City_Angelus Oaks,0.0
+Hybrid + Call Output,cat__City_Antelope,0.0
+Hybrid + Call Output,cat__City_Atwater,0.0
+Hybrid + Call Output,cat__City_Antioch,0.0
+Hybrid + Call Output,cat__City_Apple Valley,0.0
+Hybrid + Call Output,cat__City_Arbuckle,0.0
+Hybrid + Call Output,cat__City_Arcata,0.0
+Hybrid + Call Output,cat__City_Armona,0.0
+Hybrid + Call Output,cat__City_Arnold,0.0
+Hybrid + Call Output,cat__City_Aromas,0.0
+Hybrid + Call Output,cat__City_Arroyo Grande,0.0
+Hybrid + Call Output,cat__City_Artesia,0.0
+Hybrid + Call Output,cat__City_Arvin,0.0
+Hybrid + Call Output,cat__City_Atascadero,0.0
+Hybrid + Call Output,cat__City_Atherton,0.0
+Hybrid + Call Output,cat__City_Big Sur,0.0
+Hybrid + Call Output,cat__City_Bishop,0.0
+Hybrid + Call Output,cat__City_Cayucos,0.0
+Hybrid + Call Output,cat__City_Cardiff By The Sea,0.0
+Hybrid + Call Output,cat__City_California Hot Springs,0.0
+Hybrid + Call Output,cat__City_Calistoga,0.0
+Hybrid + Call Output,cat__City_Callahan,0.0
+Hybrid + Call Output,cat__City_Calpine,0.0
+Hybrid + Call Output,cat__City_Cambria,0.0
+Hybrid + Call Output,cat__City_Campbell,0.0
+Hybrid + Call Output,cat__City_Camptonville,0.0
+Hybrid + Call Output,cat__City_Canoga Park,0.0
+Hybrid + Call Output,cat__City_Cantua Creek,0.0
+Hybrid + Call Output,cat__City_Canyon Country,0.0
+Hybrid + Call Output,cat__City_Capay,0.0
+Hybrid + Call Output,cat__City_Capistrano Beach,0.0
+Hybrid + Call Output,cat__City_Carlotta,0.0
+Hybrid + Call Output,cat__City_Calexico,0.0
+Hybrid + Call Output,cat__City_Carmel,0.0
+Hybrid + Call Output,cat__City_Carmel By The Sea,0.0
+Hybrid + Call Output,cat__City_Carmel Valley,0.0
+Hybrid + Call Output,cat__City_Carmichael,0.0
+Hybrid + Call Output,cat__City_Carnelian Bay,0.0
+Hybrid + Call Output,cat__City_Casmalia,0.0
+Hybrid + Call Output,cat__City_Cassel,0.0
+Hybrid + Call Output,cat__City_Castaic,0.0
+Hybrid + Call Output,cat__City_Castella,0.0
+Hybrid + Call Output,cat__City_Castroville,0.0
+Hybrid + Call Output,cat__City_Cathedral City,0.0
+Hybrid + Call Output,cat__City_Catheys Valley,0.0
+Hybrid + Call Output,cat__City_Caliente,0.0
+Hybrid + Call Output,cat__City_Calabasas,0.0
+Hybrid + Call Output,cat__City_Blairsden Graeagle,0.0
+Hybrid + Call Output,cat__City_Brawley,0.0
+Hybrid + Call Output,cat__City_Blocksburg,0.0
+Hybrid + Call Output,cat__City_Bloomington,0.0
+Hybrid + Call Output,cat__City_Blythe,0.0
+Hybrid + Call Output,cat__City_Bodega,0.0
+Hybrid + Call Output,cat__City_Bodega Bay,0.0
+Hybrid + Call Output,cat__City_Bodfish,0.0
+Hybrid + Call Output,cat__City_Boonville,0.0
+Hybrid + Call Output,cat__City_Borrego Springs,0.0
+Hybrid + Call Output,cat__City_Boulder Creek,0.0
+Hybrid + Call Output,cat__City_Boulevard,0.0
+Hybrid + Call Output,cat__City_Bradley,0.0
+Hybrid + Call Output,cat__City_Branscomb,0.0
+Hybrid + Call Output,cat__City_Brentwood,0.0
+Hybrid + Call Output,cat__City_Byron,0.0
+Hybrid + Call Output,cat__City_Bridgeport,0.0
+Hybrid + Call Output,cat__City_Bridgeville,0.0
+Hybrid + Call Output,cat__City_Brisbane,0.0
+Hybrid + Call Output,cat__City_Brookdale,0.0
+Hybrid + Call Output,cat__City_Brooks,0.0
+Hybrid + Call Output,cat__City_Browns Valley,0.0
+Hybrid + Call Output,cat__City_Brownsville,0.0
+Hybrid + Call Output,cat__City_Buellton,0.0
+Hybrid + Call Output,cat__City_Burnt Ranch,0.0
+Hybrid + Call Output,cat__City_Burson,0.0
+Hybrid + Call Output,cat__City_Butte City,0.0
+Hybrid + Call Output,cat__City_Buttonwillow,0.0
+Hybrid + Call Output,cat__City_Frazier Park,0.0
+Hybrid + Call Output,cat__City_Friant,0.0
+Hybrid + Call Output,cat__City_Olema,0.0
+Hybrid + Call Output,cat__City_Galt,0.0
+Hybrid + Call Output,cat__City_Lytle Creek,0.0
+Hybrid + Call Output,cat__City_Macdoel,0.0
+Hybrid + Call Output,cat__City_Mad River,0.0
+Hybrid + Call Output,cat__City_Madeline,0.0
+Hybrid + Call Output,cat__City_Madera,0.0
+Hybrid + Call Output,cat__City_Madison,0.0
+Hybrid + Call Output,cat__City_Mammoth Lakes,0.0
+Hybrid + Call Output,cat__City_Manchester,0.0
+Hybrid + Call Output,cat__City_Manhattan Beach,0.0
+Hybrid + Call Output,cat__City_Manteca,0.0
+Hybrid + Call Output,cat__City_Manton,0.0
+Hybrid + Call Output,cat__City_Marina,0.0
+Hybrid + Call Output,cat__City_Markleeville,0.0
+Hybrid + Call Output,cat__City_Marshall,0.0
+Hybrid + Call Output,cat__City_Martinez,0.0
+Hybrid + Call Output,cat__City_Marysville,0.0
+Hybrid + Call Output,cat__City_Maxwell,0.0
+Hybrid + Call Output,cat__City_Maywood,0.0
+Hybrid + Call Output,cat__City_Mc Farland,0.0
+Hybrid + Call Output,cat__City_Mcarthur,0.0
+Hybrid + Call Output,cat__City_Mccloud,0.0
+Hybrid + Call Output,cat__City_Mckinleyville,0.0
+Hybrid + Call Output,cat__City_Meadow Valley,0.0
+Hybrid + Call Output,cat__City_Meadow Vista,0.0
+Hybrid + Call Output,cat__City_Mendocino,0.0
+Hybrid + Call Output,cat__City_Mendota,0.0
+Hybrid + Call Output,cat__City_Menifee,0.0
+Hybrid + Call Output,cat__City_Lynwood,0.0
+Hybrid + Call Output,cat__City_Loyalton,0.0
+Hybrid + Call Output,cat__City_Lotus,0.0
+Hybrid + Call Output,cat__City_Lockwood,0.0
+Hybrid + Call Output,cat__City_Lemoore,0.0
+Hybrid + Call Output,cat__City_Likely,0.0
+Hybrid + Call Output,cat__City_Lincoln,0.0
+Hybrid + Call Output,cat__City_Linden,0.0
+Hybrid + Call Output,cat__City_Lindsay,0.0
+Hybrid + Call Output,cat__City_Litchfield,0.0
+Hybrid + Call Output,cat__City_Little River,0.0
+Hybrid + Call Output,cat__City_Littlerock,0.0
+Hybrid + Call Output,cat__City_Live Oak,0.0
+Hybrid + Call Output,cat__City_Livingston,0.0
+Hybrid + Call Output,cat__City_Llano,0.0
+Hybrid + Call Output,cat__City_Lockeford,0.0
+Hybrid + Call Output,cat__City_Lodi,0.0
+Hybrid + Call Output,cat__City_Lost Hills,0.0
+Hybrid + Call Output,cat__City_Loma Linda,0.0
+Hybrid + Call Output,cat__City_Loma Mar,0.0
+Hybrid + Call Output,cat__City_Lone Pine,0.0
+Hybrid + Call Output,cat__City_Long Barn,0.0
+Hybrid + Call Output,cat__City_Lookout,0.0
+Hybrid + Call Output,cat__City_Loomis,0.0
+Hybrid + Call Output,cat__City_Los Alamitos,0.0
+Hybrid + Call Output,cat__City_Los Altos,0.0
+Hybrid + Call Output,cat__City_Los Banos,0.0
+Hybrid + Call Output,cat__City_Los Molinos,0.0
+Hybrid + Call Output,cat__City_Los Olivos,0.0
+Hybrid + Call Output,cat__City_Los Osos,0.0
+Hybrid + Call Output,cat__City_Menlo Park,0.0
+Hybrid + Call Output,cat__City_Merced,0.0
+Hybrid + Call Output,cat__City_Meridian,0.0
+Hybrid + Call Output,cat__City_Niland,0.0
+Hybrid + Call Output,cat__City_Myers Flat,0.0
+Hybrid + Call Output,cat__City_Napa,0.0
+Hybrid + Call Output,cat__City_Navarro,0.0
+Hybrid + Call Output,cat__City_Needles,0.0
+Hybrid + Call Output,cat__City_Nevada City,0.0
+Hybrid + Call Output,cat__City_New Cuyama,0.0
+Hybrid + Call Output,cat__City_Newberry Springs,0.0
+Hybrid + Call Output,cat__City_Newman,0.0
+Hybrid + Call Output,cat__City_Newport Coast,0.0
+Hybrid + Call Output,cat__City_Nicasio,0.0
+Hybrid + Call Output,cat__City_Nice,0.0
+Hybrid + Call Output,cat__City_Nicolaus,0.0
+Hybrid + Call Output,cat__City_Nipton,0.0
+Hybrid + Call Output,cat__City_Murphys,0.0
+Hybrid + Call Output,cat__City_Norco,0.0
+Hybrid + Call Output,cat__City_North Fork,0.0
+Hybrid + Call Output,cat__City_Norwalk,0.0
+Hybrid + Call Output,cat__City_Novato,0.0
+Hybrid + Call Output,cat__City_Nuevo,0.0
+Hybrid + Call Output,cat__City_O Neals,0.0
+Hybrid + Call Output,cat__City_Oak Park,0.0
+Hybrid + Call Output,cat__City_Oak Run,0.0
+Hybrid + Call Output,cat__City_Oak View,0.0
+Hybrid + Call Output,cat__City_Oakdale,0.0
+Hybrid + Call Output,cat__City_Oakhurst,0.0
+Hybrid + Call Output,cat__City_Oakley,0.0
+Hybrid + Call Output,cat__City_Murrieta,0.0
+Hybrid + Call Output,cat__City_Mt Baldy,0.0
+Hybrid + Call Output,cat__City_Mi Wuk Village,0.0
+Hybrid + Call Output,cat__City_Montclair,0.0
+Hybrid + Call Output,cat__City_Middletown,0.0
+Hybrid + Call Output,cat__City_Midway City,0.0
+Hybrid + Call Output,cat__City_Milford,0.0
+Hybrid + Call Output,cat__City_Mill Creek,0.0
+Hybrid + Call Output,cat__City_Mill Valley,0.0
+Hybrid + Call Output,cat__City_Millbrae,0.0
+Hybrid + Call Output,cat__City_Millville,0.0
+Hybrid + Call Output,cat__City_Milpitas,0.0
+Hybrid + Call Output,cat__City_Mira Loma,0.0
+Hybrid + Call Output,cat__City_Mission Viejo,0.0
+Hybrid + Call Output,cat__City_Mokelumne Hill,0.0
+Hybrid + Call Output,cat__City_Montague,0.0
+Hybrid + Call Output,cat__City_Monte Rio,0.0
+Hybrid + Call Output,cat__City_Mountain View,0.0
+Hybrid + Call Output,cat__City_Montebello,0.0
+Hybrid + Call Output,cat__City_Monterey,0.0
+Hybrid + Call Output,cat__City_Montrose,0.0
+Hybrid + Call Output,cat__City_Morgan Hill,0.0
+Hybrid + Call Output,cat__City_Morro Bay,0.0
+Hybrid + Call Output,cat__City_Moss Beach,0.0
+Hybrid + Call Output,cat__City_Moss Landing,0.0
+Hybrid + Call Output,cat__City_Mount Hamilton,0.0
+Hybrid + Call Output,cat__City_Mount Hermon,0.0
+Hybrid + Call Output,cat__City_Mount Shasta,0.0
+Hybrid + Call Output,cat__City_Mountain Center,0.0
+Hybrid + Call Output,cat__City_Mountain Ranch,0.0
+Hybrid + Call Output,cat__City_Lemon Grove,0.0
+Hybrid + Call Output,cat__City_Lemon Cove,0.0
+Hybrid + Call Output,cat__City_Leggett,0.0
+Hybrid + Call Output,cat__City_Helm,0.0
+Hybrid + Call Output,cat__City_Gualala,0.0
+Hybrid + Call Output,cat__City_Gustine,0.0
+Hybrid + Call Output,cat__City_Half Moon Bay,0.0
+Hybrid + Call Output,cat__City_Hanford,0.0
+Hybrid + Call Output,cat__City_Harbor City,0.0
+Hybrid + Call Output,cat__City_Hathaway Pines,0.0
+Hybrid + Call Output,cat__City_Hawaiian Gardens,0.0
+Hybrid + Call Output,cat__City_Hawthorne,0.0
+Hybrid + Call Output,cat__City_Hayfork,0.0
+Hybrid + Call Output,cat__City_Healdsburg,0.0
+Hybrid + Call Output,cat__City_Heber,0.0
+Hybrid + Call Output,cat__City_Helendale,0.0
+Hybrid + Call Output,cat__City_Herald,0.0
+Hybrid + Call Output,cat__City_Grover Beach,0.0
+Hybrid + Call Output,cat__City_Hercules,0.0
+Hybrid + Call Output,cat__City_Hermosa Beach,0.0
+Hybrid + Call Output,cat__City_Hesperia,0.0
+Hybrid + Call Output,cat__City_Highland,0.0
+Hybrid + Call Output,cat__City_Hilmar,0.0
+Hybrid + Call Output,cat__City_Hinkley,0.0
+Hybrid + Call Output,cat__City_Holtville,0.0
+Hybrid + Call Output,cat__City_Homeland,0.0
+Hybrid + Call Output,cat__City_Honeydew,0.0
+Hybrid + Call Output,cat__City_Hoopa,0.0
+Hybrid + Call Output,cat__City_Hornbrook,0.0
+Hybrid + Call Output,cat__City_Hornitos,0.0
+Hybrid + Call Output,cat__City_Guadalupe,0.0
+Hybrid + Call Output,cat__City_Groveland,0.0
+Hybrid + Call Output,cat__City_Huntington Park,0.0
+Hybrid + Call Output,cat__City_Goodyears Bar,0.0
+Hybrid + Call Output,cat__City_Garberville,0.0
+Hybrid + Call Output,cat__City_Garden Valley,0.0
+Hybrid + Call Output,cat__City_Gasquet,0.0
+Hybrid + Call Output,cat__City_Gazelle,0.0
+Hybrid + Call Output,cat__City_Georgetown,0.0
+Hybrid + Call Output,cat__City_Gerber,0.0
+Hybrid + Call Output,cat__City_Gilroy,0.0
+Hybrid + Call Output,cat__City_Glen Ellen,0.0
+Hybrid + Call Output,cat__City_Glencoe,0.0
+Hybrid + Call Output,cat__City_Glennville,0.0
+Hybrid + Call Output,cat__City_Gold Run,0.0
+Hybrid + Call Output,cat__City_Gonzales,0.0
+Hybrid + Call Output,cat__City_Granada Hills,0.0
+Hybrid + Call Output,cat__City_Grizzly Flats,0.0
+Hybrid + Call Output,cat__City_Grand Terrace,0.0
+Hybrid + Call Output,cat__City_Granite Bay,0.0
+Hybrid + Call Output,cat__City_Grass Valley,0.0
+Hybrid + Call Output,cat__City_Graton,0.0
+Hybrid + Call Output,cat__City_Green Valley Lake,0.0
+Hybrid + Call Output,cat__City_Greenfield,0.0
+Hybrid + Call Output,cat__City_Greenview,0.0
+Hybrid + Call Output,cat__City_Greenville,0.0
+Hybrid + Call Output,cat__City_Greenwood,0.0
+Hybrid + Call Output,cat__City_Grenada,0.0
+Hybrid + Call Output,cat__City_Gridley,0.0
+Hybrid + Call Output,cat__City_Grimes,0.0
+Hybrid + Call Output,cat__City_Hughson,0.0
+Hybrid + Call Output,cat__City_Huron,0.0
+Hybrid + Call Output,cat__City_Lebec,0.0
+Hybrid + Call Output,cat__City_Lagunitas,0.0
+Hybrid + Call Output,cat__City_Kyburz,0.0
+Hybrid + Call Output,cat__City_La Canada Flintridge,0.0
+Hybrid + Call Output,cat__City_La Crescenta,0.0
+Hybrid + Call Output,cat__City_La Grange,0.0
+Hybrid + Call Output,cat__City_La Habra,0.0
+Hybrid + Call Output,cat__City_La Honda,0.0
+Hybrid + Call Output,cat__City_La Mirada,0.0
+Hybrid + Call Output,cat__City_La Quinta,0.0
+Hybrid + Call Output,cat__City_La Verne,0.0
+Hybrid + Call Output,cat__City_Ladera Ranch,0.0
+Hybrid + Call Output,cat__City_Lafayette,0.0
+Hybrid + Call Output,cat__City_Laguna Niguel,0.0
+Hybrid + Call Output,cat__City_Lake Arrowhead,0.0
+Hybrid + Call Output,cat__City_Kneeland,0.0
+Hybrid + Call Output,cat__City_Lake Elsinore,0.0
+Hybrid + Call Output,cat__City_Lake Forest,0.0
+Hybrid + Call Output,cat__City_Lake Hughes,0.0
+Hybrid + Call Output,cat__City_Lake Isabella,0.0
+Hybrid + Call Output,cat__City_Lakeport,0.0
+Hybrid + Call Output,cat__City_Lakeshore,0.0
+Hybrid + Call Output,cat__City_Lakeside,0.0
+Hybrid + Call Output,cat__City_Lamont,0.0
+Hybrid + Call Output,cat__City_Landers,0.0
+Hybrid + Call Output,cat__City_Larkspur,0.0
+Hybrid + Call Output,cat__City_Laton,0.0
+Hybrid + Call Output,cat__City_Laytonville,0.0
+Hybrid + Call Output,cat__City_Korbel,0.0
+Hybrid + Call Output,cat__City_Kirkwood,0.0
+Hybrid + Call Output,cat__City_Hyampom,0.0
+Hybrid + Call Output,cat__City_Janesville,0.0
+Hybrid + Call Output,cat__City_Hydesville,0.0
+Hybrid + Call Output,cat__City_Igo,0.0
+Hybrid + Call Output,cat__City_Imperial,0.0
+Hybrid + Call Output,cat__City_Imperial Beach,0.0
+Hybrid + Call Output,cat__City_Independence,0.0
+Hybrid + Call Output,cat__City_Indio,0.0
+Hybrid + Call Output,cat__City_Inverness,0.0
+Hybrid + Call Output,cat__City_Inyokern,0.0
+Hybrid + Call Output,cat__City_Ione,0.0
+Hybrid + Call Output,cat__City_Isleton,0.0
+Hybrid + Call Output,cat__City_Jackson,0.0
+Hybrid + Call Output,cat__City_Jamestown,0.0
+Hybrid + Call Output,cat__City_Jenner,0.0
+Hybrid + Call Output,cat__City_Kingsburg,0.0
+Hybrid + Call Output,cat__City_Jolon,0.0
+Hybrid + Call Output,cat__City_Joshua Tree,0.0
+Hybrid + Call Output,cat__City_Junction City,0.0
+Hybrid + Call Output,cat__City_June Lake,0.0
+Hybrid + Call Output,cat__City_Keeler,0.0
+Hybrid + Call Output,cat__City_Kelseyville,0.0
+Hybrid + Call Output,cat__City_Kenwood,0.0
+Hybrid + Call Output,cat__City_Kerman,0.0
+Hybrid + Call Output,cat__City_Kettleman City,0.0
+Hybrid + Call Output,cat__City_Keyes,0.0
+Hybrid + Call Output,cat__City_King City,0.0
+Hybrid + Call Output,cat__City_Kings Beach,0.0
+Hybrid + Call Output,cat__City_Lucerne,0.0
+Structured Only (No Call Output),cat__Contract_Month-to-month,0.09684131801410399
+Structured Only (No Call Output),num__Tenure Months,0.07093609939905152
+Structured Only (No Call Output),num__Total Charges,0.05708190556229864
+Structured Only (No Call Output),cat__Tech Support_No,0.05173672307900692
+Structured Only (No Call Output),cat__Contract_Two year,0.04785068594970593
+Structured Only (No Call Output),cat__Online Security_No,0.04338061601380062
+Structured Only (No Call Output),cat__Dependents_No,0.04290749101827205
+Structured Only (No Call Output),cat__Dependents_Yes,0.04255145338736236
+Structured Only (No Call Output),cat__Internet Service_Fiber optic,0.04009258980221586
+Structured Only (No Call Output),cat__Payment Method_Electronic check,0.035457392754279955
+Structured Only (No Call Output),num__Monthly Charges,0.03442276909114267
+Structured Only (No Call Output),cat__Online Backup_No,0.023549878964315256
+Structured Only (No Call Output),num__CLTV,0.022293821615726888
+Structured Only (No Call Output),cat__Online Security_Yes,0.02097629656205269
+Structured Only (No Call Output),cat__Contract_One year,0.020720258284333378
+Structured Only (No Call Output),cat__Online Security_No internet service,0.019680969636054802
+Structured Only (No Call Output),cat__Streaming Movies_No internet service,0.01847980817777395
+Structured Only (No Call Output),cat__Internet Service_DSL,0.0181239318420559
+Structured Only (No Call Output),cat__Device Protection_No internet service,0.01790070678471937
+Structured Only (No Call Output),cat__Tech Support_Yes,0.01744178038018764
+Structured Only (No Call Output),cat__Internet Service_No,0.017021661739071294
+Structured Only (No Call Output),cat__Device Protection_No,0.016788340948686375
+Structured Only (No Call Output),num__Zip Code,0.015725382858999538
+Structured Only (No Call Output),cat__Paperless Billing_No,0.015174112367036781
+Structured Only (No Call Output),cat__Online Backup_No internet service,0.014863199565182136
+Structured Only (No Call Output),cat__Tech Support_No internet service,0.014361570918700871
+Structured Only (No Call Output),cat__Streaming TV_No internet service,0.011999431587491964
+Structured Only (No Call Output),cat__Paperless Billing_Yes,0.011579282414528979
+Structured Only (No Call Output),cat__Payment Method_Credit card (automatic),0.010851396338377844
+Structured Only (No Call Output),cat__Partner_Yes,0.008790389672394166
+Structured Only (No Call Output),cat__Online Backup_Yes,0.008622446667935116
+Structured Only (No Call Output),cat__Payment Method_Bank transfer (automatic),0.008265525925697263
+Structured Only (No Call Output),cat__Partner_No,0.007381863514748392
+Structured Only (No Call Output),cat__Senior Citizen_Yes,0.00627461902428247
+Structured Only (No Call Output),cat__Streaming TV_No,0.006241555499937946
+Structured Only (No Call Output),cat__Senior Citizen_No,0.005512868982474999
+Structured Only (No Call Output),cat__Device Protection_Yes,0.005299772027809186
+Structured Only (No Call Output),cat__Streaming Movies_Yes,0.005241373671548019
+Structured Only (No Call Output),cat__Streaming Movies_No,0.00519470222644813
+Structured Only (No Call Output),cat__Streaming TV_Yes,0.004686504482774927
+Structured Only (No Call Output),cat__Payment Method_Mailed check,0.0046101946881923995
+Structured Only (No Call Output),cat__Multiple Lines_Yes,0.004028725926635495
+Structured Only (No Call Output),cat__Gender_Female,0.003163809574813491
+Structured Only (No Call Output),cat__Multiple Lines_No,0.0031338316991250145
+Structured Only (No Call Output),cat__Gender_Male,0.0030614245242425193
+Structured Only (No Call Output),cat__Phone Service_Yes,0.002161495011796517
+Structured Only (No Call Output),cat__Multiple Lines_No phone service,0.0020986925069493155
+Structured Only (No Call Output),cat__Phone Service_No,0.0018876774856651268
+Structured Only (No Call Output),cat__City_Los Angeles,0.0014441695993741303
+Structured Only (No Call Output),cat__City_San Diego,0.0012036511578418347
+Structured Only (No Call Output),cat__City_Glendale,0.000860606488973477
+Structured Only (No Call Output),cat__City_Bakersfield,0.0008149044504060966
+Structured Only (No Call Output),cat__City_Sacramento,0.000803406280685665
+Structured Only (No Call Output),cat__City_San Jose,0.0007540827716539796
+Structured Only (No Call Output),cat__City_San Francisco,0.0005402659684871618
+Structured Only (No Call Output),cat__City_Whittier,0.0004194692294929664
+Structured Only (No Call Output),cat__City_Fresno,0.0004150957290201871
+Structured Only (No Call Output),cat__City_Modesto,0.0003854610435178728
+Structured Only (No Call Output),cat__City_Oakland,0.00037812658880424956
+Structured Only (No Call Output),cat__City_San Bernardino,0.0003657846732416411
+Structured Only (No Call Output),cat__City_Long Beach,0.0003611434593157716
+Structured Only (No Call Output),cat__City_Santa Barbara,0.0003349833219878755
+Structured Only (No Call Output),cat__City_Pasadena,0.00033389562520899
+Structured Only (No Call Output),cat__City_Anaheim,0.00031751123840984257
+Structured Only (No Call Output),cat__City_Stockton,0.0002914799342679576
+Structured Only (No Call Output),cat__City_Santa Rosa,0.00028647410782054876
+Structured Only (No Call Output),cat__City_Santa Monica,0.0002639264023352057
+Structured Only (No Call Output),cat__City_Smith River,0.0002634348100992912
+Structured Only (No Call Output),cat__City_Fullerton,0.00025680904695453096
+Structured Only (No Call Output),cat__City_Riverside,0.0002547543242334359
+Structured Only (No Call Output),cat__City_Irvine,0.00021863220579415517
+Structured Only (No Call Output),cat__City_Burbank,0.00020940571704669198
+Structured Only (No Call Output),cat__City_Mckinleyville,0.00020727211293474816
+Structured Only (No Call Output),cat__City_Orange,0.00019419930876518824
+Structured Only (No Call Output),cat__City_Pomona,0.00016320577947246293
+Structured Only (No Call Output),cat__City_Los Gatos,0.00016109459535039943
+Structured Only (No Call Output),cat__City_Fremont,0.00015411656484273976
+Structured Only (No Call Output),cat__City_Chula Vista,0.0001505066204305224
+Structured Only (No Call Output),cat__City_Compton,0.00014887608692933663
+Structured Only (No Call Output),cat__City_Upland,0.00014864037278183794
+Structured Only (No Call Output),cat__City_West Covina,0.00014788897616630365
+Structured Only (No Call Output),cat__City_Beverly Hills,0.00014690240972612211
+Structured Only (No Call Output),cat__City_Ontario,0.00014648308639255965
+Structured Only (No Call Output),cat__City_Berkeley,0.0001423864337374406
+Structured Only (No Call Output),cat__City_Gardena,0.0001404113502467642
+Structured Only (No Call Output),cat__City_Lakewood,0.0001378453302018176
+Structured Only (No Call Output),cat__City_Ventura,0.00013712076804101074
+Structured Only (No Call Output),cat__City_Rancho Cucamonga,0.00013001023750192043
+Structured Only (No Call Output),cat__City_San Pedro,0.00012838729549111046
+Structured Only (No Call Output),cat__City_Oceanside,0.00012799143822517806
+Structured Only (No Call Output),cat__City_Van Nuys,0.00012775038070994292
+Structured Only (No Call Output),cat__City_El Cajon,0.00012768803072029937
+Structured Only (No Call Output),cat__City_Lompoc,0.00012544565297666627
+Structured Only (No Call Output),cat__City_Malibu,0.0001253077735025285
+Structured Only (No Call Output),cat__City_North Hollywood,0.00012463184583901604
+Structured Only (No Call Output),cat__City_San Dimas,0.00012431552387542644
+Structured Only (No Call Output),cat__City_Santa Ana,0.00012285832849710142
+Structured Only (No Call Output),cat__City_Saint Helena,0.00011850365167049829
+Structured Only (No Call Output),cat__City_Badger,0.00011807992339922611
+Structured Only (No Call Output),cat__City_Vallejo,0.00011463693292642438
+Structured Only (No Call Output),cat__City_Eldridge,0.00011294347092345417
+Structured Only (No Call Output),cat__City_Corona,0.00011144349453453416
+Structured Only (No Call Output),cat__City_Richmond,0.00011028244488586996
+Structured Only (No Call Output),cat__City_Mountain View,0.00011004371636098758
+Structured Only (No Call Output),cat__City_Daly City,0.00010975543456669645
+Structured Only (No Call Output),cat__City_Frazier Park,0.0001095149387434371
+Structured Only (No Call Output),cat__City_Truckee,0.00010802407696551977
+Structured Only (No Call Output),cat__City_South Lake Tahoe,0.00010783421797609473
+Structured Only (No Call Output),cat__City_Encino,0.00010619904709974727
+Structured Only (No Call Output),cat__City_La Mesa,0.0001053884375410892
+Structured Only (No Call Output),cat__City_Santa Clara,0.00010481789308224934
+Structured Only (No Call Output),cat__City_Woodland,0.00010381265060214243
+Structured Only (No Call Output),cat__City_Penryn,0.00010244201234594633
+Structured Only (No Call Output),cat__City_San Mateo,0.00010179923489199234
+Structured Only (No Call Output),cat__City_San Leandro,0.0001002976322900961
+Structured Only (No Call Output),cat__City_Sunnyvale,9.810240447373827e-05
+Structured Only (No Call Output),cat__City_Santa Cruz,9.780885050203286e-05
+Structured Only (No Call Output),cat__City_Pauma Valley,9.593839455891084e-05
+Structured Only (No Call Output),cat__City_Santa Maria,9.34277383027661e-05
+Structured Only (No Call Output),cat__City_Stanton,9.340891464618003e-05
+Structured Only (No Call Output),cat__City_Exeter,9.304520063619847e-05
+Structured Only (No Call Output),cat__City_Artesia,9.157164144275368e-05
+Structured Only (No Call Output),cat__City_San Gabriel,9.050276092102056e-05
+Structured Only (No Call Output),cat__City_Torrance,8.998969194704104e-05
+Structured Only (No Call Output),cat__City_La Puente,8.927385332800426e-05
+Structured Only (No Call Output),cat__City_Garden Grove,8.868881939950429e-05
+Structured Only (No Call Output),cat__City_Chico,8.792513930605807e-05
+Structured Only (No Call Output),cat__City_San Luis Obispo,8.758982133891896e-05
+Structured Only (No Call Output),cat__City_Hayward,8.677208049307259e-05
+Structured Only (No Call Output),cat__City_La Jolla,8.548652325757869e-05
+Structured Only (No Call Output),cat__City_Green Valley Lake,8.378589270848203e-05
+Structured Only (No Call Output),cat__City_Vista,8.34251075459887e-05
+Structured Only (No Call Output),cat__City_Visalia,8.206279069255574e-05
+Structured Only (No Call Output),cat__City_Seeley,8.179693962638905e-05
+Structured Only (No Call Output),cat__City_Annapolis,8.149698692818488e-05
+Structured Only (No Call Output),cat__City_Manhattan Beach,8.001245452778294e-05
+Structured Only (No Call Output),cat__City_Sherman Oaks,7.910090573332785e-05
+Structured Only (No Call Output),cat__City_Sylmar,7.902400785478965e-05
+Structured Only (No Call Output),cat__City_Port Hueneme,7.801559902622981e-05
+Structured Only (No Call Output),cat__City_El Monte,7.75588409322414e-05
+Structured Only (No Call Output),cat__City_Concord,7.737591227532884e-05
+Structured Only (No Call Output),cat__City_Inglewood,7.686108064849203e-05
+Structured Only (No Call Output),cat__City_Brea,7.518501474674696e-05
+Structured Only (No Call Output),cat__City_Roseville,7.517409488124833e-05
+Structured Only (No Call Output),cat__City_Rialto,7.477736555491095e-05
+Structured Only (No Call Output),cat__City_Sun City,7.420472162524764e-05
+Structured Only (No Call Output),cat__City_Redwood City,7.267779756157352e-05
+Structured Only (No Call Output),cat__City_Rancho Palos Verdes,7.261008757248257e-05
+Structured Only (No Call Output),cat__City_Palm Springs,7.225637170991143e-05
+Structured Only (No Call Output),cat__City_Emigrant Gap,7.199185579862386e-05
+Structured Only (No Call Output),cat__City_Elk Grove,7.119341949289205e-05
+Structured Only (No Call Output),cat__City_Calabasas,7.110509775648602e-05
+Structured Only (No Call Output),cat__City_Redondo Beach,7.092670376333085e-05
+Structured Only (No Call Output),cat__City_Bolinas,7.058993550308934e-05
+Structured Only (No Call Output),cat__City_Wallace,7.024271992726915e-05
+Structured Only (No Call Output),cat__City_Palo Alto,7.005864976460716e-05
+Structured Only (No Call Output),cat__City_Temecula,6.983326322069162e-05
+Structured Only (No Call Output),cat__City_Huntington Beach,6.947547689462055e-05
+Structured Only (No Call Output),cat__City_Yorba Linda,6.945198886342715e-05
+Structured Only (No Call Output),cat__City_Pope Valley,6.912017690300372e-05
+Structured Only (No Call Output),cat__City_Tollhouse,6.736508662065568e-05
+Structured Only (No Call Output),cat__City_Guatay,6.688437095383065e-05
+Structured Only (No Call Output),cat__City_Moreno Valley,6.56232430471096e-05
+Structured Only (No Call Output),cat__City_Oxnard,6.454103038143663e-05
+Structured Only (No Call Output),cat__City_Palmdale,6.440953026803135e-05
+Structured Only (No Call Output),cat__City_Olivehurst,6.420352297628684e-05
+Structured Only (No Call Output),cat__City_Cardiff By The Sea,6.342101476280337e-05
+Structured Only (No Call Output),cat__City_Westlake Village,6.317513346433213e-05
+Structured Only (No Call Output),cat__City_Encinitas,6.297070650276241e-05
+Structured Only (No Call Output),cat__City_Grizzly Flats,6.22391294659338e-05
+Structured Only (No Call Output),cat__City_Bonsall,6.128455717273211e-05
+Structured Only (No Call Output),cat__City_Winterhaven,6.0503234020691246e-05
+Structured Only (No Call Output),cat__City_West Point,6.028758984393663e-05
+Structured Only (No Call Output),cat__City_Palo Verde,6.010329773190389e-05
+Structured Only (No Call Output),cat__City_Newport Beach,5.994317603748805e-05
+Structured Only (No Call Output),cat__City_Hacienda Heights,5.99419637837787e-05
+Structured Only (No Call Output),cat__City_Piru,5.9294478872814746e-05
+Structured Only (No Call Output),cat__City_Indio,5.9252681626795935e-05
+Structured Only (No Call Output),cat__City_Johannesburg,5.9139185460240444e-05
+Structured Only (No Call Output),cat__City_Meridian,5.9132495679596004e-05
+Structured Only (No Call Output),cat__City_Covina,5.8517879136407656e-05
+Structured Only (No Call Output),cat__City_Montague,5.731752427233651e-05
+Structured Only (No Call Output),cat__City_Strawberry Valley,5.7294957781384894e-05
+Structured Only (No Call Output),cat__City_Studio City,5.706221801259006e-05
+Structured Only (No Call Output),cat__City_Fort Jones,5.697234722486692e-05
+Structured Only (No Call Output),cat__City_Palm Desert,5.6846757844422664e-05
+Structured Only (No Call Output),cat__City_Descanso,5.652060260725499e-05
+Structured Only (No Call Output),cat__City_Bellflower,5.58002517781211e-05
+Structured Only (No Call Output),cat__City_Pilot Hill,5.575859215276427e-05
+Structured Only (No Call Output),cat__City_Sonoma,5.574777647524329e-05
+Structured Only (No Call Output),cat__City_Mount Laguna,5.5079729354093775e-05
+Structured Only (No Call Output),cat__City_Culver City,5.484108247275741e-05
+Structured Only (No Call Output),cat__City_Redlands,5.441496019648859e-05
+Structured Only (No Call Output),cat__City_California City,5.406085490782052e-05
+Structured Only (No Call Output),cat__City_Napa,5.308834402109341e-05
+Structured Only (No Call Output),cat__City_Potrero,5.2529634685055324e-05
+Structured Only (No Call Output),cat__City_Nubieber,5.239890337865799e-05
+Structured Only (No Call Output),cat__City_Baldwin Park,5.212618277368834e-05
+Structured Only (No Call Output),cat__City_Manteca,5.044785640704776e-05
+Structured Only (No Call Output),cat__City_Raisin City,5.039853103556122e-05
+Structured Only (No Call Output),cat__City_North Hills,4.989255803996083e-05
+Structured Only (No Call Output),cat__City_Clarksburg,4.9316570844134224e-05
+Structured Only (No Call Output),cat__City_Adelanto,4.915893850738851e-05
+Structured Only (No Call Output),cat__City_Lake City,4.9096083700799816e-05
+Structured Only (No Call Output),cat__City_Rancho Cordova,4.812576513178508e-05
+Structured Only (No Call Output),cat__City_Carlsbad,4.8043344394758155e-05
+Structured Only (No Call Output),cat__City_Miranda,4.790435358276995e-05
+Structured Only (No Call Output),cat__City_Valencia,4.7215497736685615e-05
+Structured Only (No Call Output),cat__City_San Joaquin,4.7116756886558434e-05
+Structured Only (No Call Output),cat__City_Altadena,4.652248223215527e-05
+Structured Only (No Call Output),cat__City_Acampo,4.647231747863483e-05
+Structured Only (No Call Output),cat__City_Sutter Creek,4.621259795264806e-05
+Structured Only (No Call Output),cat__City_Wasco,4.600294518405146e-05
+Structured Only (No Call Output),cat__City_Yreka,4.577518669084158e-05
+Structured Only (No Call Output),cat__City_Princeton,4.573811712006974e-05
+Structured Only (No Call Output),cat__City_Meadow Valley,4.4899002760257014e-05
+Structured Only (No Call Output),cat__City_Dobbins,4.4778545405938956e-05
+Structured Only (No Call Output),cat__City_La Mirada,4.4333164143854525e-05
+Structured Only (No Call Output),cat__City_Del Mar,4.408125161224249e-05
+Structured Only (No Call Output),cat__City_Beaumont,4.3917993660357134e-05
+Structured Only (No Call Output),cat__City_Rosemead,4.386328055885158e-05
+Structured Only (No Call Output),cat__City_Quincy,4.380145881452814e-05
+Structured Only (No Call Output),cat__City_Twentynine Palms,4.3727644071079635e-05
+Structured Only (No Call Output),cat__City_Brawley,4.333401370535306e-05
+Structured Only (No Call Output),cat__City_Desert Center,4.307621482483284e-05
+Structured Only (No Call Output),cat__City_Shingle Springs,4.305462555720796e-05
+Structured Only (No Call Output),cat__City_Lancaster,4.299042099833722e-05
+Structured Only (No Call Output),cat__City_Novato,4.244497630405648e-05
+Structured Only (No Call Output),cat__City_Desert Hot Springs,4.238402001241244e-05
+Structured Only (No Call Output),cat__City_San Simeon,4.232864176948283e-05
+Structured Only (No Call Output),cat__City_Newhall,4.224281177476866e-05
+Structured Only (No Call Output),cat__City_Santa Ynez,4.2231408329536e-05
+Structured Only (No Call Output),cat__City_Turlock,4.1985311117949e-05
+Structured Only (No Call Output),cat__City_Twain,4.185839633185974e-05
+Structured Only (No Call Output),cat__City_Crescent Mills,4.177288183514415e-05
+Structured Only (No Call Output),cat__City_Emeryville,4.173994355939846e-05
+Structured Only (No Call Output),cat__City_Walnut,4.1474475867293646e-05
+Structured Only (No Call Output),cat__City_Vallecito,4.14681322147526e-05
+Structured Only (No Call Output),cat__City_Thousand Palms,4.1209985628900624e-05
+Structured Only (No Call Output),cat__City_Salinas,4.110882404958003e-05
+Structured Only (No Call Output),cat__City_Birds Landing,4.1023177129365784e-05
+Structured Only (No Call Output),cat__City_Avalon,4.09367141680242e-05
+Structured Only (No Call Output),cat__City_Clovis,4.076358250065057e-05
+Structured Only (No Call Output),cat__City_Riverdale,4.042766131867075e-05
+Structured Only (No Call Output),cat__City_Fall River Mills,4.036141836911848e-05
+Structured Only (No Call Output),cat__City_Valley Village,4.019233745640833e-05
+Structured Only (No Call Output),cat__City_Downey,4.012089738794068e-05
+Structured Only (No Call Output),cat__City_New Cuyama,4.006948400294704e-05
+Structured Only (No Call Output),cat__City_Boulder Creek,3.974794083467794e-05
+Structured Only (No Call Output),cat__City_Morongo Valley,3.942448118265193e-05
+Structured Only (No Call Output),cat__City_Venice,3.9108171006306974e-05
+Structured Only (No Call Output),cat__City_Seal Beach,3.9062595510164394e-05
+Structured Only (No Call Output),cat__City_Templeton,3.850948685802433e-05
+Structured Only (No Call Output),cat__City_Imperial Beach,3.848411469288067e-05
+Structured Only (No Call Output),cat__City_Llano,3.739575699841057e-05
+Structured Only (No Call Output),cat__City_Indian Wells,3.735638245192556e-05
+Structured Only (No Call Output),cat__City_Running Springs,3.6988292862994766e-05
+Structured Only (No Call Output),cat__City_Redway,3.6827615746734584e-05
+Structured Only (No Call Output),cat__City_Comptche,3.670084091966802e-05
+Structured Only (No Call Output),cat__City_Yuba City,3.6518825322790834e-05
+Structured Only (No Call Output),cat__City_Pine Valley,3.640411047262627e-05
+Structured Only (No Call Output),cat__City_National City,3.6216575655581376e-05
+Structured Only (No Call Output),cat__City_Loyalton,3.6159444444888563e-05
+Structured Only (No Call Output),cat__City_Herald,3.609959426750599e-05
+Structured Only (No Call Output),cat__City_La Palma,3.591059886259046e-05
+Structured Only (No Call Output),cat__City_Parker Dam,3.5501666146519074e-05
+Structured Only (No Call Output),cat__City_Spring Valley,3.541085173519211e-05
+Structured Only (No Call Output),cat__City_South Pasadena,3.540133203411238e-05
+Structured Only (No Call Output),cat__City_Heber,3.49605316382963e-05
+Structured Only (No Call Output),cat__City_South Gate,3.490869691543682e-05
+Structured Only (No Call Output),cat__City_Lincoln,3.477049429059908e-05
+Structured Only (No Call Output),cat__City_Hayfork,3.474877117526103e-05
+Structured Only (No Call Output),cat__City_Canoga Park,3.4723547390427906e-05
+Structured Only (No Call Output),cat__City_Wrightwood,3.4253748802303595e-05
+Structured Only (No Call Output),cat__City_Palomar Mountain,3.41629475046256e-05
+Structured Only (No Call Output),cat__City_North Palm Springs,3.398349771660146e-05
+Structured Only (No Call Output),cat__City_Alhambra,3.3829391957139906e-05
+Structured Only (No Call Output),cat__City_Perris,3.381158656578057e-05
+Structured Only (No Call Output),cat__City_Diamond Bar,3.3740375692855995e-05
+Structured Only (No Call Output),cat__City_White Water,3.371635482520654e-05
+Structured Only (No Call Output),cat__City_Jacumba,3.352249272734019e-05
+Structured Only (No Call Output),cat__City_Lodi,3.348526338446747e-05
+Structured Only (No Call Output),cat__City_Lake Elsinore,3.325045569968107e-05
+Structured Only (No Call Output),cat__City_Reseda,3.3244609516034245e-05
+Structured Only (No Call Output),cat__City_Calistoga,3.305491502130997e-05
+Structured Only (No Call Output),cat__City_Firebaugh,3.299455621401149e-05
+Structured Only (No Call Output),cat__City_Biola,3.260890883533193e-05
+Structured Only (No Call Output),cat__City_Carson,3.2570659576428104e-05
+Structured Only (No Call Output),cat__City_Rowland Heights,3.2320209309311916e-05
+Structured Only (No Call Output),cat__City_Westminster,3.2039719197807465e-05
+Structured Only (No Call Output),cat__City_Alleghany,3.2012166225394856e-05
+Structured Only (No Call Output),cat__City_Rodeo,3.157983149334395e-05
+Structured Only (No Call Output),cat__City_Union City,3.142441819729768e-05
+Structured Only (No Call Output),cat__City_Murphys,3.139715652096383e-05
+Structured Only (No Call Output),cat__City_Woodland Hills,3.1375242508068846e-05
+Structured Only (No Call Output),cat__City_San Miguel,3.101796902859092e-05
+Structured Only (No Call Output),cat__City_Angelus Oaks,3.097873907746606e-05
+Structured Only (No Call Output),cat__City_Alpine,3.092068085535268e-05
+Structured Only (No Call Output),cat__City_Hornitos,3.088699812824766e-05
+Structured Only (No Call Output),cat__City_Homewood,3.051940511913684e-05
+Structured Only (No Call Output),cat__City_Hemet,3.0470639082380425e-05
+Structured Only (No Call Output),cat__City_Waterford,3.0022721028085458e-05
+Structured Only (No Call Output),cat__City_Los Osos,2.9974033799643787e-05
+Structured Only (No Call Output),cat__City_South Dos Palos,2.9845187500657337e-05
+Structured Only (No Call Output),cat__City_Walnut Creek,2.9736425158180276e-05
+Structured Only (No Call Output),cat__City_Thousand Oaks,2.9380119431871104e-05
+Structured Only (No Call Output),cat__City_Tuolumne,2.928352040750289e-05
+Structured Only (No Call Output),cat__City_Glenhaven,2.9271952150312928e-05
+Structured Only (No Call Output),cat__City_Bloomington,2.9153710121578853e-05
+Structured Only (No Call Output),cat__City_Redding,2.8988790321960156e-05
+Structured Only (No Call Output),cat__City_Mountain Center,2.8944614982170317e-05
+Structured Only (No Call Output),cat__City_Victorville,2.890077480423025e-05
+Structured Only (No Call Output),cat__City_Atwater,2.8541687375752183e-05
+Structured Only (No Call Output),cat__City_Mineral,2.8198018552979533e-05
+Structured Only (No Call Output),cat__City_Goodyears Bar,2.8071518446326955e-05
+Structured Only (No Call Output),cat__City_Alturas,2.778074904845106e-05
+Structured Only (No Call Output),cat__City_Saratoga,2.7572659969003556e-05
+Structured Only (No Call Output),cat__City_Diamond Springs,2.7525266189198194e-05
+Structured Only (No Call Output),cat__City_Cathedral City,2.736409795883723e-05
+Structured Only (No Call Output),cat__City_Mojave,2.736190500675003e-05
+Structured Only (No Call Output),cat__City_Stirling City,2.728495613066935e-05
+Structured Only (No Call Output),cat__City_Willow Creek,2.7171571960320365e-05
+Structured Only (No Call Output),cat__City_Buttonwillow,2.7129708659698716e-05
+Structured Only (No Call Output),cat__City_Jolon,2.7114591777389693e-05
+Structured Only (No Call Output),cat__City_West Hills,2.701643876605687e-05
+Structured Only (No Call Output),cat__City_Atascadero,2.6759061060092538e-05
+Structured Only (No Call Output),cat__City_Crescent City,2.6586746130287623e-05
+Structured Only (No Call Output),cat__City_Grand Terrace,2.6254435381661055e-05
+Structured Only (No Call Output),cat__City_Prather,2.610656929463803e-05
+Structured Only (No Call Output),cat__City_Dos Rios,2.606494885916647e-05
+Structured Only (No Call Output),cat__City_Hume,2.598299536451147e-05
+Structured Only (No Call Output),cat__City_Alviso,2.5943436581820346e-05
+Structured Only (No Call Output),cat__City_Amador City,2.5861626143817424e-05
+Structured Only (No Call Output),cat__City_Hermosa Beach,2.5793802392573875e-05
+Structured Only (No Call Output),cat__City_Oroville,2.5792734130757463e-05
+Structured Only (No Call Output),cat__City_Pinole,2.5756138702911724e-05
+Structured Only (No Call Output),cat__City_Ravendale,2.5743711728628057e-05
+Structured Only (No Call Output),cat__City_Madera,2.5738539308272218e-05
+Structured Only (No Call Output),cat__City_Littlerock,2.567958220836407e-05
+Structured Only (No Call Output),cat__City_Groveland,2.5644647317986807e-05
+Structured Only (No Call Output),cat__City_Port Costa,2.5568533366023707e-05
+Structured Only (No Call Output),cat__City_Orangevale,2.554331558530644e-05
+Structured Only (No Call Output),cat__City_Angels Camp,2.551089792651859e-05
+Structured Only (No Call Output),cat__City_San Gregorio,2.5435158826298216e-05
+Structured Only (No Call Output),cat__City_Los Molinos,2.534094818560747e-05
+Structured Only (No Call Output),cat__City_Bonita,2.533471920360029e-05
+Structured Only (No Call Output),cat__City_Hughson,2.503652698532247e-05
+Structured Only (No Call Output),cat__City_Willits,2.4985750594878436e-05
+Structured Only (No Call Output),cat__City_Borrego Springs,2.498538231698814e-05
+Structured Only (No Call Output),cat__City_Lookout,2.4978932016572792e-05
+Structured Only (No Call Output),cat__City_Camptonville,2.4858081681929915e-05
+Structured Only (No Call Output),cat__City_Folsom,2.4854592681944456e-05
+Structured Only (No Call Output),cat__City_Escondido,2.47072916126258e-05
+Structured Only (No Call Output),cat__City_Litchfield,2.4672859148963273e-05
+Structured Only (No Call Output),cat__City_Thermal,2.4121165835305942e-05
+Structured Only (No Call Output),cat__City_Oregon House,2.3960970671582738e-05
+Structured Only (No Call Output),cat__City_Jamul,2.394859032266827e-05
+Structured Only (No Call Output),cat__City_Tipton,2.3853855055040623e-05
+Structured Only (No Call Output),cat__City_Courtland,2.380246490470374e-05
+Structured Only (No Call Output),cat__City_Half Moon Bay,2.379181394420109e-05
+Structured Only (No Call Output),cat__City_Westwood,2.3766365753735735e-05
+Structured Only (No Call Output),cat__City_Mission Viejo,2.362993358454176e-05
+Structured Only (No Call Output),cat__City_Mammoth Lakes,2.3612422811382423e-05
+Structured Only (No Call Output),cat__City_Ceres,2.3453825675976633e-05
+Structured Only (No Call Output),cat__City_Korbel,2.3444668068222234e-05
+Structured Only (No Call Output),cat__City_Hickman,2.3388259087426027e-05
+Structured Only (No Call Output),cat__City_Helendale,2.3351694433741366e-05
+Structured Only (No Call Output),cat__City_Lost Hills,2.3174792808874345e-05
+Structured Only (No Call Output),cat__City_Newcastle,2.3115868230180796e-05
+Structured Only (No Call Output),cat__City_French Gulch,2.2987175832641902e-05
+Structured Only (No Call Output),cat__City_Bell,2.2979121042226164e-05
+Structured Only (No Call Output),cat__City_Coachella,2.2835478081822185e-05
+Structured Only (No Call Output),cat__City_Gasquet,2.2819979824654863e-05
+Structured Only (No Call Output),cat__City_La Honda,2.273233743004035e-05
+Structured Only (No Call Output),cat__City_Tarzana,2.268160564345626e-05
+Structured Only (No Call Output),cat__City_Amboy,2.2656300899691432e-05
+Structured Only (No Call Output),cat__City_Madeline,2.2581543685838987e-05
+Structured Only (No Call Output),cat__City_San Rafael,2.257800114069686e-05
+Structured Only (No Call Output),cat__City_Chino Hills,2.2565106207449185e-05
+Structured Only (No Call Output),cat__City_Forest Falls,2.2506131860521692e-05
+Structured Only (No Call Output),cat__City_Davis,2.2427256629527745e-05
+Structured Only (No Call Output),cat__City_Forks Of Salmon,2.2416647681909438e-05
+Structured Only (No Call Output),cat__City_Klamath,2.2399004114772844e-05
+Structured Only (No Call Output),cat__City_Coarsegold,2.2387881684816022e-05
+Structured Only (No Call Output),cat__City_Santa Ysabel,2.2250399116184406e-05
+Structured Only (No Call Output),cat__City_Calpine,2.2197571003026997e-05
+Structured Only (No Call Output),cat__City_Lindsay,2.2176796635229916e-05
+Structured Only (No Call Output),cat__City_Hat Creek,2.215284522163992e-05
+Structured Only (No Call Output),cat__City_Livermore,2.2095452606118208e-05
+Structured Only (No Call Output),cat__City_Ferndale,2.1664483785758735e-05
+Structured Only (No Call Output),cat__City_Winnetka,2.153276184713134e-05
+Structured Only (No Call Output),cat__City_Auburn,2.1405317897231636e-05
+Structured Only (No Call Output),cat__City_Montara,2.1382093754103503e-05
+Structured Only (No Call Output),cat__City_Mt Baldy,2.0722345929351783e-05
+Structured Only (No Call Output),cat__City_Pinecrest,2.0692877406855742e-05
+Structured Only (No Call Output),cat__City_Selma,2.062102358014037e-05
+Structured Only (No Call Output),cat__City_Panorama City,2.0596073353712885e-05
+Structured Only (No Call Output),cat__City_Julian,2.0518690974379638e-05
+Structured Only (No Call Output),cat__City_Campo,2.0388466340409636e-05
+Structured Only (No Call Output),cat__City_San Carlos,2.0388152627229217e-05
+Structured Only (No Call Output),cat__City_The Sea Ranch,2.0134552042932628e-05
+Structured Only (No Call Output),cat__City_Apple Valley,2.0114903795958667e-05
+Structured Only (No Call Output),cat__City_Lemon Grove,2.002942200317869e-05
+Structured Only (No Call Output),cat__City_Darwin,1.99627967375668e-05
+Structured Only (No Call Output),cat__City_Willows,1.9911814889979933e-05
+Structured Only (No Call Output),cat__City_Glenn,1.981434743154642e-05
+Structured Only (No Call Output),cat__City_Rescue,1.9811113805963294e-05
+Structured Only (No Call Output),cat__City_Fontana,1.9795428742259783e-05
+Structured Only (No Call Output),cat__City_Plymouth,1.9629336014176913e-05
+Structured Only (No Call Output),cat__City_La Habra,1.9556264578448757e-05
+Structured Only (No Call Output),cat__City_Lebec,1.9301493184927535e-05
+Structured Only (No Call Output),cat__City_Mission Hills,1.9277864791566074e-05
+Structured Only (No Call Output),cat__City_Big Sur,1.923055197282239e-05
+Structured Only (No Call Output),cat__City_Mount Shasta,1.917693801204856e-05
+Structured Only (No Call Output),cat__City_Valyermo,1.91228993413897e-05
+Structured Only (No Call Output),cat__City_Ojai,1.899702532147308e-05
+Structured Only (No Call Output),cat__City_Vacaville,1.8996414821709283e-05
+Structured Only (No Call Output),cat__City_Chino,1.8951465803033035e-05
+Structured Only (No Call Output),cat__City_Lakeside,1.8877785842909858e-05
+Structured Only (No Call Output),cat__City_Rough And Ready,1.8646998506457456e-05
+Structured Only (No Call Output),cat__City_Atherton,1.858808040517094e-05
+Structured Only (No Call Output),cat__City_Pinon Hills,1.853167156418546e-05
+Structured Only (No Call Output),cat__City_Corning,1.8496934233550133e-05
+Structured Only (No Call Output),cat__City_Surfside,1.8490488951451153e-05
+Structured Only (No Call Output),cat__City_Lone Pine,1.8459131500405112e-05
+Structured Only (No Call Output),cat__City_Elverta,1.8432311827907404e-05
+Structured Only (No Call Output),cat__City_Cabazon,1.8426408426783028e-05
+Structured Only (No Call Output),cat__City_Cotati,1.84258264250425e-05
+Structured Only (No Call Output),cat__City_Applegate,1.837632696486877e-05
+Structured Only (No Call Output),cat__City_Elk Creek,1.8187117672159384e-05
+Structured Only (No Call Output),cat__City_South San Francisco,1.818217296549262e-05
+Structured Only (No Call Output),cat__City_Agoura Hills,1.8173168815627405e-05
+Structured Only (No Call Output),cat__City_Hollister,1.7982910806872992e-05
+Structured Only (No Call Output),cat__City_Woody,1.7929875876342728e-05
+Structured Only (No Call Output),cat__City_Lakeshore,1.78236075500326e-05
+Structured Only (No Call Output),cat__City_Casmalia,1.7748161044522217e-05
+Structured Only (No Call Output),cat__City_Albany,1.7690002764679522e-05
+Structured Only (No Call Output),cat__City_Palo Cedro,1.765621876201209e-05
+Structured Only (No Call Output),cat__City_Loma Linda,1.7630770101178027e-05
+Structured Only (No Call Output),cat__City_Walnut Grove,1.729645206786355e-05
+Structured Only (No Call Output),cat__City_Cupertino,1.6922406733225277e-05
+Structured Only (No Call Output),cat__City_Terra Bella,1.6724893219668255e-05
+Structured Only (No Call Output),cat__City_Alderpoint,1.6721235892005976e-05
+Structured Only (No Call Output),cat__City_Pacoima,1.670194758476536e-05
+Structured Only (No Call Output),cat__City_Nipomo,1.6543947485668507e-05
+Structured Only (No Call Output),cat__City_Baker,1.6542407625001538e-05
+Structured Only (No Call Output),cat__City_Ducor,1.6478342865104178e-05
+Structured Only (No Call Output),cat__City_Reedley,1.6402228557985245e-05
+Structured Only (No Call Output),cat__City_Simi Valley,1.6378969370880022e-05
+Structured Only (No Call Output),cat__City_Shandon,1.613240365347516e-05
+Structured Only (No Call Output),cat__City_Taft,1.606039461222704e-05
+Structured Only (No Call Output),cat__City_Placerville,1.6058985927633366e-05
+Structured Only (No Call Output),cat__City_Castroville,1.5994631824367212e-05
+Structured Only (No Call Output),cat__City_Coronado,1.5947767316517066e-05
+Structured Only (No Call Output),cat__City_Delano,1.5922186174786766e-05
+Structured Only (No Call Output),cat__City_Oceano,1.5920626787584298e-05
+Structured Only (No Call Output),cat__City_Bodfish,1.589999269752847e-05
+Structured Only (No Call Output),cat__City_Mira Loma,1.5860330631938485e-05
+Structured Only (No Call Output),cat__City_Middletown,1.57819543941752e-05
+Structured Only (No Call Output),cat__City_Esparto,1.575995478704928e-05
+Structured Only (No Call Output),cat__City_Shaver Lake,1.570708352114099e-05
+Structured Only (No Call Output),cat__City_Pollock Pines,1.5595663403761516e-05
+Structured Only (No Call Output),cat__City_Wendel,1.557546893040545e-05
+Structured Only (No Call Output),cat__City_San Quentin,1.5436691271010888e-05
+Structured Only (No Call Output),cat__City_Paicines,1.5327093591675606e-05
+Structured Only (No Call Output),cat__City_Castro Valley,1.5218457063193964e-05
+Structured Only (No Call Output),cat__City_Twin Bridges,1.5170491422814815e-05
+Structured Only (No Call Output),cat__City_Grenada,1.5138674861203734e-05
+Structured Only (No Call Output),cat__City_Burney,1.5084549991499492e-05
+Structured Only (No Call Output),cat__City_West Sacramento,1.4988625218588652e-05
+Structured Only (No Call Output),cat__City_La Crescenta,1.4932075419261065e-05
+Structured Only (No Call Output),cat__City_Yosemite National Park,1.4889794321660702e-05
+Structured Only (No Call Output),cat__City_Williams,1.4852594248677656e-05
+Structured Only (No Call Output),cat__City_Mendota,1.474601023190634e-05
+Structured Only (No Call Output),cat__City_Weott,1.4683259374777324e-05
+Structured Only (No Call Output),cat__City_Maricopa,1.4571678967454032e-05
+Structured Only (No Call Output),cat__City_Caspar,1.4535019405766569e-05
+Structured Only (No Call Output),cat__City_Yermo,1.4453250153142279e-05
+Structured Only (No Call Output),cat__City_Keene,1.4404542705159122e-05
+Structured Only (No Call Output),cat__City_Fallbrook,1.4351719231686429e-05
+Structured Only (No Call Output),cat__City_Danville,1.4234446437110347e-05
+Structured Only (No Call Output),cat__City_Delhi,1.4186202943322135e-05
+Structured Only (No Call Output),cat__City_Chowchilla,1.4177183740087029e-05
+Structured Only (No Call Output),cat__City_Windsor,1.4101170117916528e-05
+Structured Only (No Call Output),cat__City_Escalon,1.4054738163062413e-05
+Structured Only (No Call Output),cat__City_Glendora,1.4034418750221293e-05
+Structured Only (No Call Output),cat__City_Le Grand,1.3995973488819699e-05
+Structured Only (No Call Output),cat__City_Alameda,1.394759249335204e-05
+Structured Only (No Call Output),cat__City_Murrieta,1.3923332154348551e-05
+Structured Only (No Call Output),cat__City_Old Station,1.3917708049069655e-05
+Structured Only (No Call Output),cat__City_Sierra City,1.3825082935378218e-05
+Structured Only (No Call Output),cat__City_Byron,1.381010661999364e-05
+Structured Only (No Call Output),cat__City_Meadow Vista,1.380112868454253e-05
+Structured Only (No Call Output),cat__City_Crestline,1.3794079686069951e-05
+Structured Only (No Call Output),cat__City_Somis,1.3674729265196836e-05
+Structured Only (No Call Output),cat__City_San Juan Capistrano,1.3669471678594316e-05
+Structured Only (No Call Output),cat__City_Sunland,1.3601726876059763e-05
+Structured Only (No Call Output),cat__City_Wilseyville,1.3552113817837918e-05
+Structured Only (No Call Output),cat__City_La Canada Flintridge,1.3534124132916046e-05
+Structured Only (No Call Output),cat__City_Petaluma,1.3503331049090431e-05
+Structured Only (No Call Output),cat__City_Glencoe,1.3481632927423402e-05
+Structured Only (No Call Output),cat__City_Cedar Glen,1.343606598844917e-05
+Structured Only (No Call Output),cat__City_Paskenta,1.3430014980445002e-05
+Structured Only (No Call Output),cat__City_Cressey,1.342308502261401e-05
+Structured Only (No Call Output),cat__City_Tustin,1.3376044731366067e-05
+Structured Only (No Call Output),cat__City_Arcadia,1.3342213558840561e-05
+Structured Only (No Call Output),cat__City_Rocklin,1.3298223740112011e-05
+Structured Only (No Call Output),cat__City_Nice,1.3283396568031058e-05
+Structured Only (No Call Output),cat__City_Farmington,1.3254970237480228e-05
+Structured Only (No Call Output),cat__City_Dillon Beach,1.315281022704641e-05
+Structured Only (No Call Output),cat__City_Menifee,1.3140433910667786e-05
+Structured Only (No Call Output),cat__City_Lamont,1.3101802250451872e-05
+Structured Only (No Call Output),cat__City_Acton,1.3090134281355798e-05
+Structured Only (No Call Output),cat__City_Hilmar,1.2910164653040827e-05
+Structured Only (No Call Output),cat__City_Armona,1.2884298781737494e-05
+Structured Only (No Call Output),cat__City_Rohnert Park,1.2774954848288534e-05
+Structured Only (No Call Output),cat__City_North Highlands,1.2697537737804618e-05
+Structured Only (No Call Output),cat__City_Auberry,1.2692092686417728e-05
+Structured Only (No Call Output),cat__City_Ramona,1.2545507289056762e-05
+Structured Only (No Call Output),cat__City_Laton,1.2499233478728996e-05
+Structured Only (No Call Output),cat__City_Montclair,1.2380284580801478e-05
+Structured Only (No Call Output),cat__City_Playa Del Rey,1.2292542171791083e-05
+Structured Only (No Call Output),cat__City_Monterey Park,1.2271996031692806e-05
+Structured Only (No Call Output),cat__City_San Lucas,1.2194894758620979e-05
+Structured Only (No Call Output),cat__City_Landers,1.2146061171288372e-05
+Structured Only (No Call Output),cat__City_Oak Park,1.1989020151126009e-05
+Structured Only (No Call Output),cat__City_Butte City,1.1920993618659862e-05
+Structured Only (No Call Output),cat__City_Arcata,1.172648882192791e-05
+Structured Only (No Call Output),cat__City_Oakhurst,1.1705804391109366e-05
+Structured Only (No Call Output),cat__City_Banning,1.1678336066229098e-05
+Structured Only (No Call Output),cat__City_Downieville,1.1673381791621294e-05
+Structured Only (No Call Output),cat__City_Moorpark,1.1673273689514792e-05
+Structured Only (No Call Output),cat__City_Forbestown,1.1655031295947871e-05
+Structured Only (No Call Output),cat__City_Redcrest,1.1648969545377357e-05
+Structured Only (No Call Output),cat__City_Nicasio,1.1631918892269425e-05
+Structured Only (No Call Output),cat__City_Montrose,1.1528447299798802e-05
+Structured Only (No Call Output),cat__City_Alamo,1.1435471381780704e-05
+Structured Only (No Call Output),cat__City_Dinuba,1.1392393767167158e-05
+Structured Only (No Call Output),cat__City_El Portal,1.1364784399390046e-05
+Structured Only (No Call Output),cat__City_Stratford,1.1296083877660275e-05
+Structured Only (No Call Output),cat__City_Tehama,1.1261877677253176e-05
+Structured Only (No Call Output),cat__City_Burnt Ranch,1.1258917140947529e-05
+Structured Only (No Call Output),cat__City_Ocotillo,1.1225930054129718e-05
+Structured Only (No Call Output),cat__City_Tahoe Vista,1.116971222469099e-05
+Structured Only (No Call Output),cat__City_Crockett,1.10783963350834e-05
+Structured Only (No Call Output),cat__City_Essex,1.1064562106939792e-05
+Structured Only (No Call Output),cat__City_San Juan Bautista,1.1013118105238664e-05
+Structured Only (No Call Output),cat__City_Grass Valley,1.0941056611018264e-05
+Structured Only (No Call Output),cat__City_Penn Valley,1.0892961938944249e-05
+Structured Only (No Call Output),cat__City_Shoshone,1.0822445820180735e-05
+Structured Only (No Call Output),cat__City_Corte Madera,1.080063027867993e-05
+Structured Only (No Call Output),cat__City_Fairfax,1.0780940505449264e-05
+Structured Only (No Call Output),cat__City_Greenwood,1.0711316600470156e-05
+Structured Only (No Call Output),cat__City_Canyon Dam,1.0690963654370872e-05
+Structured Only (No Call Output),cat__City_Winchester,1.0667773216561862e-05
+Structured Only (No Call Output),cat__City_Scotts Valley,1.0656187876766725e-05
+Structured Only (No Call Output),cat__City_Midway City,1.0605575372497594e-05
+Structured Only (No Call Output),cat__City_Tujunga,1.043362543360809e-05
+Structured Only (No Call Output),cat__City_Edwards,1.0427199433139154e-05
+Structured Only (No Call Output),cat__City_Larkspur,1.0228030237853709e-05
+Structured Only (No Call Output),cat__City_Montgomery Creek,1.0202566866183881e-05
+Structured Only (No Call Output),cat__City_Bayside,1.0196150279178203e-05
+Structured Only (No Call Output),cat__City_Kettleman City,1.0144968627021832e-05
+Structured Only (No Call Output),cat__City_Blocksburg,1.0067348200495432e-05
+Structured Only (No Call Output),cat__City_Milpitas,1.0004128529462207e-05
+Structured Only (No Call Output),cat__City_Orleans,9.995835795453268e-06
+Structured Only (No Call Output),cat__City_Burlingame,9.963558191628e-06
+Structured Only (No Call Output),cat__City_Hathaway Pines,9.955115557065179e-06
+Structured Only (No Call Output),cat__City_Freedom,9.934205487801183e-06
+Structured Only (No Call Output),cat__City_Ukiah,9.903572989493226e-06
+Structured Only (No Call Output),cat__City_Salton City,9.793907025542907e-06
+Structured Only (No Call Output),cat__City_Gridley,9.654884788244027e-06
+Structured Only (No Call Output),cat__City_Bridgeport,9.621668737668267e-06
+Structured Only (No Call Output),cat__City_Northridge,9.609916693382127e-06
+Structured Only (No Call Output),cat__City_Live Oak,9.590625239977713e-06
+Structured Only (No Call Output),cat__City_San Martin,9.575460052755049e-06
+Structured Only (No Call Output),cat__City_Cantua Creek,9.468947344009496e-06
+Structured Only (No Call Output),cat__City_Santa Margarita,9.417591069796089e-06
+Structured Only (No Call Output),cat__City_Millbrae,9.388529455978748e-06
+Structured Only (No Call Output),cat__City_Likely,9.271980329966823e-06
+Structured Only (No Call Output),cat__City_Squaw Valley,9.228412142127227e-06
+Structured Only (No Call Output),cat__City_Gonzales,9.226144538268438e-06
+Structured Only (No Call Output),cat__City_Mount Hermon,9.19714579912723e-06
+Structured Only (No Call Output),cat__City_Fulton,9.173484972853675e-06
+Structured Only (No Call Output),cat__City_Avila Beach,9.062186056797128e-06
+Structured Only (No Call Output),cat__City_Gualala,9.060537478411864e-06
+Structured Only (No Call Output),cat__City_Tehachapi,9.024648392320089e-06
+Structured Only (No Call Output),cat__City_San Clemente,9.024638514121895e-06
+Structured Only (No Call Output),cat__City_Susanville,8.909507730108988e-06
+Structured Only (No Call Output),cat__City_Miramonte,8.888113855723401e-06
+Structured Only (No Call Output),cat__City_Maxwell,8.83656884705526e-06
+Structured Only (No Call Output),cat__City_Newbury Park,8.834995544694742e-06
+Structured Only (No Call Output),cat__City_Capistrano Beach,8.743353730860139e-06
+Structured Only (No Call Output),cat__City_Belmont,8.734421865498673e-06
+Structured Only (No Call Output),cat__City_Pioneertown,8.718561118721881e-06
+Structured Only (No Call Output),cat__City_Santee,8.610619262189224e-06
+Structured Only (No Call Output),cat__City_Sausalito,8.571871879818458e-06
+Structured Only (No Call Output),cat__City_Big Bar,8.432797163229861e-06
+Structured Only (No Call Output),cat__City_Kenwood,8.425805616007137e-06
+Structured Only (No Call Output),cat__City_Friant,8.36104567958572e-06
+Structured Only (No Call Output),cat__City_Fish Camp,8.34161113696638e-06
+Structured Only (No Call Output),cat__City_Wilton,8.3195015206298e-06
+Structured Only (No Call Output),cat__City_Caruthers,8.308888111730009e-06
+Structured Only (No Call Output),cat__City_Long Barn,8.296798404129724e-06
+Structured Only (No Call Output),cat__City_Lee Vining,8.259084875219857e-06
+Structured Only (No Call Output),cat__City_Shafter,8.254565284055187e-06
+Structured Only (No Call Output),cat__City_Mecca,8.245411210785774e-06
+Structured Only (No Call Output),cat__City_Olancha,8.197365333620316e-06
+Structured Only (No Call Output),cat__City_Calipatria,8.196134797683955e-06
+Structured Only (No Call Output),cat__City_Merced,8.153116385190085e-06
+Structured Only (No Call Output),cat__City_Laguna Beach,8.12672407350437e-06
+Structured Only (No Call Output),cat__City_Coulterville,8.121193144004785e-06
+Structured Only (No Call Output),cat__City_Oakdale,8.104124436317283e-06
+Structured Only (No Call Output),cat__City_Dunnigan,8.049210822170463e-06
+Structured Only (No Call Output),cat__City_Winters,7.984839645460483e-06
+Structured Only (No Call Output),cat__City_Angwin,7.916026195520757e-06
+Structured Only (No Call Output),cat__City_Lawndale,7.901987243556881e-06
+Structured Only (No Call Output),cat__City_Blue Lake,7.80586948208664e-06
+Structured Only (No Call Output),cat__City_Buena Park,7.763415277133705e-06
+Structured Only (No Call Output),cat__City_Fairfield,7.75358782016103e-06
+Structured Only (No Call Output),cat__City_Costa Mesa,7.676925881162664e-06
+Structured Only (No Call Output),cat__City_Olympic Valley,7.561220855377078e-06
+Structured Only (No Call Output),cat__City_San Geronimo,7.475097036196541e-06
+Structured Only (No Call Output),cat__City_Colton,7.463964946643347e-06
+Structured Only (No Call Output),cat__City_Sheridan,7.435949011957558e-06
+Structured Only (No Call Output),cat__City_Dos Palos,7.357640141408929e-06
+Structured Only (No Call Output),cat__City_Boron,7.343242962739452e-06
+Structured Only (No Call Output),cat__City_Boulevard,7.34274200884137e-06
+Structured Only (No Call Output),cat__City_Cloverdale,7.342441517409359e-06
+Structured Only (No Call Output),cat__City_Carpinteria,7.335324869466021e-06
+Structured Only (No Call Output),cat__City_Big Bear Lake,7.201589658771219e-06
+Structured Only (No Call Output),cat__City_Redwood Valley,7.1797994041959156e-06
+Structured Only (No Call Output),cat__City_Lewiston,7.153299654723988e-06
+Structured Only (No Call Output),cat__City_Vidal,7.1486482803331485e-06
+Structured Only (No Call Output),cat__City_Eureka,7.139787956099551e-06
+Structured Only (No Call Output),cat__City_Orosi,7.125238713182188e-06
+Structured Only (No Call Output),cat__City_Sanger,7.116291620833433e-06
+Structured Only (No Call Output),cat__City_Mariposa,7.111757228927493e-06
+Structured Only (No Call Output),cat__City_Maywood,7.0919948710800435e-06
+Structured Only (No Call Output),cat__City_Huntington Park,7.0362337194105235e-06
+Structured Only (No Call Output),cat__City_Brownsville,7.033309910865914e-06
+Structured Only (No Call Output),cat__City_Pacific Grove,7.027633187114435e-06
+Structured Only (No Call Output),cat__City_Olema,6.963381434396529e-06
+Structured Only (No Call Output),cat__City_Foothill Ranch,6.852514040098105e-06
+Structured Only (No Call Output),cat__City_O Neals,6.8502175774067806e-06
+Structured Only (No Call Output),cat__City_Independence,6.843997599248416e-06
+Structured Only (No Call Output),cat__City_Tecate,6.7947054840657835e-06
+Structured Only (No Call Output),cat__City_Greenbrae,6.7178153269524e-06
+Structured Only (No Call Output),cat__City_Bridgeville,6.7177312744176624e-06
+Structured Only (No Call Output),cat__City_San Anselmo,6.70147791154629e-06
+Structured Only (No Call Output),cat__City_Mcarthur,6.697786131847959e-06
+Structured Only (No Call Output),cat__City_Mokelumne Hill,6.673752113988234e-06
+Structured Only (No Call Output),cat__City_Flournoy,6.643086233647002e-06
+Structured Only (No Call Output),cat__City_San Jacinto,6.57336078312695e-06
+Structured Only (No Call Output),cat__City_Fiddletown,6.546402545478119e-06
+Structured Only (No Call Output),cat__City_Loomis,6.384002438556307e-06
+Structured Only (No Call Output),cat__City_Joshua Tree,6.344450006397291e-06
+Structured Only (No Call Output),cat__City_Loma Mar,6.314830100488059e-06
+Structured Only (No Call Output),cat__City_Azusa,6.290612949691391e-06
+Structured Only (No Call Output),cat__City_Shasta Lake,6.248746675525146e-06
+Structured Only (No Call Output),cat__City_Laguna Hills,6.152316600696195e-06
+Structured Only (No Call Output),cat__City_Denair,6.1143770292930555e-06
+Structured Only (No Call Output),cat__City_Laguna Niguel,6.092718657622121e-06
+Structured Only (No Call Output),cat__City_Richvale,5.995548965555331e-06
+Structured Only (No Call Output),cat__City_Campbell,5.979878144963331e-06
+Structured Only (No Call Output),cat__City_Fair Oaks,5.960290981134499e-06
+Structured Only (No Call Output),cat__City_Linden,5.954210519785321e-06
+Structured Only (No Call Output),cat__City_Oak Run,5.92302670586729e-06
+Structured Only (No Call Output),cat__City_Fountain Valley,5.914623280796554e-06
+Structured Only (No Call Output),cat__City_Harbor City,5.800642305351504e-06
+Structured Only (No Call Output),cat__City_Ripon,5.7967618557801965e-06
+Structured Only (No Call Output),cat__City_Soledad,5.767036585116104e-06
+Structured Only (No Call Output),cat__City_Earlimart,5.7589897627864305e-06
+Structured Only (No Call Output),cat__City_Samoa,5.6899308891785665e-06
+Structured Only (No Call Output),cat__City_Manton,5.674885891384917e-06
+Structured Only (No Call Output),cat__City_Point Reyes Station,5.647348669335874e-06
+Structured Only (No Call Output),cat__City_Dublin,5.6427845739084965e-06
+Structured Only (No Call Output),cat__City_Solana Beach,5.6225839453447685e-06
+Structured Only (No Call Output),cat__City_Fort Bidwell,5.59446550487128e-06
+Structured Only (No Call Output),cat__City_Del Rey,5.5804370136000825e-06
+Structured Only (No Call Output),cat__City_Corcoran,5.537953236832338e-06
+Structured Only (No Call Output),cat__City_Challenge,5.533971735573515e-06
+Structured Only (No Call Output),cat__City_Mount Hamilton,5.523336568686656e-06
+Structured Only (No Call Output),cat__City_Lathrop,5.474469611671117e-06
+Structured Only (No Call Output),cat__City_Philo,5.4575617094868305e-06
+Structured Only (No Call Output),cat__City_Cambria,5.435937118569824e-06
+Structured Only (No Call Output),cat__City_Brookdale,5.2873074526569635e-06
+Structured Only (No Call Output),cat__City_El Dorado,5.284549940258768e-06
+Structured Only (No Call Output),cat__City_Warner Springs,5.284030092244634e-06
+Structured Only (No Call Output),cat__City_Corona Del Mar,5.217170649462661e-06
+Structured Only (No Call Output),cat__City_Arroyo Grande,5.19508949886877e-06
+Structured Only (No Call Output),cat__City_Woodacre,5.164977441609832e-06
+Structured Only (No Call Output),cat__City_Midpines,5.064708030877126e-06
+Structured Only (No Call Output),cat__City_Temple City,5.021596463756287e-06
+Structured Only (No Call Output),cat__City_Citrus Heights,4.95953176249368e-06
+Structured Only (No Call Output),cat__City_Myers Flat,4.948728339347244e-06
+Structured Only (No Call Output),cat__City_Camarillo,4.89779821868991e-06
+Structured Only (No Call Output),cat__City_Platina,4.8718811231763016e-06
+Structured Only (No Call Output),cat__City_Berry Creek,4.868860346378782e-06
+Structured Only (No Call Output),cat__City_Dixon,4.832531603385508e-06
+Structured Only (No Call Output),cat__City_Tecopa,4.800648278759299e-06
+Structured Only (No Call Output),cat__City_Weldon,4.797600941942745e-06
+Structured Only (No Call Output),cat__City_Lafayette,4.792830145887448e-06
+Structured Only (No Call Output),cat__City_Happy Camp,4.756096307582518e-06
+Structured Only (No Call Output),cat__City_Herlong,4.743969273938222e-06
+Structured Only (No Call Output),cat__City_Ladera Ranch,4.731990079933952e-06
+Structured Only (No Call Output),cat__City_Lynwood,4.670694996637868e-06
+Structured Only (No Call Output),cat__City_Carlotta,4.616624954922209e-06
+Structured Only (No Call Output),cat__City_Ben Lomond,4.5995033452499665e-06
+Structured Only (No Call Output),cat__City_Keyes,4.568591192839163e-06
+Structured Only (No Call Output),cat__City_Lake Isabella,4.540123414798431e-06
+Structured Only (No Call Output),cat__City_Marina,4.523191416196336e-06
+Structured Only (No Call Output),cat__City_Pismo Beach,4.5003569769151165e-06
+Structured Only (No Call Output),cat__City_California Hot Springs,4.490442221432074e-06
+Structured Only (No Call Output),cat__City_Woodbridge,4.468104181725558e-06
+Structured Only (No Call Output),cat__City_Blairsden Graeagle,4.443649127481267e-06
+Structured Only (No Call Output),cat__City_Columbia,4.382869217309829e-06
+Structured Only (No Call Output),cat__City_Markleeville,4.3818162889466245e-06
+Structured Only (No Call Output),cat__City_Rio Linda,4.308650888689844e-06
+Structured Only (No Call Output),cat__City_Daggett,4.274992233083787e-06
+Structured Only (No Call Output),cat__City_Yorkville,4.272901009285775e-06
+Structured Only (No Call Output),cat__City_Volcano,4.233274823414642e-06
+Structured Only (No Call Output),cat__City_Mc Farland,4.221933850659856e-06
+Structured Only (No Call Output),cat__City_Igo,4.19313221523293e-06
+Structured Only (No Call Output),cat__City_Orinda,4.1924020016716334e-06
+Structured Only (No Call Output),cat__City_Goleta,4.179112417329373e-06
+Structured Only (No Call Output),cat__City_Somerset,4.114663125909777e-06
+Structured Only (No Call Output),cat__City_Termo,4.0895362381607e-06
+Structured Only (No Call Output),cat__City_Millville,4.051888337424696e-06
+Structured Only (No Call Output),cat__City_Somes Bar,4.035209630912897e-06
+Structured Only (No Call Output),cat__City_Lomita,4.016251813365217e-06
+Structured Only (No Call Output),cat__City_Rancho Santa Fe,3.961094113849401e-06
+Structured Only (No Call Output),cat__City_Manchester,3.946845187028903e-06
+Structured Only (No Call Output),cat__City_Bishop,3.903507996696068e-06
+Structured Only (No Call Output),cat__City_Onyx,3.871521098500263e-06
+Structured Only (No Call Output),cat__City_Calexico,3.856354812697876e-06
+Structured Only (No Call Output),cat__City_Kneeland,3.846444456629304e-06
+Structured Only (No Call Output),cat__City_Sunset Beach,3.834495270827398e-06
+Structured Only (No Call Output),cat__City_Woodlake,3.828232578958305e-06
+Structured Only (No Call Output),cat__City_Guerneville,3.820889612390457e-06
+Structured Only (No Call Output),cat__City_Greenview,3.816220668920634e-06
+Structured Only (No Call Output),cat__City_Holtville,3.8081441060338014e-06
+Structured Only (No Call Output),cat__City_Santa Clarita,3.6785486378234327e-06
+Structured Only (No Call Output),cat__City_West Hollywood,3.6635381522762294e-06
+Structured Only (No Call Output),cat__City_Felton,3.6494155633787207e-06
+Structured Only (No Call Output),cat__City_Lucerne Valley,3.6329593860430907e-06
+Structured Only (No Call Output),cat__City_Paradise,3.5618490785483487e-06
+Structured Only (No Call Output),cat__City_Beale Afb,3.535887809341102e-06
+Structured Only (No Call Output),cat__City_Scotia,3.5065797508880374e-06
+Structured Only (No Call Output),cat__City_Porter Ranch,3.400096888025533e-06
+Structured Only (No Call Output),cat__City_Sutter,3.3369659659496032e-06
+Structured Only (No Call Output),cat__City_La Quinta,3.316148350451575e-06
+Structured Only (No Call Output),cat__City_Fields Landing,3.3092062088419974e-06
+Structured Only (No Call Output),cat__City_Monterey,3.3014630320649206e-06
+Structured Only (No Call Output),cat__City_Riverbank,3.2802766451357066e-06
+Structured Only (No Call Output),cat__City_Hood,3.269393396789448e-06
+Structured Only (No Call Output),cat__City_Alta,3.2662884422765547e-06
+Structured Only (No Call Output),cat__City_Mentone,3.224777753676465e-06
+Structured Only (No Call Output),cat__City_June Lake,3.2149169041228963e-06
+Structured Only (No Call Output),cat__City_Solvang,3.190410756035331e-06
+Structured Only (No Call Output),cat__City_Cobb,3.0961528659605783e-06
+Structured Only (No Call Output),cat__City_Geyserville,3.0805754209462162e-06
+Structured Only (No Call Output),cat__City_Chatsworth,3.0233813673501516e-06
+Structured Only (No Call Output),cat__City_Brooks,3.0083332133370155e-06
+Structured Only (No Call Output),cat__City_Witter Springs,3.000243811227496e-06
+Structured Only (No Call Output),cat__City_Hydesville,2.9802094380280584e-06
+Structured Only (No Call Output),cat__City_Trabuco Canyon,2.9581866188748583e-06
+Structured Only (No Call Output),cat__City_Occidental,2.919402556418799e-06
+Structured Only (No Call Output),cat__City_Lakeport,2.88200066804989e-06
+Structured Only (No Call Output),cat__City_Aliso Viejo,2.8589341751958487e-06
+Structured Only (No Call Output),cat__City_Greenville,2.80003995252502e-06
+Structured Only (No Call Output),cat__City_Forestville,2.7938135210133938e-06
+Structured Only (No Call Output),cat__City_Kyburz,2.7622599631701485e-06
+Structured Only (No Call Output),cat__City_Cottonwood,2.7561576660606636e-06
+Structured Only (No Call Output),cat__City_Big Bend,2.7544695330138515e-06
+Structured Only (No Call Output),cat__City_Gold Run,2.7442957789013865e-06
+Structured Only (No Call Output),cat__City_Junction City,2.7259780411720096e-06
+Structured Only (No Call Output),cat__City_Big Pine,2.6930202567198316e-06
+Structured Only (No Call Output),cat__City_Imperial,2.6731343831432927e-06
+Structured Only (No Call Output),cat__City_Coalinga,2.6414009328049018e-06
+Structured Only (No Call Output),cat__City_San Ysidro,2.624147008420742e-06
+Structured Only (No Call Output),cat__City_Patterson,2.5715084495182176e-06
+Structured Only (No Call Output),cat__City_Dana Point,2.5706671782438108e-06
+Structured Only (No Call Output),cat__City_Capay,2.5423020840932187e-06
+Structured Only (No Call Output),cat__City_Rancho Santa Margarita,2.5345140362366976e-06
+Structured Only (No Call Output),cat__City_Shasta,2.4999878649949285e-06
+Structured Only (No Call Output),cat__City_Shingletown,2.494397511160465e-06
+Structured Only (No Call Output),cat__City_Antelope,2.4332213609580936e-06
+Structured Only (No Call Output),cat__City_Stevenson Ranch,2.4122114706563847e-06
+Structured Only (No Call Output),cat__City_Martinez,2.399943868631245e-06
+Structured Only (No Call Output),cat__City_Tulare,2.375551687956871e-06
+Structured Only (No Call Output),cat__City_Janesville,2.347382949161504e-06
+Structured Only (No Call Output),cat__City_Chualar,2.331587793684733e-06
+Structured Only (No Call Output),cat__City_Westley,2.2911081591529814e-06
+Structured Only (No Call Output),cat__City_Upper Lake,2.255507393785639e-06
+Structured Only (No Call Output),cat__City_Aromas,2.2434867534463456e-06
+Structured Only (No Call Output),cat__City_Richgrove,2.235383985315128e-06
+Structured Only (No Call Output),cat__City_Garden Valley,2.224755417242498e-06
+Structured Only (No Call Output),cat__City_Pleasant Hill,2.221035586741503e-06
+Structured Only (No Call Output),cat__City_Pleasant Grove,2.198569629488258e-06
+Structured Only (No Call Output),cat__City_Orland,2.1419075482830573e-06
+Structured Only (No Call Output),cat__City_Planada,2.1336630185390606e-06
+Structured Only (No Call Output),cat__City_Tahoe City,2.131603917037131e-06
+Structured Only (No Call Output),cat__City_Durham,2.0932189543352506e-06
+Structured Only (No Call Output),cat__City_Capitola,2.092356478571082e-06
+Structured Only (No Call Output),cat__City_Twain Harte,2.0819096609481397e-06
+Structured Only (No Call Output),cat__City_Oro Grande,2.070210089867727e-06
+Structured Only (No Call Output),cat__City_Davenport,2.069501033907084e-06
+Structured Only (No Call Output),cat__City_Summerland,2.0689311454649195e-06
+Structured Only (No Call Output),cat__City_Aptos,2.0465612324103527e-06
+Structured Only (No Call Output),cat__City_Newark,1.999590554205225e-06
+Structured Only (No Call Output),cat__City_Los Alamitos,1.9336600992054614e-06
+Structured Only (No Call Output),cat__City_Marina Del Rey,1.8162004964081163e-06
+Structured Only (No Call Output),cat__City_Guadalupe,1.8000687087649134e-06
+Structured Only (No Call Output),cat__City_Canby,1.7681750354523266e-06
+Structured Only (No Call Output),cat__City_Stonyford,1.7370663588134259e-06
+Structured Only (No Call Output),cat__City_Petrolia,1.7183155791818959e-06
+Structured Only (No Call Output),cat__City_Paynes Creek,1.718202041539337e-06
+Structured Only (No Call Output),cat__City_Seiad Valley,1.7022384965363454e-06
+Structured Only (No Call Output),cat__City_Pleasanton,1.6838978632622518e-06
+Structured Only (No Call Output),cat__City_Parlier,1.6703897386817099e-06
+Structured Only (No Call Output),cat__City_Fowler,1.6626102319598289e-06
+Structured Only (No Call Output),cat__City_Valley Ford,1.6580706168573212e-06
+Structured Only (No Call Output),cat__City_Topanga,1.6532575866443568e-06
+Structured Only (No Call Output),cat__City_Little River,1.6459941964801539e-06
+Structured Only (No Call Output),cat__City_Guinda,1.6376680929643172e-06
+Structured Only (No Call Output),cat__City_Trona,1.6104767928817788e-06
+Structured Only (No Call Output),cat__City_Tupman,1.5699570447909528e-06
+Structured Only (No Call Output),cat__City_Duarte,1.5508869551549823e-06
+Structured Only (No Call Output),cat__City_San Marcos,1.5322746628514302e-06
+Structured Only (No Call Output),cat__City_Lake Arrowhead,1.5204967822576817e-06
+Structured Only (No Call Output),cat__City_Moss Landing,1.5009139982013472e-06
+Structured Only (No Call Output),cat__City_Creston,1.475280358646796e-06
+Structured Only (No Call Output),cat__City_Scott Bar,1.447601199058512e-06
+Structured Only (No Call Output),cat__City_Santa Fe Springs,1.4392103517295415e-06
+Structured Only (No Call Output),cat__City_La Verne,1.4015892046595556e-06
+Structured Only (No Call Output),cat__City_Ludlow,1.3851338183677526e-06
+Structured Only (No Call Output),cat__City_Strathmore,1.3524254548218576e-06
+Structured Only (No Call Output),cat__City_Lakehead,1.3500047385042887e-06
+Structured Only (No Call Output),cat__City_Tahoma,1.348594187820575e-06
+Structured Only (No Call Output),cat__City_Glen Ellen,1.3323069701194162e-06
+Structured Only (No Call Output),cat__City_Calimesa,1.3297997571181995e-06
+Structured Only (No Call Output),cat__City_Washington,1.3168877080801508e-06
+Structured Only (No Call Output),cat__City_River Pines,1.316049151314111e-06
+Structured Only (No Call Output),cat__City_Phillipsville,1.251702359426744e-06
+Structured Only (No Call Output),cat__City_Avery,1.250690483662674e-06
+Structured Only (No Call Output),cat__City_Elk,1.23135612257662e-06
+Structured Only (No Call Output),cat__City_Nuevo,1.2307339096435509e-06
+Structured Only (No Call Output),cat__City_Hyampom,1.2263302557211047e-06
+Structured Only (No Call Output),cat__City_Browns Valley,1.2257691926271364e-06
+Structured Only (No Call Output),cat__City_Weimar,1.1760786827257923e-06
+Structured Only (No Call Output),cat__City_Marysville,1.142296487750546e-06
+Structured Only (No Call Output),cat__City_Grover Beach,1.1361635762739479e-06
+Structured Only (No Call Output),cat__City_Soulsbyville,1.1216192131102055e-06
+Structured Only (No Call Output),cat__City_Glennville,1.1083540144071775e-06
+Structured Only (No Call Output),cat__City_Wishon,1.0789023452218505e-06
+Structured Only (No Call Output),cat__City_Santa Paula,1.0475047221217484e-06
+Structured Only (No Call Output),cat__City_Fort Bragg,1.0443358152857441e-06
+Structured Only (No Call Output),cat__City_Benton,1.0325358698282452e-06
+Structured Only (No Call Output),cat__City_Pescadero,1.0071552537892704e-06
+Structured Only (No Call Output),cat__City_Chilcoot,9.307993754462843e-07
+Structured Only (No Call Output),cat__City_Kirkwood,8.865768873018951e-07
+Structured Only (No Call Output),cat__City_Spreckels,8.613319840050738e-07
+Structured Only (No Call Output),cat__City_Needles,8.589387599409936e-07
+Structured Only (No Call Output),cat__City_Pixley,8.507714068792633e-07
+Structured Only (No Call Output),cat__City_Trinidad,8.488521921145788e-07
+Structured Only (No Call Output),cat__City_Pebble Beach,8.412171388503677e-07
+Structured Only (No Call Output),cat__City_La Grange,8.308740872019455e-07
+Structured Only (No Call Output),cat__City_Clio,7.823062201910807e-07
+Structured Only (No Call Output),cat__City_San Pablo,7.715299516910983e-07
+Structured Only (No Call Output),cat__City_Coleville,7.464624312959407e-07
+Structured Only (No Call Output),cat__City_Keeler,7.398598318812705e-07
+Structured Only (No Call Output),cat__City_Standish,6.972541388896645e-07
+Structured Only (No Call Output),cat__City_Sierra Madre,6.747621280892086e-07
+Structured Only (No Call Output),cat__City_Campo Seco,6.464450247039526e-07
+Structured Only (No Call Output),cat__City_Big Creek,6.390740200126782e-07
+Structured Only (No Call Output),cat__City_Foresthill,6.390640774757313e-07
+Structured Only (No Call Output),cat__City_Helm,6.315002916941699e-07
+Structured Only (No Call Output),cat__City_Kings Beach,6.300028467506025e-07
+Structured Only (No Call Output),cat__City_Inverness,6.225941265548584e-07
+Structured Only (No Call Output),cat__City_Belvedere Tiburon,6.096717175765194e-07
+Structured Only (No Call Output),cat__City_Colfax,5.70361915738781e-07
+Structured Only (No Call Output),cat__City_Palos Verdes Peninsula,5.571157227703276e-07
+Structured Only (No Call Output),cat__City_Yucaipa,5.544857725495475e-07
+Structured Only (No Call Output),cat__City_Covelo,5.512247679121846e-07
+Structured Only (No Call Output),cat__City_Lagunitas,5.442757761356317e-07
+Structured Only (No Call Output),cat__City_Westmorland,5.433740501993777e-07
+Structured Only (No Call Output),cat__City_Paramount,5.325562677602313e-07
+Structured Only (No Call Output),cat__City_North Fork,5.195076957338514e-07
+Structured Only (No Call Output),cat__City_Jenner,4.825012975563789e-07
+Structured Only (No Call Output),cat__City_El Segundo,4.6988781004119744e-07
+Structured Only (No Call Output),cat__City_Oakley,4.666450757331429e-07
+Structured Only (No Call Output),cat__City_Healdsburg,4.6582071274405853e-07
+Structured Only (No Call Output),cat__City_Tomales,4.6390910089142223e-07
+Structured Only (No Call Output),cat__City_Dulzura,4.5332623908353324e-07
+Structured Only (No Call Output),cat__City_Duncans Mills,4.443410342483041e-07
+Structured Only (No Call Output),cat__City_Sultana,4.41280953106979e-07
+Structured Only (No Call Output),cat__City_Honeydew,4.2689224779904824e-07
+Structured Only (No Call Output),cat__City_Lower Lake,4.1174888233837255e-07
+Structured Only (No Call Output),cat__City_Rio Nido,4.083134978507151e-07
+Structured Only (No Call Output),cat__City_Suisun City,3.9133028545189623e-07
+Structured Only (No Call Output),cat__City_Pacifica,3.8088596746167674e-07
+Structured Only (No Call Output),cat__City_Stanford,3.772390351628027e-07
+Structured Only (No Call Output),cat__City_Porterville,3.767656992638756e-07
+Structured Only (No Call Output),cat__City_Tracy,3.7202547101262064e-07
+Structured Only (No Call Output),cat__City_Villa Park,3.5587438965219484e-07
+Structured Only (No Call Output),cat__City_Eagleville,3.3890429946742685e-07
+Structured Only (No Call Output),cat__City_Orange Cove,3.1309057405691836e-07
+Structured Only (No Call Output),cat__City_Mendocino,3.099503250641303e-07
+Structured Only (No Call Output),cat__City_Inyokern,3.0110365806544706e-07
+Structured Only (No Call Output),cat__City_Nevada City,2.932035796579662e-07
+Structured Only (No Call Output),cat__City_Phelan,2.889616411966077e-07
+Structured Only (No Call Output),cat__City_Dunsmuir,2.871515623688255e-07
+Structured Only (No Call Output),cat__City_Fellows,2.7664838159096206e-07
+Structured Only (No Call Output),cat__City_Salida,2.513675037339951e-07
+Structured Only (No Call Output),cat__City_Marshall,2.443503268722875e-07
+Structured Only (No Call Output),cat__City_Canyon Country,2.4071605653328584e-07
+Structured Only (No Call Output),cat__City_Hopland,2.277741722823224e-07
+Structured Only (No Call Output),cat__City_Montebello,2.2555735844209451e-07
+Structured Only (No Call Output),cat__City_March Air Reserve Base,2.1594014459151186e-07
+Structured Only (No Call Output),cat__City_Big Oak Flat,2.1245237312927828e-07
+Structured Only (No Call Output),cat__City_Aguanga,2.0101894794023945e-07
+Structured Only (No Call Output),cat__City_Kerman,1.9842699756509003e-07
+Structured Only (No Call Output),cat__City_Ranchita,1.982012965811123e-07
+Structured Only (No Call Output),cat__City_Whitethorn,1.8829066973834863e-07
+Structured Only (No Call Output),cat__City_Georgetown,1.830149619178037e-07
+Structured Only (No Call Output),cat__City_Poway,1.6639787463895515e-07
+Structured Only (No Call Output),cat__City_Weed,1.6418552258467802e-07
+Structured Only (No Call Output),cat__City_Watsonville,1.594594658581398e-07
+Structured Only (No Call Output),cat__City_Laytonville,9.764152694092445e-08
+Structured Only (No Call Output),cat__City_Galt,8.165087266874373e-08
+Structured Only (No Call Output),cat__City_Grimes,6.954847361096427e-08
+Structured Only (No Call Output),cat__City_Bethel Island,6.515505982576271e-08
+Structured Only (No Call Output),cat__City_Arvin,6.224614520808175e-08
+Structured Only (No Call Output),cat__City_Norwalk,6.221367386018595e-08
+Structured Only (No Call Output),cat__City_Randsburg,5.709650486773488e-08
+Structured Only (No Call Output),cat__City_North San Juan,4.156769757926164e-08
+Structured Only (No Call Output),cat__City_Earp,4.0987438514813254e-08
+Structured Only (No Call Output),cat__City_Whitmore,3.648897826633645e-08
+Structured Only (No Call Output),cat__City_Cypress,2.732990840363923e-08
+Structured Only (No Call Output),cat__City_Soquel,6.223965954848536e-09
+Structured Only (No Call Output),cat__City_Stinson Beach,3.5797566284189883e-09
+Structured Only (No Call Output),cat__City_Mill Creek,0.0
+Structured Only (No Call Output),cat__City_Brisbane,0.0
+Structured Only (No Call Output),cat__City_Death Valley,0.0
+Structured Only (No Call Output),cat__City_Milford,0.0
+Structured Only (No Call Output),cat__City_Hornbrook,0.0
+Structured Only (No Call Output),cat__City_Mi Wuk Village,0.0
+Structured Only (No Call Output),cat__City_Westport,0.0
+Structured Only (No Call Output),cat__City_Brentwood,0.0
+Structured Only (No Call Output),cat__City_Wheatland,0.0
+Structured Only (No Call Output),cat__City_Bradley,0.0
+Structured Only (No Call Output),cat__City_Wildomar,0.0
+Structured Only (No Call Output),cat__City_Menlo Park,0.0
+Structured Only (No Call Output),cat__City_Huron,0.0
+Structured Only (No Call Output),cat__City_Branscomb,0.0
+Structured Only (No Call Output),cat__City_Weaverville,0.0
+Structured Only (No Call Output),cat__City_Mill Valley,0.0
+Structured Only (No Call Output),cat__City_Hoopa,0.0
+Structured Only (No Call Output),cat__City_Valley Center,0.0
+Structured Only (No Call Output),cat__City_Hamilton City,0.0
+Structured Only (No Call Output),cat__City_Valley Springs,0.0
+Structured Only (No Call Output),cat__City_Camino,0.0
+Structured Only (No Call Output),cat__City_Navarro,0.0
+Structured Only (No Call Output),cat__City_Callahan,0.0
+Structured Only (No Call Output),cat__City_Hanford,0.0
+Structured Only (No Call Output),cat__City_Vernalis,0.0
+Structured Only (No Call Output),cat__City_Hawaiian Gardens,0.0
+Structured Only (No Call Output),cat__City_Hawthorne,0.0
+Structured Only (No Call Output),cat__City_Vina,0.0
+Structured Only (No Call Output),cat__City_Mountain Ranch,0.0
+Structured Only (No Call Output),cat__City_Caliente,0.0
+Structured Only (No Call Output),cat__City_Hercules,0.0
+Structured Only (No Call Output),cat__City_Moss Beach,0.0
+Structured Only (No Call Output),cat__City_Morro Bay,0.0
+Structured Only (No Call Output),cat__City_Burson,0.0
+Structured Only (No Call Output),cat__City_Morgan Hill,0.0
+Structured Only (No Call Output),cat__City_Hesperia,0.0
+Structured Only (No Call Output),cat__City_Moraga,0.0
+Structured Only (No Call Output),cat__City_Monte Rio,0.0
+Structured Only (No Call Output),cat__City_Bodega Bay,0.0
+Structured Only (No Call Output),cat__City_Highland,0.0
+Structured Only (No Call Output),cat__City_Monrovia,0.0
+Structured Only (No Call Output),cat__City_Buellton,0.0
+Structured Only (No Call Output),cat__City_Hinkley,0.0
+Structured Only (No Call Output),cat__City_Homeland,0.0
+Structured Only (No Call Output),cat__City_Boonville,0.0
+Structured Only (No Call Output),cat__City_Arbuckle,0.0
+Structured Only (No Call Output),cat__City_Wilmington,0.0
+Structured Only (No Call Output),cat__City_King City,0.0
+Structured Only (No Call Output),cat__City_Los Alamos,0.0
+Structured Only (No Call Output),cat__City_Kelseyville,0.0
+Structured Only (No Call Output),cat__City_Loleta,0.0
+Structured Only (No Call Output),cat__City_Bella Vista,0.0
+Structured Only (No Call Output),cat__City_Lockwood,0.0
+Structured Only (No Call Output),cat__City_Lockeford,0.0
+Structured Only (No Call Output),cat__City_Anderson,0.0
+Structured Only (No Call Output),cat__City_Bass Lake,0.0
+Structured Only (No Call Output),cat__City_Barstow,0.0
+Structured Only (No Call Output),cat__City_Livingston,0.0
+Structured Only (No Call Output),cat__City_Bangor,0.0
+Structured Only (No Call Output),cat__City_Ballico,0.0
+Structured Only (No Call Output),cat__City_Kernville,0.0
+Structured Only (No Call Output),cat__City_Lemoore,0.0
+Structured Only (No Call Output),cat__City_Bodega,0.0
+Structured Only (No Call Output),cat__City_Alpaugh,0.0
+Structured Only (No Call Output),cat__City_Kingsburg,0.0
+Structured Only (No Call Output),cat__City_Lemon Cove,0.0
+Structured Only (No Call Output),cat__City_Avenal,0.0
+Structured Only (No Call Output),cat__City_Leggett,0.0
+Structured Only (No Call Output),cat__City_Albion,0.0
+Structured Only (No Call Output),cat__City_Klamath River,0.0
+Structured Only (No Call Output),cat__City_Ahwahnee,0.0
+Structured Only (No Call Output),cat__City_Knights Landing,0.0
+Structured Only (No Call Output),cat__City_Adin,0.0
+Structured Only (No Call Output),cat__City_Arnold,0.0
+Structured Only (No Call Output),cat__City_Lake Hughes,0.0
+Structured Only (No Call Output),cat__City_Lake Forest,0.0
+Structured Only (No Call Output),cat__City_Benicia,0.0
+Structured Only (No Call Output),cat__City_Los Altos,0.0
+Structured Only (No Call Output),cat__City_Los Banos,0.0
+Structured Only (No Call Output),cat__City_Antioch,0.0
+Structured Only (No Call Output),cat__City_Idyllwild,0.0
+Structured Only (No Call Output),cat__City_Blythe,0.0
+Structured Only (No Call Output),cat__City_Mc Kittrick,0.0
+Structured Only (No Call Output),cat__City_Mather,0.0
+Structured Only (No Call Output),cat__City_Winton,0.0
+Structured Only (No Call Output),cat__City_Newberry Springs,0.0
+Structured Only (No Call Output),cat__City_Wofford Heights,0.0
+Structured Only (No Call Output),cat__City_Magalia,0.0
+Structured Only (No Call Output),cat__City_Madison,0.0
+Structured Only (No Call Output),cat__City_Ione,0.0
+Structured Only (No Call Output),cat__City_Mad River,0.0
+Structured Only (No Call Output),cat__City_Biggs,0.0
+Structured Only (No Call Output),cat__City_Macdoel,0.0
+Structured Only (No Call Output),cat__City_Lytle Creek,0.0
+Structured Only (No Call Output),cat__City_Lucerne,0.0
+Structured Only (No Call Output),cat__City_Isleton,0.0
+Structured Only (No Call Output),cat__City_Yountville,0.0
+Structured Only (No Call Output),cat__City_Lotus,0.0
+Structured Only (No Call Output),cat__City_Big Bear City,0.0
+Structured Only (No Call Output),cat__City_Ivanhoe,0.0
+Structured Only (No Call Output),cat__City_Yucca Valley,0.0
+Structured Only (No Call Output),cat__City_Zenia,0.0
+Structured Only (No Call Output),cat__City_Jackson,0.0
+Structured Only (No Call Output),cat__City_Bieber,0.0
+Structured Only (No Call Output),cat__City_Los Olivos,0.0
+Structured Only (No Call Output),cat__City_Jamestown,0.0
+Structured Only (No Call Output),cat__City_Anza,0.0
+Structured Only (No Call Output),cat__City_Camp Nelson,0.0
+Structured Only (No Call Output),cat__City_Oak View,0.0
+Structured Only (No Call Output),cat__City_Gustine,0.0
+Structured Only (No Call Output),cat__City_Raymond,0.0
+Structured Only (No Call Output),cat__City_El Nido,0.0
+Structured Only (No Call Output),cat__City_Cool,0.0
+Structured Only (No Call Output),cat__City_El Sobrante,0.0
+Structured Only (No Call Output),cat__City_Sierraville,0.0
+Structured Only (No Call Output),cat__City_Silverado,0.0
+Structured Only (No Call Output),cat__City_Colusa,0.0
+Structured Only (No Call Output),cat__City_Sloughhouse,0.0
+Structured Only (No Call Output),cat__City_Smartville,0.0
+Structured Only (No Call Output),cat__City_Elmira,0.0
+Structured Only (No Call Output),cat__City_Snelling,0.0
+Structured Only (No Call Output),cat__City_Soda Springs,0.0
+Structured Only (No Call Output),cat__City_Etna,0.0
+Structured Only (No Call Output),cat__City_Red Bluff,0.0
+Structured Only (No Call Output),cat__City_Rancho Mirage,0.0
+Structured Only (No Call Output),cat__City_Clearlake Oaks,0.0
+Structured Only (No Call Output),cat__City_Farmersville,0.0
+Structured Only (No Call Output),cat__City_Sonora,0.0
+Structured Only (No Call Output),cat__City_Fawnskin,0.0
+Structured Only (No Call Output),cat__City_South El Monte,0.0
+Structured Only (No Call Output),cat__City_Potter Valley,0.0
+Structured Only (No Call Output),cat__City_Posey,0.0
+Structured Only (No Call Output),cat__City_Clipper Mills,0.0
+Structured Only (No Call Output),cat__City_Portola Valley,0.0
+Structured Only (No Call Output),cat__City_Portola,0.0
+Structured Only (No Call Output),cat__City_Springville,0.0
+Structured Only (No Call Output),cat__City_Fillmore,0.0
+Structured Only (No Call Output),cat__City_Clements,0.0
+Structured Only (No Call Output),cat__City_Five Points,0.0
+Structured Only (No Call Output),cat__City_El Dorado Hills,0.0
+Structured Only (No Call Output),cat__City_Copperopolis,0.0
+Structured Only (No Call Output),cat__City_Ridgecrest,0.0
+Structured Only (No Call Output),cat__City_Rio Dell,0.0
+Structured Only (No Call Output),cat__City_Davis Creek,0.0
+Structured Only (No Call Output),cat__City_Deer Park,0.0
+Structured Only (No Call Output),cat__City_San Marino,0.0
+Structured Only (No Call Output),cat__City_San Lorenzo,0.0
+Structured Only (No Call Output),cat__City_Dorris,0.0
+Structured Only (No Call Output),cat__City_Douglas City,0.0
+Structured Only (No Call Output),cat__City_Doyle,0.0
+Structured Only (No Call Output),cat__City_Cutler,0.0
+Structured Only (No Call Output),cat__City_San Fernando,0.0
+Structured Only (No Call Output),cat__City_Crows Landing,0.0
+Structured Only (No Call Output),cat__City_Dunlap,0.0
+Structured Only (No Call Output),cat__City_San Bruno,0.0
+Structured Only (No Call Output),cat__City_San Ardo,0.0
+Structured Only (No Call Output),cat__City_San Andreas,0.0
+Structured Only (No Call Output),cat__City_Salyer,0.0
+Structured Only (No Call Output),cat__City_Dutch Flat,0.0
+Structured Only (No Call Output),cat__City_Seaside,0.0
+Structured Only (No Call Output),cat__City_Sebastopol,0.0
+Structured Only (No Call Output),cat__City_Round Mountain,0.0
+Structured Only (No Call Output),cat__City_Echo Lake,0.0
+Structured Only (No Call Output),cat__City_Sequoia National Park,0.0
+Structured Only (No Call Output),cat__City_Rosamond,0.0
+Structured Only (No Call Output),cat__City_El Centro,0.0
+Structured Only (No Call Output),cat__City_El Cerrito,0.0
+Structured Only (No Call Output),cat__City_Rio Vista,0.0
+Structured Only (No Call Output),cat__City_Rio Oso,0.0
+Structured Only (No Call Output),cat__City_Sheep Ranch,0.0
+Structured Only (No Call Output),cat__City_Stevinson,0.0
+Structured Only (No Call Output),cat__City_Clearlake,0.0
+Structured Only (No Call Output),cat__City_Newman,0.0
+Structured Only (No Call Output),cat__City_Travis Afb,0.0
+Structured Only (No Call Output),cat__City_Cassel,0.0
+Structured Only (No Call Output),cat__City_Thornton,0.0
+Structured Only (No Call Output),cat__City_Pala,0.0
+Structured Only (No Call Output),cat__City_Gilroy,0.0
+Structured Only (No Call Output),cat__City_Three Rivers,0.0
+Structured Only (No Call Output),cat__City_Carnelian Bay,0.0
+Structured Only (No Call Output),cat__City_Carmichael,0.0
+Structured Only (No Call Output),cat__City_Pacific Palisades,0.0
+Structured Only (No Call Output),cat__City_Topaz,0.0
+Structured Only (No Call Output),cat__City_Carmel Valley,0.0
+Structured Only (No Call Output),cat__City_Orick,0.0
+Structured Only (No Call Output),cat__City_Tranquillity,0.0
+Structured Only (No Call Output),cat__City_Traver,0.0
+Structured Only (No Call Output),cat__City_Trinity Center,0.0
+Structured Only (No Call Output),cat__City_Point Arena,0.0
+Structured Only (No Call Output),cat__City_Granada Hills,0.0
+Structured Only (No Call Output),cat__City_Carmel By The Sea,0.0
+Structured Only (No Call Output),cat__City_Granite Bay,0.0
+Structured Only (No Call Output),cat__City_Graton,0.0
+Structured Only (No Call Output),cat__City_Tulelake,0.0
+Structured Only (No Call Output),cat__City_Carmel,0.0
+Structured Only (No Call Output),cat__City_Greenfield,0.0
+Structured Only (No Call Output),cat__City_San Ramon,0.0
+Structured Only (No Call Output),cat__City_Norco,0.0
+Structured Only (No Call Output),cat__City_Nipton,0.0
+Structured Only (No Call Output),cat__City_Niland,0.0
+Structured Only (No Call Output),cat__City_Nicolaus,0.0
+Structured Only (No Call Output),cat__City_Newport Coast,0.0
+Structured Only (No Call Output),cat__City_Castaic,0.0
+Structured Only (No Call Output),cat__City_Castella,0.0
+Structured Only (No Call Output),cat__City_Palermo,0.0
+Structured Only (No Call Output),cat__City_Catheys Valley,0.0
+Structured Only (No Call Output),cat__City_Placentia,0.0
+Structured Only (No Call Output),cat__City_Pittsburg,0.0
+Structured Only (No Call Output),cat__City_Clayton,0.0
+Structured Only (No Call Output),cat__City_Claremont,0.0
+Structured Only (No Call Output),cat__City_Sugarloaf,0.0
+Structured Only (No Call Output),cat__City_Forest Knolls,0.0
+Structured Only (No Call Output),cat__City_Pioneer,0.0
+Structured Only (No Call Output),cat__City_Forest Ranch,0.0
+Structured Only (No Call Output),cat__City_Sun Valley,0.0
+Structured Only (No Call Output),cat__City_Pine Grove,0.0
+Structured Only (No Call Output),cat__City_Piercy,0.0
+Structured Only (No Call Output),cat__City_Sunol,0.0
+Structured Only (No Call Output),cat__City_Pico Rivera,0.0
+Structured Only (No Call Output),cat__City_Chester,0.0
+Structured Only (No Call Output),cat__City_Fort Irwin,0.0
+Structured Only (No Call Output),cat__City_Fortuna,0.0
+Structured Only (No Call Output),cat__City_Penngrove,0.0
+Structured Only (No Call Output),cat__City_Cerritos,0.0
+Structured Only (No Call Output),cat__City_Pearblossom,0.0
+Structured Only (No Call Output),cat__City_Paso Robles,0.0
+Structured Only (No Call Output),cat__City_French Camp,0.0
+Structured Only (No Call Output),cat__City_Cedarville,0.0
+Structured Only (No Call Output),cat__City_Taylorsville,0.0
+Structured Only (No Call Output),cat__City_Garberville,0.0
+Structured Only (No Call Output),cat__City_Gazelle,0.0
+Structured Only (No Call Output),cat__City_Cayucos,0.0
+Structured Only (No Call Output),cat__City_Gerber,0.0
+Structured Only (No Call Output),cat__City_Mccloud,0.0
