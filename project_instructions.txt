@@ -1,0 +1,74 @@
+6 Project Report/Dissertation Format
+What is given here is only a guideline. The student is free to deviate from this depending
+on the nature of his project with proper justification. The student is also free to
+combine, rename and/or move the chapters or contents around. However the contents
+must be covered somewhere in the report.
+1. Declaration
+2. abstract
+3. Title Page
+a. Please take the standard page given in moodle
+4. Table of Contents
+5. List of Figures
+6. List of Tables
+7. Acknowledgements
+8. Introduction
+a. Introduction
+b. Problems Statement
+c. Research Question/Thesis
+d. Background
+e. Aims and Objectives
+f. Justification/Rationale
+g. Scope of Study
+h. Software Tools to be used
+i. Deliverables
+9. Literature Review
+a. Theories
+b. Critical Review
+c. Gap Analysis
+10. Methodology
+a. Research design etc
+b. Conceptual Framework (if applicable)
+c. Operationalization of the Variables (if applicable)
+d. Hypothesis Development (if possible)
+11. Data Gathering – Mandatory section
+a. State the source of Data and a provide a sample of the data with headers
+b. Data Gathering
+c. Questionnaire Design etc.
+
+Page 8 of 10
+12. Interpretation of data or Analysis of Data
+13. Design of the Solution
+a. Discussion of your new models etc.
+14. Implementation
+a. How the models were applied
+15. Testing and Evaluation
+a. Review of professional, social, legal and ethical issues (LESPI),
+b. Test Plan
+16. Conclusion
+a. Contribution of the research
+b. Original objectives versus objectives achieved
+c. future work
+17. References
+Annexures to the report
+1. Declaration
+2. RGU Ethical Review Form
+3. Plagiarism Report
+4. Publication details
+a. A single document with publication details
+b. Proof of publication
+5. CD or Zip file with software source code and project report
+
+7 Format of the Report
+Font: Time New Roman
+Text Size: 12 point
+Spacing: 1.15
+Approximate Size: Broad guidelines are:
+18,000-22,000 words
+20,000 is the ideal count -
+2000-2500 words for the proposal
+
+Even Justification
+The word count must be stated in the project report. Only the chapters of the book
+will be counted – excluding title pages, bibliography and appendices.
+Footnotes: Font Size should be 10 point
+Appendix: Same as main content
