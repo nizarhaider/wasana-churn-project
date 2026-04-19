@@ -1,0 +1,20 @@
+[project]
+name = "wasana-churn-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "jupyter",
+    "matplotlib",
+    "nbclient",
+    "nbformat",
+    "notebook",
+    "openpyxl",
+    "pandas",
+    "python-docx",
+    "scikit-learn",
+    "seaborn",
+    "xgboost",
+]
