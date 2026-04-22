@@ -1,14 +1,33 @@
+import os
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parents[1]
+os.environ.setdefault("MPLCONFIGDIR", str(ROOT / ".mplconfig"))
+
 import matplotlib.pyplot as plt
+import numpy as np
 import pandas as pd
 import seaborn as sns
+import shap
 from matplotlib.patches import FancyBboxPatch
+from sklearn.compose import ColumnTransformer
+from sklearn.impute import SimpleImputer
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+from xgboost import XGBClassifier
 
 
-ROOT = Path(__file__).resolve().parents[1]
-FIG_DIR = ROOT / "outputs" / "report_figures"
+OUTPUT_DIR = ROOT / "outputs"
+FIG_DIR = OUTPUT_DIR / "report_figures"
 FIG_DIR.mkdir(parents=True, exist_ok=True)
+
+RANDOM_STATE = 42
+STRUCTURED_EXPERIMENT = "Structured Only (No Call Output)"
+HYBRID_EXPERIMENT = "Hybrid + Call Output"
+STRUCTURED_FRAME = OUTPUT_DIR / "structured_customer_modeling_frame.csv"
+HYBRID_FRAME = OUTPUT_DIR / "hybrid_customer_modeling_frame.csv"
+SHAP_OUTPUT = OUTPUT_DIR / "shap_feature_importance_by_experiment.csv"
 
 
 def save_workflow_diagram():
@@ -54,7 +73,7 @@ def save_workflow_diagram():
 
 
 def save_model_comparison():
-    metrics = pd.read_csv(ROOT / "outputs" / "model_metrics_by_experiment.csv")
+    metrics = pd.read_csv(OUTPUT_DIR / "model_metrics_by_experiment.csv")
     plot_df = metrics.copy()
     plot_df["label"] = plot_df["experiment"] + " | " + plot_df["model"]
 
@@ -99,8 +118,8 @@ def save_signal_rates():
 
 
 def save_feature_importance():
-    rf = pd.read_csv(ROOT / "outputs" / "random_forest_feature_importance_by_experiment.csv")
-    hybrid = rf[rf["experiment"] == "Hybrid + Call Output"].head(12).copy()
+    rf = pd.read_csv(OUTPUT_DIR / "random_forest_feature_importance_by_experiment.csv")
+    hybrid = rf[rf["experiment"] == HYBRID_EXPERIMENT].head(12).copy()
     hybrid = hybrid.sort_values("importance", ascending=True)
 
     plt.figure(figsize=(12, 8))
@@ -113,12 +132,146 @@ def save_feature_importance():
     plt.close()
 
 
+def load_modeling_frame(experiment):
+    if experiment == STRUCTURED_EXPERIMENT:
+        frame = pd.read_csv(STRUCTURED_FRAME)
+    else:
+        frame = pd.read_csv(HYBRID_FRAME).drop(columns=["transcript_corpus", "summary_corpus"], errors="ignore")
+
+    features = frame.drop(columns=["churn_target"])
+    target = frame["churn_target"]
+
+    numeric_features = features.select_dtypes(include=["number", "bool"]).columns.tolist()
+    categorical_features = [column for column in features.columns if column not in numeric_features]
+    return features, target, numeric_features, categorical_features
+
+
+def prettify_feature_name(feature_name, categorical_features):
+    raw_name = feature_name.split("__", 1)[-1]
+    for categorical in categorical_features:
+        prefix = f"{categorical}_"
+        if raw_name == categorical or raw_name.startswith(prefix):
+            return categorical
+    return raw_name
+
+
+def feature_family(feature_group, structured_columns):
+    return "Structured Feature" if feature_group in structured_columns else "Call Output Feature"
+
+
+def build_shap_importance(experiment):
+    structured_columns = set(pd.read_csv(STRUCTURED_FRAME).drop(columns=["churn_target"]).columns)
+    features, target, numeric_features, categorical_features = load_modeling_frame(experiment)
+
+    X_train, X_test, y_train, _ = train_test_split(
+        features,
+        target,
+        test_size=0.2,
+        stratify=target,
+        random_state=RANDOM_STATE,
+    )
+
+    preprocessor = ColumnTransformer(
+        transformers=[
+            ("num", Pipeline([("imputer", SimpleImputer(strategy="median")), ("scaler", StandardScaler())]), numeric_features),
+            (
+                "cat",
+                Pipeline(
+                    [
+                        ("imputer", SimpleImputer(strategy="most_frequent")),
+                        ("onehot", OneHotEncoder(handle_unknown="ignore", sparse_output=False)),
+                    ]
+                ),
+                categorical_features,
+            ),
+        ],
+    )
+
+    X_train_encoded = preprocessor.fit_transform(X_train)
+    X_test_encoded = preprocessor.transform(X_test)
+
+    model = XGBClassifier(
+        n_estimators=300,
+        max_depth=4,
+        learning_rate=0.05,
+        subsample=0.9,
+        colsample_bytree=0.9,
+        min_child_weight=2,
+        eval_metric="logloss",
+        random_state=RANDOM_STATE,
+    )
+    model.fit(X_train_encoded, y_train)
+
+    sample_size = min(400, len(X_test_encoded))
+    sample = X_test_encoded[:sample_size]
+    shap_values = shap.TreeExplainer(model).shap_values(sample)
+    feature_names = preprocessor.get_feature_names_out()
+
+    importance = pd.DataFrame(
+        {
+            "experiment": experiment,
+            "encoded_feature": feature_names,
+            "mean_abs_shap": np.abs(shap_values).mean(axis=0),
+        }
+    )
+    importance["feature_group"] = importance["encoded_feature"].map(
+        lambda name: prettify_feature_name(name, categorical_features)
+    )
+    importance["feature_family"] = importance["feature_group"].map(
+        lambda name: feature_family(name, structured_columns)
+    )
+
+    grouped = (
+        importance.groupby(["experiment", "feature_group", "feature_family"], as_index=False)["mean_abs_shap"]
+        .sum()
+        .sort_values("mean_abs_shap", ascending=False)
+        .reset_index(drop=True)
+    )
+    return grouped
+
+
+def save_shap_figures():
+    structured_shap = build_shap_importance(STRUCTURED_EXPERIMENT)
+    hybrid_shap = build_shap_importance(HYBRID_EXPERIMENT)
+    shap_df = pd.concat([structured_shap, hybrid_shap], ignore_index=True)
+    shap_df.to_csv(SHAP_OUTPUT, index=False)
+
+    structured_top = structured_shap.head(12).sort_values("mean_abs_shap", ascending=True)
+    plt.figure(figsize=(11, 7))
+    sns.barplot(data=structured_top, x="mean_abs_shap", y="feature_group", color="#5b8ff9")
+    plt.title("Structured-Only SHAP Drivers")
+    plt.xlabel("Mean |SHAP value|")
+    plt.ylabel("Feature Group")
+    plt.tight_layout()
+    plt.savefig(FIG_DIR / "figure_5_structured_shap.png", dpi=220, bbox_inches="tight")
+    plt.close()
+
+    hybrid_top = hybrid_shap.head(12).sort_values("mean_abs_shap", ascending=True)
+    plt.figure(figsize=(11, 7))
+    sns.barplot(
+        data=hybrid_top,
+        x="mean_abs_shap",
+        y="feature_group",
+        hue="feature_family",
+        dodge=False,
+        palette={"Structured Feature": "#6d9eeb", "Call Output Feature": "#e69138"},
+    )
+    plt.title("Hybrid SHAP Drivers")
+    plt.xlabel("Mean |SHAP value|")
+    plt.ylabel("Feature Group")
+    plt.legend(title="Feature Family", loc="lower right")
+    plt.tight_layout()
+    plt.savefig(FIG_DIR / "figure_6_hybrid_shap.png", dpi=220, bbox_inches="tight")
+    plt.close()
+
+
 def main():
     sns.set_theme(style="whitegrid")
     save_workflow_diagram()
     save_model_comparison()
     save_signal_rates()
     save_feature_importance()
+    save_shap_figures()
     print(FIG_DIR)
 
 

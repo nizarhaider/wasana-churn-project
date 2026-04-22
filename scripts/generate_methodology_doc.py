@@ -76,9 +76,13 @@ def main():
     metrics = pd.read_csv(ROOT / "outputs" / "model_metrics_by_experiment.csv")
     rf = pd.read_csv(ROOT / "outputs" / "random_forest_feature_importance_by_experiment.csv")
     logistic = pd.read_csv(ROOT / "outputs" / "logistic_feature_weights_by_experiment.csv")
+    shap_df = pd.read_csv(ROOT / "outputs" / "shap_feature_importance_by_experiment.csv")
     telco = pd.read_excel(ROOT / "dataset" / "Telco_customer_churn.xlsx")
     calls = pd.read_csv(ROOT / "dataset" / "telco_llm_transcript_outputs.csv")
     transcript_source = pd.read_csv(ROOT / "derived_assets" / "transcript_inputs" / "telco_transcript_source.csv")
+
+    structured_shap = shap_df[shap_df["experiment"] == "Structured Only (No Call Output)"].head(10)
+    hybrid_shap = shap_df[shap_df["experiment"] == "Hybrid + Call Output"].head(10)
 
     doc = Document()
     sec = doc.sections[0]
@@ -230,10 +234,29 @@ def main():
     )
     figure(doc, "figure_2_accuracy_comparison.png", "Figure 2. Model accuracy comparison for structured-only and hybrid experiments.")
 
+    heading(doc, "Explainable AI Layer", 1)
+    body(
+        doc,
+        "Explainable AI is treated as part of the methodology rather than as a separate afterthought. In addition to model metrics, the project uses SHAP values to quantify how much each feature group contributes to the prediction for tree-based XGBoost models fitted on the structured-only and hybrid feature spaces. SHAP was selected because it provides a consistent additive attribution framework that can be compared across both experiments.\n\n"
+        "For the structured-only condition, SHAP isolates which business variables drive churn risk when only customer master data is available. For the hybrid condition, SHAP is computed on the merged tabular frame after removing the TF-IDF text fields from the explainability pass. This keeps the explanation at business-feature level and makes it easier to compare whether the model is being driven by traditional contract and billing variables, by call-output variables such as sentiment and escalation behavior, or by a mixture of both."
+    )
+    figure(doc, "figure_5_structured_shap.png", "Figure 5. Structured-only SHAP feature drivers from the XGBoost explainability pass.")
+    table(
+        doc,
+        ["Structured Feature Group", "Mean |SHAP|"],
+        [[row["feature_group"], f"{row['mean_abs_shap']:.4f}"] for _, row in structured_shap.iterrows()],
+    )
+    figure(doc, "figure_6_hybrid_shap.png", "Figure 6. Hybrid SHAP feature drivers showing both structured and call-output influence.")
+    table(
+        doc,
+        ["Hybrid Feature Group", "Feature Family", "Mean |SHAP|"],
+        [[row["feature_group"], row["feature_family"], f"{row['mean_abs_shap']:.4f}"] for _, row in hybrid_shap.iterrows()],
+    )
+
     heading(doc, "Analysis Outputs Used in the Methodology", 1)
     body(
         doc,
-        "The methodology does not stop at model scoring. The project also uses visual and tabular outputs to interpret whether the hybrid feature space behaves plausibly. The call-signal rate plot compares average escalation, unresolved, high-signal, and critical-signal rates between churn and non-churn customers. The feature-importance chart identifies which hybrid variables contribute most strongly to prediction."
+        "The methodology does not stop at model scoring. The project also uses visual and tabular outputs to interpret whether the hybrid feature space behaves plausibly. The call-signal rate plot compares average escalation, unresolved, high-signal, and critical-signal rates between churn and non-churn customers. The random-forest feature-importance chart provides a second model-specific view of variable influence, while the SHAP charts provide the main explainable AI view for structured-only and hybrid modelling."
     )
     figure(doc, "figure_3_signal_rates.png", "Figure 3. Average call-signal rates by churn outcome.")
     figure(doc, "figure_4_feature_importance.png", "Figure 4. Top hybrid feature importances.")
@@ -269,7 +292,7 @@ def main():
     heading(doc, "Summary of Methodology", 1)
     body(
         doc,
-        "In summary, the methodology follows a call-log-enhanced churn prediction design. It begins with structured customer data, extracts transcript inputs, derives call analytics through an LLM workflow, aggregates interaction-level features to customer level, builds structured-only and hybrid modelling frames, trains multiple supervised learning models, evaluates them using classification metrics, and interprets the results through visual and feature-importance outputs. The final design is aligned with call-log churn research because it treats customer communication content as a meaningful source of churn intelligence while preserving a clear, reproducible experimental structure."
+        "In summary, the methodology follows a call-log-enhanced churn prediction design. It begins with structured customer data, extracts transcript inputs, derives call analytics through an LLM workflow, aggregates interaction-level features to customer level, builds structured-only and hybrid modelling frames, trains multiple supervised learning models, evaluates them using classification metrics, and interprets the results through visual, feature-importance, and SHAP-based explainability outputs. The final design is aligned with call-log churn research because it treats customer communication content as a meaningful source of churn intelligence while preserving a clear, reproducible experimental structure."
     )
 
     heading(doc, "References Used to Shape This Methodology", 1)

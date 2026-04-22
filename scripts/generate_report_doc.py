@@ -96,6 +96,7 @@ def main():
     metrics = pd.read_csv(ROOT / "outputs" / "model_metrics_by_experiment.csv")
     logistic = pd.read_csv(ROOT / "outputs" / "logistic_feature_weights_by_experiment.csv")
     rf = pd.read_csv(ROOT / "outputs" / "random_forest_feature_importance_by_experiment.csv")
+    shap_df = pd.read_csv(ROOT / "outputs" / "shap_feature_importance_by_experiment.csv")
 
     structured_best = (
         metrics[metrics["experiment"] == "Structured Only (No Call Output)"]
@@ -118,6 +119,18 @@ def main():
         .head(5)[["feature", "coefficient"]]
         .values.tolist()
     )
+    structured_top_shap = (
+        shap_df[shap_df["experiment"] == "Structured Only (No Call Output)"]
+        .head(5)[["feature_group", "mean_abs_shap"]]
+        .values.tolist()
+    )
+    hybrid_top_shap = (
+        shap_df[shap_df["experiment"] == "Hybrid + Call Output"]
+        .head(8)[["feature_group", "feature_family", "mean_abs_shap"]]
+        .values.tolist()
+    )
+    structured_shap_summary = ", ".join(feature for feature, _ in structured_top_shap[:3])
+    hybrid_shap_summary = ", ".join(feature for feature, _, _ in hybrid_top_shap[:4])
 
     sections = {}
     sections["abstract"] = (
@@ -336,9 +349,11 @@ def main():
         "F1 score balances precision and recall. ROC-AUC measures ranking quality across thresholds. Together, these metrics provide a more "
         "complete methodological view than a single headline score.\n\n"
         "In addition to predictive metrics, explainability analysis formed part of the methodology. Logistic coefficients were extracted to "
-        "understand directional feature effects, while random forest feature importances were used to identify dominant variables in the hybrid "
-        "frame. This aligns with the explainable AI orientation of the project and ensures that the final report can discuss not only model "
-        "success but the substantive meaning of the signals driving that success."
+        "understand directional feature effects, random forest feature importances were used to identify dominant variables in the hybrid "
+        "frame, and SHAP values were calculated for matched XGBoost explainability models on both the structured-only and hybrid tabular "
+        "feature spaces. The SHAP pass was kept at business-feature level by excluding the TF-IDF text vectors from the explainability "
+        "computation. This aligns with the explainable AI orientation of the project and ensures that the final report can discuss not only "
+        "model success but the substantive meaning of the signals driving that success."
     )
 
     sections["method_validity"] = (
@@ -390,10 +405,12 @@ def main():
         "outcomes, high churn signal markers, and critical churn signal markers than retained customers. These differences do not stand alone as proof, "
         "but they help explain why the hybrid classifiers gain additional predictive power. They effectively transform contact center behavior into a "
         "customer risk profile that can complement traditional tabular variables.\n\n"
-        "Explainability outputs show that the hybrid system remains interpretable. Random forest importance rankings place sentiment and critical-signal "
-        "related variables near the top, while logistic coefficients show strong contributions from average sentiment score, recency variables, and "
-        "negative sentiment rate. This is significant because it means the hybrid model is not merely more accurate; it is also consistent with the "
-        "practical understanding of churn in customer service environments."
+        f"Explainability outputs show that the system remains interpretable in both branches. In the structured-only SHAP view, the most influential "
+        f"drivers include {structured_shap_summary}. In the hybrid SHAP view, leading contributors include {hybrid_shap_summary}, which indicates that "
+        "call-output variables join the traditional contract and billing signals rather than replacing them entirely. Random forest importance rankings "
+        "and logistic coefficients reinforce the same pattern, especially around sentiment, recency, and high-risk interaction states. This is significant "
+        "because it means the hybrid model is not merely more accurate; it is also consistent with the practical understanding of churn in customer "
+        "service environments."
     )
 
     sections["solution_design"] = (
@@ -593,6 +610,17 @@ def main():
     add_body(doc, sections["method_preprocess"])
     add_heading(doc, "Evaluation Strategy", 2)
     add_body(doc, sections["method_evaluation"])
+    add_heading(doc, "Explainable AI Layer", 2)
+    add_body(
+        doc,
+        "The explainability layer was designed to compare like with like across the two experiments. A structured-only XGBoost model and a hybrid "
+        "tabular XGBoost model were passed through SHAP so that feature attributions could be compared under a common explanation method. The "
+        "structured-only SHAP figure highlights the strongest baseline churn drivers when only customer master data is available, while the hybrid "
+        "SHAP figure highlights how call-output variables such as sentiment and interaction recency enter the explanation space alongside classical "
+        "contract and billing variables.",
+    )
+    add_figure(doc, FIG_DIR / "figure_5_structured_shap.png", "Figure 5. Structured-only SHAP feature drivers from the XGBoost explainability pass.")
+    add_figure(doc, FIG_DIR / "figure_6_hybrid_shap.png", "Figure 6. Hybrid SHAP feature drivers showing both structured and call-output influence.")
     add_heading(doc, "Validity and Reliability Considerations", 2)
     add_body(doc, sections["method_validity"])
 
@@ -666,10 +694,24 @@ def main():
     add_heading(doc, "Explainability Outcomes", 2)
     add_body(
         doc,
-        "The hybrid explainability outputs reinforce the project’s argument that transcript-derived behavior matters. The top hybrid logistic coefficients and "
-        "random forest importances show that sentiment and high-risk interaction states materially influence prediction. These outputs make the final model more "
-        "defensible because retention teams can relate them to operational behaviors rather than viewing the system as a purely opaque classifier.",
+        "The explainability outputs reinforce the project’s argument that transcript-derived behavior matters. The structured-only SHAP view establishes the "
+        "baseline decision logic, while the hybrid SHAP view shows that call-output variables become major contributors once they are added to the customer-level "
+        "frame. The top hybrid logistic coefficients and random forest importances then provide supporting model-specific evidence around sentiment and high-risk "
+        "interaction states. Together, these outputs make the final model more defensible because retention teams can relate the results to operational behaviors "
+        "rather than viewing the system as a purely opaque classifier.",
     )
+    add_table(
+        doc,
+        ["Structured SHAP Feature", "Mean |SHAP|"],
+        [[feature, f"{importance:.4f}"] for feature, importance in structured_top_shap],
+    )
+    add_table(
+        doc,
+        ["Hybrid SHAP Feature", "Feature Family", "Mean |SHAP|"],
+        [[feature, family, f"{importance:.4f}"] for feature, family, importance in hybrid_top_shap],
+    )
+    add_figure(doc, FIG_DIR / "figure_5_structured_shap.png", "Figure 5. Structured-only SHAP feature drivers.")
+    add_figure(doc, FIG_DIR / "figure_6_hybrid_shap.png", "Figure 6. Hybrid SHAP feature drivers.")
     add_table(
         doc,
         ["Feature", "Coefficient"],

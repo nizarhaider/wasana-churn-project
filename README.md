@@ -37,6 +37,14 @@ The main goal is to compare a `structured-only` churn model against a `hybrid` m
 
 ![Feature importance](outputs/report_figures/figure_4_feature_importance.png)
 
+### Structured-Only SHAP Drivers
+
+![Structured SHAP](outputs/report_figures/figure_5_structured_shap.png)
+
+### Hybrid SHAP Drivers
+
+![Hybrid SHAP](outputs/report_figures/figure_6_hybrid_shap.png)
+
 ## Main Assets
 
 ### Datasets
@@ -82,6 +90,9 @@ The main goal is to compare a `structured-only` churn model against a `hybrid` m
 - `outputs/random_forest_feature_importance_by_experiment.csv`
   Random forest feature importances by experiment.
 
+- `outputs/shap_feature_importance_by_experiment.csv`
+  Grouped SHAP feature importances for the structured-only and hybrid explainability passes.
+
 ### Report Assets
 
 - `outputs/Hybrid_Churn_Project_Full_Report.docx`
@@ -101,6 +112,12 @@ The main goal is to compare a `structured-only` churn model against a `hybrid` m
 
 - `outputs/report_figures/figure_4_feature_importance.png`
   Top hybrid feature importance chart.
+
+- `outputs/report_figures/figure_5_structured_shap.png`
+  SHAP-based explainability chart for the structured-only model.
+
+- `outputs/report_figures/figure_6_hybrid_shap.png`
+  SHAP-based explainability chart for the hybrid model.
 
 ### Scripts
 

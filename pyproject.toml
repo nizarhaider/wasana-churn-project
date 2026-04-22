@@ -17,5 +17,6 @@ dependencies = [
     "python-docx",
     "scikit-learn",
     "seaborn",
+    "shap",
     "xgboost",
 ]

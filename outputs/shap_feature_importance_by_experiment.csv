@@ -1,0 +1,100 @@
+experiment,feature_group,feature_family,mean_abs_shap
+Structured Only (No Call Output),Contract,Structured Feature,0.8910663
+Structured Only (No Call Output),Dependents,Structured Feature,0.5463913
+Structured Only (No Call Output),Tenure Months,Structured Feature,0.50053746
+Structured Only (No Call Output),Monthly Charges,Structured Feature,0.23493527
+Structured Only (No Call Output),Online Security,Structured Feature,0.21798892
+Structured Only (No Call Output),Internet Service,Structured Feature,0.20383747
+Structured Only (No Call Output),Payment Method,Structured Feature,0.18302971
+Structured Only (No Call Output),Tech Support,Structured Feature,0.17738293
+Structured Only (No Call Output),Total Charges,Structured Feature,0.1582282
+Structured Only (No Call Output),Multiple Lines,Structured Feature,0.12803014
+Structured Only (No Call Output),Paperless Billing,Structured Feature,0.1255
+Structured Only (No Call Output),Partner,Structured Feature,0.113627076
+Structured Only (No Call Output),Zip Code,Structured Feature,0.101565406
+Structured Only (No Call Output),CLTV,Structured Feature,0.086748704
+Structured Only (No Call Output),Online Backup,Structured Feature,0.07456452
+Structured Only (No Call Output),Streaming TV,Structured Feature,0.07182155
+Structured Only (No Call Output),City,Structured Feature,0.06891925
+Structured Only (No Call Output),Streaming Movies,Structured Feature,0.06516887
+Structured Only (No Call Output),Gender,Structured Feature,0.025158621
+Structured Only (No Call Output),Phone Service,Structured Feature,0.017624365
+Structured Only (No Call Output),Senior Citizen,Structured Feature,0.013818876
+Structured Only (No Call Output),Device Protection,Structured Feature,0.010043302
+Hybrid + Call Output,avg_sentiment_score,Call Output Feature,1.8414505
+Hybrid + Call Output,critical_signal_rate,Call Output Feature,0.7604964
+Hybrid + Call Output,min_sentiment_score,Call Output Feature,0.6353741
+Hybrid + Call Output,Contract,Structured Feature,0.6139662
+Hybrid + Call Output,max_sentiment_score,Call Output Feature,0.55793476
+Hybrid + Call Output,Dependents,Structured Feature,0.45511618
+Hybrid + Call Output,days_since_last_interaction,Call Output Feature,0.38557896
+Hybrid + Call Output,resolved_rate,Call Output Feature,0.34582856
+Hybrid + Call Output,Payment Method,Structured Feature,0.28938386
+Hybrid + Call Output,unresolved_rate,Call Output Feature,0.26823854
+Hybrid + Call Output,high_signal_rate,Call Output Feature,0.23367596
+Hybrid + Call Output,Online Security,Structured Feature,0.1818913
+Hybrid + Call Output,Monthly Charges,Structured Feature,0.17483932
+Hybrid + Call Output,Total Charges,Structured Feature,0.14635812
+Hybrid + Call Output,Partner,Structured Feature,0.13884628
+Hybrid + Call Output,Tech Support,Structured Feature,0.12201086
+Hybrid + Call Output,Zip Code,Structured Feature,0.10649867
+Hybrid + Call Output,Tenure Months,Structured Feature,0.105669715
+Hybrid + Call Output,dominant_secondary_intent,Call Output Feature,0.0959585
+Hybrid + Call Output,Multiple Lines,Structured Feature,0.07586332
+Hybrid + Call Output,std_sentiment_score,Call Output Feature,0.068092674
+Hybrid + Call Output,dominant_primary_intent,Call Output Feature,0.061857887
+Hybrid + Call Output,Internet Service,Structured Feature,0.059234664
+Hybrid + Call Output,negative_sentiment_rate,Call Output Feature,0.05908798
+Hybrid + Call Output,resolution_Escalated,Call Output Feature,0.056788515
+Hybrid + Call Output,signal_Critical_rate,Call Output Feature,0.05522319
+Hybrid + Call Output,intent_Payment,Call Output Feature,0.05446517
+Hybrid + Call Output,CLTV,Structured Feature,0.054106787
+Hybrid + Call Output,interaction_count,Call Output Feature,0.05308063
+Hybrid + Call Output,intent_Complaint_rate,Call Output Feature,0.04750773
+Hybrid + Call Output,resolution_Escalated_rate,Call Output Feature,0.03978091
+Hybrid + Call Output,intent_Network Problem_rate,Call Output Feature,0.039141934
+Hybrid + Call Output,resolution_Resolved,Call Output Feature,0.03403262
+Hybrid + Call Output,resolution_Partially Resolved_rate,Call Output Feature,0.031722374
+Hybrid + Call Output,resolution_Resolved_rate,Call Output Feature,0.030962402
+Hybrid + Call Output,signal_High_rate,Call Output Feature,0.030042268
+Hybrid + Call Output,Streaming Movies,Structured Feature,0.029840454
+Hybrid + Call Output,Paperless Billing,Structured Feature,0.027445033
+Hybrid + Call Output,escalation_rate,Call Output Feature,0.026135597
+Hybrid + Call Output,intent_Network Problem,Call Output Feature,0.026106823
+Hybrid + Call Output,dominant_resolution,Call Output Feature,0.02547648
+Hybrid + Call Output,intent_Competitor Comparison / Better Offer,Call Output Feature,0.024640689
+Hybrid + Call Output,intent_Billing Issue_rate,Call Output Feature,0.023103008
+Hybrid + Call Output,Phone Service,Structured Feature,0.022494875
+Hybrid + Call Output,Streaming TV,Structured Feature,0.022330685
+Hybrid + Call Output,intent_General Inquiry,Call Output Feature,0.020389892
+Hybrid + Call Output,unique_secondary_intents,Call Output Feature,0.020180965
+Hybrid + Call Output,resolution_Unresolved,Call Output Feature,0.019941038
+Hybrid + Call Output,intent_Plan Change_rate,Call Output Feature,0.017377952
+Hybrid + Call Output,Gender,Structured Feature,0.0166096
+Hybrid + Call Output,intent_Technical Support_rate,Call Output Feature,0.015162462
+Hybrid + Call Output,intent_Renewal,Call Output Feature,0.014245137
+Hybrid + Call Output,resolution_Unresolved_rate,Call Output Feature,0.013670202
+Hybrid + Call Output,intent_Renewal_rate,Call Output Feature,0.011567043
+Hybrid + Call Output,Senior Citizen,Structured Feature,0.011445705
+Hybrid + Call Output,Online Backup,Structured Feature,0.011402991
+Hybrid + Call Output,signal_High,Call Output Feature,0.011095175
+Hybrid + Call Output,intent_Service Cancellation Request_rate,Call Output Feature,0.010952162
+Hybrid + Call Output,Device Protection,Structured Feature,0.010686796
+Hybrid + Call Output,unique_primary_intents,Call Output Feature,0.0100172805
+Hybrid + Call Output,intent_Technical Support,Call Output Feature,0.009633852
+Hybrid + Call Output,intent_General Inquiry_rate,Call Output Feature,0.008998819
+Hybrid + Call Output,intent_Complaint,Call Output Feature,0.008578522
+Hybrid + Call Output,signal_Critical,Call Output Feature,0.00796941
+Hybrid + Call Output,dominant_signal,Call Output Feature,0.0076494403
+Hybrid + Call Output,intent_Billing Issue,Call Output Feature,0.0076063653
+Hybrid + Call Output,intent_Competitor Comparison / Better Offer_rate,Call Output Feature,0.0075301747
+Hybrid + Call Output,intent_Plan Change,Call Output Feature,0.0074037504
+Hybrid + Call Output,resolution_Partially Resolved,Call Output Feature,0.0055188946
+Hybrid + Call Output,intent_Payment_rate,Call Output Feature,0.0050294567
+Hybrid + Call Output,intent_Service Cancellation Request,Call Output Feature,0.0041857064
+Hybrid + Call Output,max_call_sequence,Call Output Feature,0.0030879695
+Hybrid + Call Output,signal_Low,Call Output Feature,0.0
+Hybrid + Call Output,signal_Low_rate,Call Output Feature,0.0
+Hybrid + Call Output,signal_Medium,Call Output Feature,0.0
+Hybrid + Call Output,signal_Medium_rate,Call Output Feature,0.0
+Hybrid + Call Output,City,Structured Feature,0.0
